@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pretendard Variable — self-host(04-4-1). next/font/local이 --font-pretendard를 주입.
+   아래 @font-face는 CSS 직접 참조용 폴백(주입 실패 대비). */
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("/fonts/PretendardVariable.woff2") format("woff2-variations");
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  /* 라이트 온리(04-3-6). 다크 변수는 정의하지 않는다.
+     shadcn 시맨틱 토큰을 04 무채색 팔레트로 매핑(HSL). */
+  :root {
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 0 0% 7%; /* #111111 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+
+    --primary: 221 83% 53%; /* #2563EB 시그널 블루 — CTA 신뢰 포인트 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 98%; /* #FAFAFA */
+    --secondary-foreground: 0 0% 7%;
+
+    --muted: 0 0% 98%; /* #FAFAFA */
+    --muted-foreground: 0 0% 45%; /* #737373 */
+
+    --accent: 0 0% 96%; /* #F5F5F5 */
+    --accent-foreground: 0 0% 7%;
+
+    --destructive: 3 62% 48%; /* #C6362E */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 92%; /* #EAEAEA */
+    --input: 0 0% 92%;
+    --ring: 221 83% 53%; /* #2563EB 블루 포커스 링 */
+
+    --radius: 16px; /* 버튼/입력 기본(04-7/8) */
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* 앵커 이동 시 고정 헤더(72px) 보정(05-8-6) */
+  [id] {
+    scroll-margin-top: 72px;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+
+  /* 숫자 정렬(Lighthouse·가격·프로세스 번호, 04-4-4) */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
