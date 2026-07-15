@@ -9,7 +9,6 @@ import { CaseIntro } from "./case-intro";
 import { CaseFeatures } from "./case-features";
 import { CaseDesign } from "./case-design";
 import { CaseStack } from "./case-stack";
-import { CaseResponsive } from "./case-responsive";
 import { CaseLighthouse } from "./case-lighthouse";
 import { CaseLiveDemo } from "./case-livedemo";
 import { CaseNav } from "./case-nav";
@@ -28,7 +27,6 @@ export function CaseDetail({ case: c }: { case: PortfolioCase }) {
         <CaseFeatures features={c.features} />
         <CaseDesign designPoints={c.designPoints} />
         <CaseStack stack={c.stack} />
-        <CaseResponsive responsive={c.responsive} />
         <CaseLighthouse lighthouse={c.lighthouse} />
         <CaseLiveDemo demoUrl={c.demoUrl} />
       </div>

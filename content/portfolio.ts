@@ -42,8 +42,8 @@ export const portfolio: PortfolioCase[] = [
     category: "cafe",
     contactType: "business",
     summary: "브랜드 감성을 그대로 담은 스페셜티 카페 사이트",
-    thumbnail: "/portfolio/cafe-thumb.png",
-    hero: "/portfolio/cafe-hero.png",
+    thumbnail: "/showcase.jpg",
+    hero: "/demo/cafe/hero.jpg",
     intro:
       "오픈을 앞둔 스페셜티 카페의 온라인 공간입니다. 원두와 공간의 분위기를 사진과 여백으로 전하고, 방문으로 이어지도록 매장 정보를 강조했습니다.",
     features: [
@@ -64,7 +64,8 @@ export const portfolio: PortfolioCase[] = [
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
     responsive:
-      "모바일에서 사진이 시원하게 보이도록 비율과 여백을 조정했습니다.",
+      "모바일에서 사진이 시원하게 보이도록 비율과 여백을 조정했습니다. 데스크톱의 넓은 히어로가 모바일에선 세로로 자연스럽게 쌓입니다.",
+    responsiveShots: ["/demo/cafe/shot-desktop.jpg", "/demo/cafe/shot-mobile.jpg"],
     demoUrl: "/demo/cafe",
   },
   {
