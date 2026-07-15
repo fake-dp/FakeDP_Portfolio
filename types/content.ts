@@ -1,14 +1,15 @@
 // 05-7-1 콘텐츠 타입 정의. content/*.ts가 이 타입을 구현한다.
 import type { ContactType } from "@/lib/contact-types";
 
-/** 포트폴리오 6종 slug/카테고리(S-3 정본). */
+/** 포트폴리오 slug/카테고리. game은 실제 프로젝트(Weird Arcade)로 추가. */
 export type PortfolioCategory =
   | "hospital"
   | "cafe"
   | "shop"
   | "ai-saas"
   | "admin"
-  | "landing";
+  | "landing"
+  | "game";
 
 export interface PortfolioCase {
   slug: PortfolioCategory; // = S-3 slug (6종)
@@ -34,6 +35,14 @@ export interface PortfolioCase {
     seo: number;
   };
   demoUrl?: string; // 7. 없으면 "준비 중" 비활성
+  /** 여러 개 툴을 묶은 스위트 케이스. 있으면 Live Demo 대신 인터랙티브 스위처. */
+  tools?: {
+    name: string;
+    desc: string;
+    url: string;
+    shot: string; // 데스크톱
+    mobileShot?: string; // 모바일
+  }[];
 }
 
 export interface ServiceItem {

@@ -11,6 +11,7 @@ import { CaseDesign } from "./case-design";
 import { CaseStack } from "./case-stack";
 import { CaseLighthouse } from "./case-lighthouse";
 import { CaseLiveDemo } from "./case-livedemo";
+import { CaseTools } from "./case-tools";
 import { CaseNav } from "./case-nav";
 
 // 05-5-3 상세 조립(server). 7블록 고정 순서 + 하단 액션(8) + 이전/다음(9).
@@ -28,7 +29,11 @@ export function CaseDetail({ case: c }: { case: PortfolioCase }) {
         <CaseDesign designPoints={c.designPoints} />
         <CaseStack stack={c.stack} />
         <CaseLighthouse lighthouse={c.lighthouse} />
-        <CaseLiveDemo demoUrl={c.demoUrl} />
+        {c.tools ? (
+          <CaseTools tools={c.tools} />
+        ) : (
+          <CaseLiveDemo demoUrl={c.demoUrl} />
+        )}
       </div>
 
       {/* 블록 8: 하단 액션(?type 매핑) */}

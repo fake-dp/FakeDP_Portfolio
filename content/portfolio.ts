@@ -5,6 +5,39 @@ import type { PortfolioCase } from "@/types/content";
 // 이미지는 경로만(실제 파일 전엔 회색 placeholder, ImageWithFallback 처리).
 export const portfolio: PortfolioCase[] = [
   {
+    slug: "game",
+    title: "Weird Arcade",
+    label: "게임",
+    category: "game",
+    contactType: "custom",
+    summary: "작고 이상한 웹게임이 모이는 아케이드 게임 허브",
+    thumbnail: "/portfolio/game-desktop.jpg",
+    hero: "/portfolio/game-desktop.jpg",
+    intro:
+      "직접 만든 웹게임들을 한곳에 모은 아케이드형 게임 허브입니다. 레트로 아케이드 감성의 네온 UI로 게임 목록·개발기·리소스를 하나의 세계관으로 묶었습니다. 실제 운영 중인 프로젝트입니다.",
+    features: [
+      "게임 목록(아케이드) 큐레이션",
+      "개발기 DEVLOGS 아카이브",
+      "리소스 섹션",
+      "네온 아케이드 인터랙션",
+    ],
+    designPoints: [
+      {
+        title: "네온 아케이드 무드",
+        body: "핑크·시안 네온 글로우와 다크 배경, 모노스페이스 타이포로 언더그라운드 게임 실험실 분위기를 만들었습니다.",
+      },
+      {
+        title: "세계관이 있는 UI",
+        body: "SECTOR·BOOT, INSERT COIN 같은 아케이드 문법을 UI 곳곳에 녹여 몰입감을 더했습니다.",
+      },
+    ],
+    stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "데스크톱의 넓은 네온 히어로가 모바일에선 세로로 시원하게 쌓입니다.",
+    responsiveShots: ["/portfolio/game-desktop.jpg", "/portfolio/game-mobile-2.jpg"],
+    demoUrl: "https://weird-arcade.vercel.app/",
+  },
+  {
     slug: "hospital",
     title: "그린힐 정형외과",
     label: "병원",
@@ -108,41 +141,56 @@ export const portfolio: PortfolioCase[] = [
   },
   {
     slug: "ai-saas",
-    title: "플로우 AI",
+    title: "AI 업무 자동화 스위트",
     label: "AI SaaS",
     category: "ai-saas",
     contactType: "custom",
-    summary: "가치를 빠르게 증명하는 AI 서비스 랜딩·대시보드",
-    thumbnail: "/portfolio/ai-saas-thumb.png",
-    hero: "/portfolio/ai-saas-hero.png",
+    summary: "반복되는 B2B 업무를 AI로 자동화하는 툴 3종",
+    thumbnail: "/portfolio/saas-review.jpg",
+    hero: "/portfolio/saas-review.jpg",
     intro:
-      "초기 AI 서비스를 위한 제품 랜딩과 대시보드입니다. 무엇을 해결하는지 한 화면에서 전달하고, 가입에서 사용까지의 첫 경험을 매끄럽게 설계했습니다.",
+      "리뷰 분석, 제안서 작성, 경영 리포트 — 반복되는 B2B 업무를 AI로 자동화하는 제품 3종을 직접 기획·설계·구현한 프로토타입 모음입니다. 실제 API 연동 전 단계로, 제품의 UX와 데이터 흐름을 완성도 있게 만들었습니다.",
     features: [
-      "제품 가치·기능 소개",
-      "요금제 구성",
-      "가입·온보딩 흐름",
-      "대시보드 레이아웃 설계",
+      "입력(리뷰·요구사항·데이터) → 산출물 자동 생성 플로우",
+      "대시보드·리포트 UI 설계",
+      "제품 온보딩·요금 구조",
     ],
     designPoints: [
       {
-        title: "숫자로 말하는 신뢰",
-        body: "성능·성과 지표를 시각 위계의 주인공으로 삼아, 과장 없이 설득합니다.",
+        title: "복잡한 데이터를 명료하게",
+        body: "지표와 리포트를 한눈에 읽히도록 정보 위계와 시각화를 설계했습니다.",
       },
       {
-        title: "SaaS 클리셰 배제",
-        body: "흔한 보라 그라데이션 대신 무채색 강대비로 차별화된 톤을 잡았습니다.",
+        title: "제품다운 완성도",
+        body: "랜딩부터 대시보드까지, 실제 SaaS처럼 자연스러운 흐름으로 구성했습니다.",
       },
     ],
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "shadcn/ui",
-      "Framer Motion",
-      "Vercel",
-    ],
+    stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "Vercel"],
     responsive:
-      "대시보드는 데스크톱을 기준으로 하되, 주요 지표는 모바일에서도 확인 가능하게 재배치했습니다.",
+      "데스크톱 대시보드를 기준으로, 주요 지표는 모바일에서도 확인 가능하게 재배치했습니다.",
+    tools: [
+      {
+        name: "ReviewMoa",
+        desc: "리뷰를 운영 데이터로 — 리뷰를 붙여넣으면 불만·칭찬·개선 액션으로 정리",
+        url: "https://reviewmoa-ten.vercel.app/",
+        shot: "/portfolio/saas-review.jpg",
+        mobileShot: "/portfolio/saas-review-m.jpg",
+      },
+      {
+        name: "Proposal Builder",
+        desc: "요구사항을 제안서·견적서로 — 설명만 입력하면 범위·일정·견적 자동 정리",
+        url: "https://proposal-builder-ecru-psi.vercel.app/",
+        shot: "/portfolio/saas-proposal.jpg",
+        mobileShot: "/portfolio/saas-proposal-m.jpg",
+      },
+      {
+        name: "Orria",
+        desc: "운영 데이터를 AI 경영 리포트로 — 흩어진 매장 데이터를 리포트로 정리",
+        url: "https://orria-sooty.vercel.app/",
+        shot: "/portfolio/saas-orria.jpg",
+        mobileShot: "/portfolio/saas-orria-m.jpg",
+      },
+    ],
   },
   {
     slug: "admin",
@@ -215,10 +263,11 @@ export const portfolio: PortfolioCase[] = [
   },
 ];
 
-/** 대표 포트폴리오 3종(Home 노출용, 03-2). */
-export const featuredPortfolio: PortfolioCase[] = portfolio.filter((c) =>
-  ["hospital", "ai-saas", "cafe"].includes(c.slug),
-);
+/** 대표 포트폴리오 3종(Home 노출용, 03-2). 실제 프로젝트(게임·카페) 우선. */
+const FEATURED_SLUGS = ["game", "cafe", "ai-saas"];
+export const featuredPortfolio: PortfolioCase[] = FEATURED_SLUGS.map(
+  (s) => portfolio.find((c) => c.slug === s),
+).filter((c): c is PortfolioCase => Boolean(c));
 
 /** slug로 케이스 조회. */
 export function getCaseBySlug(slug: string): PortfolioCase | undefined {

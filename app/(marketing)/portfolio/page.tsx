@@ -11,7 +11,7 @@ export const metadata = buildMetadata({
   path: "/portfolio",
 });
 
-// Portfolio 목록(03-5). 6종 그리드 + CtaBand.
+// Portfolio 목록(03-5). 그리드 + CtaBand.
 export default function PortfolioPage() {
   return (
     <>

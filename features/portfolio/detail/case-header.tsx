@@ -1,10 +1,11 @@
 import { Badge } from "@/components/ui/badge";
 import { ImageWithFallback } from "@/components/common/image-with-fallback";
 import { DeviceMockup } from "@/components/common/device-mockup";
+import { ProjectSwitcher } from "./project-switcher";
 import type { PortfolioCase } from "@/types/content";
 
 // 상세 블록 0: 케이스 헤더 — 유형 라벨 + 케이스명 + 요약 + 대표 비주얼.
-// 실제 스크린샷(responsiveShots)이 있으면 기기 목업, 없으면 대표 이미지.
+// tools(스위트)면 웹/모바일 스위처, responsiveShots면 기기 목업, 그 외 대표 이미지.
 export function CaseHeader({ c }: { c: PortfolioCase }) {
   const [desktop, mobile] = c.responsiveShots ?? [];
 
@@ -23,7 +24,9 @@ export function CaseHeader({ c }: { c: PortfolioCase }) {
         <p className="max-w-prose text-body-lg text-neutral-600">{c.summary}</p>
       </div>
 
-      {desktop && mobile ? (
+      {c.tools ? (
+        <ProjectSwitcher tools={c.tools} />
+      ) : desktop && mobile ? (
         <DeviceMockup desktop={desktop} mobile={mobile} />
       ) : (
         <ImageWithFallback

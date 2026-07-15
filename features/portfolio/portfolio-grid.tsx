@@ -4,11 +4,12 @@ import { MotionStagger } from "@/components/common/motion-stagger";
 import { Button } from "@/components/ui/button";
 import { portfolio } from "@/content/portfolio";
 import { ROUTES } from "@/lib/routes";
+import type { PortfolioCase } from "@/types/content";
 
-// Portfolio 목록 그리드(03-5). 6종 CaseCard. 필터는 선택사항이라 MVP에서 생략(전체 노출).
-export function PortfolioGrid() {
-  // 데이터 0개 방어(03-5, 실제로는 더미 6종 상시). 막다른 화면 대신 문의 유도.
-  if (portfolio.length === 0) {
+// Portfolio 목록 그리드(03-5). cases 미지정 시 전체.
+export function PortfolioGrid({ cases = portfolio }: { cases?: PortfolioCase[] }) {
+  // 데이터 0개 방어. 막다른 화면 대신 문의 유도.
+  if (cases.length === 0) {
     return (
       <div className="flex flex-col items-start gap-4 rounded-card border border-border p-8">
         <p className="text-body-lg text-neutral-600">
@@ -23,7 +24,7 @@ export function PortfolioGrid() {
 
   return (
     <MotionStagger className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {portfolio.map((c) => (
+      {cases.map((c) => (
         <CaseCard key={c.slug} case={c} />
       ))}
     </MotionStagger>
