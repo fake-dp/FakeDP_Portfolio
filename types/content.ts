@@ -9,7 +9,8 @@ export type PortfolioCategory =
   | "ai-saas"
   | "admin"
   | "landing"
-  | "game";
+  | "game"
+  | "fitness";
 
 export interface PortfolioCase {
   slug: PortfolioCategory; // = S-3 slug (6종)

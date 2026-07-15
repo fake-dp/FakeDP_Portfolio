@@ -102,6 +102,39 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/cafe",
   },
   {
+    slug: "fitness",
+    title: "FORGE",
+    label: "피트니스",
+    category: "fitness",
+    contactType: "business",
+    summary: "클래스 예약과 멤버십을 갖춘 피트니스 브랜드 사이트",
+    thumbnail: "/portfolio/fitness-desktop-3.jpg",
+    hero: "/portfolio/fitness-desktop-3.jpg",
+    intro:
+      "크로스핏·펑셔널·PT를 아우르는 피트니스 브랜드 사이트입니다. 강렬한 다크 톤 위에 클래스 시간표 예약과 멤버십 요금을 인터랙티브하게 담아, 방문자가 바로 예약까지 이어지도록 설계했습니다.",
+    features: [
+      "주간 클래스 시간표 + 예약",
+      "월간/연간 멤버십 요금 토글",
+      "코치진·프로그램 소개",
+      "무료 체험 예약 동선",
+    ],
+    designPoints: [
+      {
+        title: "강렬한 에너지 톤",
+        body: "near-black 배경에 라임 액센트와 콘덴스드 타이포로 스포티한 몰입감을 만들었습니다.",
+      },
+      {
+        title: "예약까지 매끄럽게",
+        body: "요일 선택 → 클래스 → 예약을 한 흐름으로 묶어 전환 마찰을 줄였습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "데스크톱의 넓은 시간표가 모바일에선 세로로 자연스럽게 재배치됩니다.",
+    responsiveShots: ["/portfolio/fitness-desktop-3.jpg", "/portfolio/fitness-mobile-3.jpg"],
+    demoUrl: "/demo/fitness",
+  },
+  {
     slug: "shop",
     title: "폼 스토어",
     label: "쇼핑몰",
