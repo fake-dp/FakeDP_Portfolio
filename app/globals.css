@@ -70,4 +70,9 @@
   .tabular-nums {
     font-variant-numeric: tabular-nums;
   }
+
+  /* 카페 데모 전용: font-serif를 웹폰트(Nanum Myeongjo)로 스코프 오버라이드 */
+  .cafe-scope .font-serif {
+    font-family: var(--font-cafe-serif), ui-serif, Georgia, serif;
+  }
 }

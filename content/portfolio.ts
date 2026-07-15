@@ -65,6 +65,7 @@ export const portfolio: PortfolioCase[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
     responsive:
       "모바일에서 사진이 시원하게 보이도록 비율과 여백을 조정했습니다.",
+    demoUrl: "/demo/cafe",
   },
   {
     slug: "shop",
