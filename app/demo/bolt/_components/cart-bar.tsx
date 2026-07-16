@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Minus, Plus, ShoppingBag, X } from "lucide-react";
+import { Check, Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useCart } from "./cart-context";
 
@@ -10,10 +10,22 @@ const PAYMENTS = ["카드", "현장결제", "카카오페이"];
 const won = (n: number) => `${n.toLocaleString("ko-KR")}원`;
 
 export function CartBar() {
-  const { items, count, total, inc, dec, clear } = useCart();
+  const { items, count, total, inc, dec, clear, flash } = useCart();
   const [open, setOpen] = useState(false);
   const [done, setDone] = useState(false);
   const [pay, setPay] = useState("카드");
+  const [toast, setToast] = useState<string | null>(null);
+
+  // 담길 때마다 토스트 (nonce 변화 감지). 첫 setState는 다음 프레임에(effect 동기 setState 회피).
+  useEffect(() => {
+    if (!flash) return;
+    const raf = requestAnimationFrame(() => setToast(flash.name));
+    const t = setTimeout(() => setToast(null), 2000);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(t);
+    };
+  }, [flash]);
 
   const close = () => {
     setOpen(false);
@@ -22,6 +34,28 @@ export function CartBar() {
 
   return (
     <>
+      {/* 담김 토스트 (상단 중앙) */}
+      <AnimatePresence>
+        {toast && (
+          <motion.div
+            initial={{ y: -24, opacity: 0, rotate: -3 }}
+            animate={{ y: 0, opacity: 1, rotate: -2 }}
+            exit={{ y: -24, opacity: 0 }}
+            transition={{ type: "spring", stiffness: 420, damping: 24 }}
+            className="fixed left-1/2 top-20 z-[60] -translate-x-1/2"
+          >
+            <div className="flex items-center gap-2.5 border-[3px] border-[#111] bg-[#FFE01B] px-4 py-2.5 shadow-[4px_4px_0_0_#111]">
+              <span className="grid size-6 place-items-center rounded-full border-2 border-[#111] bg-[#4CAF50] text-[#FFFCF2]">
+                <Check className="size-4" />
+              </span>
+              <span className="font-bold text-[#111]">
+                <b className="font-[family-name:var(--font-bolt-display)]">{toast}</b> 담았어요!
+              </span>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
       {/* 하단 도킹 TRAY 바 */}
       <AnimatePresence>
         {count > 0 && !open && (
@@ -36,9 +70,15 @@ export function CartBar() {
               <div className="flex items-center gap-3 font-bold text-[#111]">
                 <span className="relative">
                   <ShoppingBag className="size-6" />
-                  <span className="absolute -right-2 -top-2 grid size-4 place-items-center rounded-full border-2 border-[#111] bg-[#FF5FA2] text-[10px]">
+                  <motion.span
+                    key={count}
+                    initial={{ scale: 1.6 }}
+                    animate={{ scale: 1 }}
+                    transition={{ type: "spring", stiffness: 500, damping: 18 }}
+                    className="absolute -right-2 -top-2 grid size-4 place-items-center rounded-full border-2 border-[#111] bg-[#FF5FA2] text-[10px]"
+                  >
                     {count}
-                  </span>
+                  </motion.span>
                 </span>
                 <span className="font-[family-name:var(--font-bolt-display)] text-lg">
                   TRAY · {won(total)}
