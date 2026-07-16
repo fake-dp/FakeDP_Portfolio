@@ -5,12 +5,11 @@ import { MenuBoard } from "./_components/menu-board";
 import { Gallery } from "./_components/gallery";
 import { Reservation } from "./_components/reservation";
 import { MiniMap } from "./_components/mini-map";
-
-const BEANS = [
-  { origin: "ETHIOPIA", name: "예가체프", notes: "자스민 · 베르가못 · 레몬", roast: "미디엄 라이트", price: "18,000" },
-  { origin: "COLOMBIA", name: "수프리모", notes: "카라멜 · 견과 · 다크초콜릿", roast: "미디엄", price: "16,000" },
-  { origin: "GUATEMALA", name: "안티구아", notes: "흑설탕 · 오렌지 · 스모키", roast: "미디엄 다크", price: "17,000" },
-];
+import { CafeStatus } from "./_components/cafe-status";
+import { CafeMarquee } from "./_components/cafe-marquee";
+import { CafeStats } from "./_components/cafe-stats";
+import { BeanStore } from "./_components/bean-store";
+import { SteamCup } from "./_components/steam-cup";
 
 const REVIEWS = [
   { q: "동네에 이런 카페가 생겨서 행복해요. 콜드브루가 진짜 맛있어요.", a: "김O민" },
@@ -32,17 +31,30 @@ export default function CafeDemoPage() {
   return (
     <main>
       {/* ── Hero ── */}
-      <section className="relative h-[88vh] min-h-[560px] w-full">
-        <Image
-          src="/demo/cafe/hero.jpg"
-          alt="브루 스탠드 매장에서 커피를 내리는 바리스타"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#2B2420]/50 via-[#2B2420]/25 to-[#2B2420]/75" />
-        <div className="relative z-10 mx-auto flex h-full max-w-6xl flex-col items-start justify-end px-6 pb-20">
+      <section className="relative h-[88vh] min-h-[560px] w-full overflow-hidden">
+        {/* Ken Burns: 배경이 아주 천천히 확대되며 살아있는 느낌 */}
+        <div className="absolute inset-0 [animation:cafekenburns_24s_ease-in-out_infinite_alternate]">
+          <Image
+            src="/demo/cafe/hero.jpg"
+            alt="브루 스탠드 매장에서 커피를 내리는 바리스타"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#2B2420]/55 via-[#2B2420]/25 to-[#2B2420]/80" />
+
+        {/* 상단: 라이브 영업 상태 + 오늘의 원두 */}
+        <div className="relative z-10 mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-6 pt-24">
+          <CafeStatus variant="light" />
+          <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/15 px-3 py-1.5 text-xs text-[#F7F3EC] backdrop-blur-sm">
+            <SteamCup className="size-4 text-[#E8DCC8]" />
+            오늘의 원두 · 에티오피아 예가체프
+          </span>
+        </div>
+
+        <div className="relative z-10 mx-auto flex h-[calc(100%-6rem)] max-w-6xl flex-col items-start justify-end px-6 pb-20">
           <p className="mb-4 text-sm tracking-[0.35em] text-[#E8DCC8]">SEOUL · SPECIALTY COFFEE</p>
           <h1 className="max-w-3xl font-serif text-5xl leading-[1.05] tracking-tight text-[#F7F3EC] md:text-8xl">
             매일, 정성으로
@@ -56,7 +68,11 @@ export default function CafeDemoPage() {
         <div className="absolute bottom-6 left-1/2 z-10 -translate-x-1/2 text-[11px] uppercase tracking-[0.3em] text-[#E8DCC8]/70">
           Scroll
         </div>
+        <style>{`@keyframes cafekenburns{from{transform:scale(1)}to{transform:scale(1.09)}}`}</style>
       </section>
+
+      {/* ── Marquee ── */}
+      <CafeMarquee />
 
       {/* ── Manifesto ── */}
       <section className="mx-auto max-w-4xl px-6 py-24 text-center md:py-36">
@@ -68,6 +84,15 @@ export default function CafeDemoPage() {
             좋은 커피는 기다림에서 완성된다고 믿으니까요.
           </p>
         </MotionReveal>
+      </section>
+
+      {/* ── Stats ── */}
+      <section className="border-y border-[#E3D9C8] bg-[#F7F3EC] py-16 md:py-20">
+        <div className="mx-auto max-w-5xl px-6">
+          <MotionReveal>
+            <CafeStats />
+          </MotionReveal>
+        </div>
       </section>
 
       {/* ── Signature ── */}
@@ -134,21 +159,9 @@ export default function CafeDemoPage() {
             </div>
             <span className="hidden text-sm text-[#7A7060] md:block">250g · 전국 택배</span>
           </MotionReveal>
-          <div className="grid gap-6 md:grid-cols-3">
-            {BEANS.map((b, i) => (
-              <MotionReveal key={b.name} delay={i * 0.08}>
-                <div className="flex h-full flex-col gap-3 rounded-3xl border border-[#E3D9C8] bg-[#FBF8F2] p-8">
-                  <span className="text-xs tracking-[0.25em] text-[#A2937B]">{b.origin}</span>
-                  <h3 className="font-serif text-2xl text-[#2B2420]">{b.name}</h3>
-                  <p className="text-sm text-[#7A7060]">{b.notes}</p>
-                  <div className="mt-auto flex items-end justify-between border-t border-[#E3D9C8] pt-4">
-                    <span className="text-xs text-[#A2937B]">{b.roast} · 250g</span>
-                    <span className="font-serif text-xl text-[#2B2420]">{b.price}원</span>
-                  </div>
-                </div>
-              </MotionReveal>
-            ))}
-          </div>
+          <MotionReveal>
+            <BeanStore />
+          </MotionReveal>
         </div>
       </section>
 
@@ -286,9 +299,10 @@ export default function CafeDemoPage() {
                   </a>
                 </dd>
               </div>
-              <div className="flex flex-col gap-1">
+              <div className="flex flex-col gap-2">
                 <dt className="text-sm tracking-wide text-[#8A7C68]">영업시간</dt>
                 <dd className="text-lg">매일 08:00 – 22:00 (연중무휴)</dd>
+                <CafeStatus variant="light" className="mt-1 w-fit" />
               </div>
               <div className="flex flex-col gap-1">
                 <dt className="text-sm tracking-wide text-[#8A7C68]">인스타그램</dt>

@@ -80,10 +80,11 @@ export const portfolio: PortfolioCase[] = [
     intro:
       "오픈을 앞둔 스페셜티 카페의 온라인 공간입니다. 원두와 공간의 분위기를 사진과 여백으로 전하고, 방문으로 이어지도록 매장 정보를 강조했습니다.",
     features: [
-      "브랜드 스토리·메뉴 소개",
-      "매장 위치·영업 시간",
-      "인스타그램 피드 연동",
-      "이벤트·시즌 메뉴 섹션",
+      "카테고리 전환 메뉴판 · 사진 갤러리 라이트박스",
+      "원두 온라인 스토어 (장바구니·게스트 체크아웃 데모)",
+      "현재 시각 기준 실시간 영업 상태 표시",
+      "방문 예약·픽업 주문 폼",
+      "브랜드 스토리·인스타그램 피드·오시는 길",
     ],
     designPoints: [
       {
@@ -91,14 +92,18 @@ export const portfolio: PortfolioCase[] = [
         body: "UI 크롬을 뒤로 물리고 원두·공간 사진이 화면을 이끌게 구성했습니다.",
       },
       {
+        title: "차분하지만 살아있는 모션",
+        body: "히어로 Ken Burns·스팀 모티프·세리프 마퀴·카운트업으로, 카페 톤을 해치지 않는 선에서 생동감을 더했습니다.",
+      },
+      {
         title: "감성과 정보의 균형",
-        body: "분위기만 강조하지 않고 위치·시간 같은 실용 정보를 또렷하게 전달합니다.",
+        body: "분위기만 강조하지 않고 위치·시간·주문 같은 실용 정보를 또렷하게 전달합니다.",
       },
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
     responsive:
       "모바일에서 사진이 시원하게 보이도록 비율과 여백을 조정했습니다. 데스크톱의 넓은 히어로가 모바일에선 세로로 자연스럽게 쌓입니다.",
-    responsiveShots: ["/demo/cafe/shot-desktop.jpg", "/demo/cafe/shot-mobile.jpg"],
+    responsiveShots: ["/demo/cafe/shot-desktop-2.jpg", "/demo/cafe/shot-mobile-2.jpg"],
     demoUrl: "/demo/cafe",
   },
   {
