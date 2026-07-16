@@ -1,6 +1,6 @@
 import { Section } from "@/components/common/section";
 import { CtaBand } from "@/components/common/cta-band";
-import { PortfolioGrid } from "@/features/portfolio/portfolio-grid";
+import { PortfolioFilter } from "@/features/portfolio/portfolio-filter";
 import { ROUTES } from "@/lib/routes";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -21,7 +21,7 @@ export default function PortfolioPage() {
         titleAs="h1"
         description="업종별로 이런 사이트를 만듭니다. 카드를 눌러 자세히 보세요."
       >
-        <PortfolioGrid />
+        <PortfolioFilter />
       </Section>
       <CtaBand
         title="이런 사이트가 필요하신가요?"

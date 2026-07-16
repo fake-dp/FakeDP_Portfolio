@@ -299,6 +299,105 @@ export const portfolio: PortfolioCase[] = [
     responsive:
       "유입 다수가 모바일인 캠페인 특성상 모바일 화면을 먼저 다듬었습니다.",
   },
+  {
+    slug: "ajae",
+    title: "아재 테스트",
+    label: "재미",
+    category: "fun",
+    contactType: "custom",
+    summary: "신조어·밈 단어로 '아재력'을 측정하는 미니 퀴즈",
+    thumbnail: "/portfolio/ajae-desktop.jpg",
+    hero: "/portfolio/ajae-desktop.jpg",
+    intro:
+      "요즘 신조어·줄임말·밈 단어의 뜻을 맞히며 '아재력'을 확인하는 미니 퀴즈입니다. 108문항 풀에서 매 회차 10문제를 랜덤 출제해 다시 풀어도 지루하지 않게 만들었습니다. 재미로 만든 개인 토이 프로젝트입니다.",
+    features: [
+      "108문항 중 매 회차 10문제 랜덤 출제",
+      "뜻 맞히기·빈칸·상황·OX 등 다양한 유형",
+      "점수 기반 아재력 결과",
+      "가볍게 즐기는 원페이지 플로우",
+    ],
+    designPoints: [
+      {
+        title: "다크 + 옐로우 대비",
+        body: "검은 배경에 옐로우 포인트로 시선을 CTA에 모으고, 퀴즈다운 경쾌한 무드를 냈습니다.",
+      },
+      {
+        title: "랜덤 출제로 재방문 유도",
+        body: "매번 다른 문제가 나오게 해, 한 번 하고 끝나지 않는 반복 재미를 설계했습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "한 손으로 즐기는 콘텐츠라 모바일 세로 화면을 기준으로 다듬었습니다.",
+    responsiveShots: ["/portfolio/ajae-desktop.jpg", "/portfolio/ajae-mobile.jpg"],
+    demoUrl: "https://ajae-test.vercel.app/",
+  },
+  {
+    slug: "factbomb",
+    title: "얼굴팩폭 AI",
+    label: "재미",
+    category: "fun",
+    contactType: "custom",
+    summary: "사진 속 첫인상·사진빨을 냉정하게 분석하는 재미용 툴",
+    thumbnail: "/portfolio/factbomb-desktop.jpg",
+    hero: "/portfolio/factbomb-desktop.jpg",
+    intro:
+      "얼굴 사진을 올리면 첫인상·사진빨·호감 포인트를 분석해주는 재미용 웹앱입니다. 정확도를 높이도록 촬영 가이드(정면·밝은 곳·한 명)를 안내하고, 결과를 읽기 좋게 정리했습니다. 개인 토이 프로젝트입니다.",
+    features: [
+      "드래그앤드롭 사진 업로드 (jpg·png·webp)",
+      "첫인상·사진빨·호감 포인트 분석 결과",
+      "결과 정확도를 높이는 촬영 가이드",
+      "가볍게 공유하기 좋은 결과 화면",
+    ],
+    designPoints: [
+      {
+        title: "다크 + 핑크 무드",
+        body: "검은 배경에 핑크 포인트로 '팩폭'다운 위트를, 카드형 결과로 가독성을 잡았습니다.",
+      },
+      {
+        title: "업로드 실패를 줄이는 가이드",
+        body: "좋은 사진·피해야 할 사진을 미리 안내해 결과 품질과 만족도를 함께 높였습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "사진을 바로 올리는 흐름이라 모바일에서 업로드 영역을 크게 배치했습니다.",
+    responsiveShots: ["/portfolio/factbomb-desktop.jpg", "/portfolio/factbomb-mobile.jpg"],
+    demoUrl: "https://face-factbomb.vercel.app/",
+  },
+  {
+    slug: "gyeol",
+    title: "오늘의 결",
+    label: "재미",
+    category: "fun",
+    contactType: "custom",
+    summary: "사주를 오늘의 선택으로 — 바로 써먹는 조언 앱",
+    thumbnail: "/portfolio/gyeol-desktop.jpg",
+    hero: "/portfolio/gyeol-desktop.jpg",
+    intro:
+      "어려운 사주 풀이 대신, 오늘 바로 써먹을 수 있는 조언으로 바꿔주는 사주 기반 웹앱입니다. '나 사용설명서·오늘의 액션 카드·AI 고민 상담'으로 나눠, 로그인 없이 30초 만에 시작할 수 있게 만들었습니다. 재미로 만든 개인 토이 프로젝트입니다.",
+    features: [
+      "나 사용설명서 — 성향·관계 방식 정리",
+      "오늘의 액션 카드 — 할 것/피할 것 안내",
+      "AI 고민 상담 — 연애·일·돈·관계",
+      "로그인 없이 30초 만에 시작",
+    ],
+    designPoints: [
+      {
+        title: "다크 + 퍼플 무드",
+        body: "사주 특유의 신비로운 분위기를 검은 배경 위 보라 포인트로 담되, 과하지 않게 정돈했습니다.",
+      },
+      {
+        title: "사주를 '조언'으로 번역",
+        body: "명리 용어 대신 오늘 바로 실행할 액션으로 바꿔, 진입장벽을 낮추고 재미를 높였습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "처음부터 모바일 세로 화면을 기준으로 설계해, 한 손으로 술술 넘어가도록 다듬었습니다.",
+    responsiveShots: ["/portfolio/gyeol-desktop.jpg", "/portfolio/gyeol-mobile.jpg"],
+    demoUrl: "https://today-gyeol.vercel.app/",
+  },
 ];
 
 /** 대표 포트폴리오 3종(Home 노출용, 03-2). 실제 프로젝트(게임·카페) 우선. */

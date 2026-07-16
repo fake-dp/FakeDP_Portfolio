@@ -1,7 +1,7 @@
 // 05-7-1 콘텐츠 타입 정의. content/*.ts가 이 타입을 구현한다.
 import type { ContactType } from "@/lib/contact-types";
 
-/** 포트폴리오 slug/카테고리. game은 실제 프로젝트(Weird Arcade)로 추가. */
+/** 포트폴리오 필터 카테고리. 한 카테고리에 여러 케이스가 올 수 있다(fun 등). */
 export type PortfolioCategory =
   | "hospital"
   | "cafe"
@@ -10,10 +10,11 @@ export type PortfolioCategory =
   | "admin"
   | "landing"
   | "game"
-  | "fitness";
+  | "fitness"
+  | "fun";
 
 export interface PortfolioCase {
-  slug: PortfolioCategory; // = S-3 slug (6종)
+  slug: string; // 라우팅용 고유 slug (/portfolio/[slug]). category와 분리(1:N 허용).
   title: string; // 케이스명
   label: string; // 유형 라벨(뱃지): 병원/카페...
   category: PortfolioCategory; // 필터 값
