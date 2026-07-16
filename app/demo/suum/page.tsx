@@ -1,6 +1,14 @@
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { BreathingGuide } from "./_components/breathing-guide";
 import { ClassSchedule } from "./_components/class-schedule";
+import { SuumMap } from "./_components/suum-map";
+
+const BENEFITS = [
+  { no: "01", title: "긴장한 몸을 풀어요", desc: "굳은 어깨와 허리, 바른 정렬과 스트레칭으로 하루의 무게를 내려놓습니다." },
+  { no: "02", title: "마음이 차분해져요", desc: "호흡에 집중하는 동안 생각이 가라앉고, 불안과 스트레스가 옅어집니다." },
+  { no: "03", title: "잠이 깊어져요", desc: "이완과 규칙적인 수련이 수면의 질을 높여 아침이 가벼워집니다." },
+  { no: "04", title: "나에게 돌아와요", desc: "잠시 멈추는 시간이 쌓여, 바쁜 일상 속에서도 중심을 잃지 않게 합니다." },
+];
 
 const CLASSES = [
   { name: "하타 요가", desc: "기본 자세와 호흡으로 몸의 균형을 찾습니다.", level: "입문" },
@@ -67,6 +75,33 @@ export default function SuumPage() {
             호흡을 먼저 배웁니다.
           </p>
         </MotionReveal>
+      </section>
+
+      {/* ── Benefits ── */}
+      <section className="mx-auto max-w-5xl px-6 pb-24 md:pb-32">
+        <MotionReveal className="mb-14">
+          <p className="mb-4 text-sm tracking-[0.3em] text-[#78826A]">WHY YOGA</p>
+          <h2 className="font-[family-name:var(--font-suum-serif)] text-4xl text-[#33302A] md:text-5xl">
+            요가가 건네는 것
+          </h2>
+        </MotionReveal>
+        <div className="grid gap-x-12 gap-y-12 sm:grid-cols-2">
+          {BENEFITS.map((b, i) => (
+            <MotionReveal key={b.no} delay={(i % 2) * 0.08}>
+              <div className="flex gap-6">
+                <span className="font-[family-name:var(--font-suum-serif)] text-2xl text-[#B6BCA6]">
+                  {b.no}
+                </span>
+                <div>
+                  <h3 className="font-[family-name:var(--font-suum-serif)] text-xl text-[#33302A]">
+                    {b.title}
+                  </h3>
+                  <p className="mt-2 leading-relaxed text-[#6B675E]">{b.desc}</p>
+                </div>
+              </div>
+            </MotionReveal>
+          ))}
+        </div>
       </section>
 
       {/* ── Breathing (interactive) ── */}
@@ -235,11 +270,7 @@ export default function SuumPage() {
             </dl>
           </MotionReveal>
           <MotionReveal delay={0.1}>
-            <div className="grid aspect-[4/3] place-items-center rounded-2xl border border-[#DCD7CB] bg-[#EAE6DD]">
-              <span className="font-[family-name:var(--font-suum-serif)] text-2xl tracking-[0.3em] text-[#9AA286]">
-                SUUM
-              </span>
-            </div>
+            <SuumMap className="aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DCD7CB]" />
           </MotionReveal>
         </div>
       </section>
