@@ -497,6 +497,39 @@ export const portfolio: PortfolioCase[] = [
     responsiveShots: ["/portfolio/momeokjing-desktop.jpg", "/portfolio/momeokjing-mobile.jpg"],
     demoUrl: "https://momeokjing-5nug.vercel.app/",
   },
+  {
+    slug: "bolt",
+    title: "BOLT & BEAN",
+    label: "카페",
+    category: "cafe",
+    contactType: "business",
+    summary: "같은 업종, 정반대 톤 — 네오브루탈 팝 디저트 카페",
+    thumbnail: "/portfolio/bolt-desktop.jpg",
+    hero: "/portfolio/bolt-desktop.jpg",
+    intro:
+      "차분한 스페셜티 카페(브루 스탠드)와 같은 '카페' 업종을 완전히 반대 톤으로 풀어낸 데모입니다. 원색 색블록·두꺼운 검정 보더·하드 섀도우·청키 타이포로 시끄럽고 달콤한 팝 디저트 카페를 구현해, 같은 분야도 브랜드에 따라 얼마나 다르게 만들 수 있는지 보여줍니다.",
+    features: [
+      "드링크 빌더 — 베이스·우유·토핑 선택 시 컵·가격 실시간 반영",
+      "펀치 카드 로열티 — 눌러서 도장 적립(앱 없이)",
+      "색블록 메뉴판 · 청키 마퀴 티커",
+      "네오브루탈 인터랙션(하드 섀도우·프레스 효과)",
+    ],
+    designPoints: [
+      {
+        title: "같은 업종, 정반대 아이덴티티",
+        body: "브루 스탠드의 크림·명조·정적 톤과 정확히 대비되게, 원색·청키·에너지로 설계해 디자인 범위를 증명합니다.",
+      },
+      {
+        title: "노는 맛이 있는 인터랙션",
+        body: "드링크 빌더·펀치 카드처럼 '만지고 싶은' 요소로 체류와 재미를 끌어올렸습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "색블록과 하드 섀도우를 유지하면서, 모바일에선 카드가 세로로 시원하게 쌓이도록 재배치했습니다.",
+    responsiveShots: ["/portfolio/bolt-desktop.jpg", "/portfolio/bolt-mobile.jpg"],
+    demoUrl: "/demo/bolt",
+  },
 ];
 
 /** 대표 포트폴리오 3종(Home 노출용, 03-2). 실제 프로젝트(게임·카페) 우선. */
