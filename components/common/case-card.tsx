@@ -17,7 +17,7 @@ export function CaseCard({ case: c }: CaseCardProps) {
   return (
     <Link
       href={ROUTES.portfolioCase(c.slug)}
-      className="group block overflow-hidden rounded-card border border-border bg-background transition-all duration-200 ease-out-soft hover:-translate-y-0.5 hover:border-border-strong hover:shadow-[0_8px_24px_-12px_rgba(17,17,17,0.10)]"
+      className="group flex h-full flex-col overflow-hidden rounded-card border border-border bg-background transition-all duration-200 ease-out-soft hover:-translate-y-0.5 hover:border-border-strong hover:shadow-[0_8px_24px_-12px_rgba(17,17,17,0.10)]"
     >
       {/* 썸네일: 이미지 없거나 로드 실패 시 브랜드 블록 + 라벨(03-11-9). */}
       <ImageWithFallback
@@ -27,7 +27,8 @@ export function CaseCard({ case: c }: CaseCardProps) {
         sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
         className="aspect-[16/10] w-full"
       />
-      <div className="flex flex-col gap-2 p-6">
+      {/* flex-1 로 내용 영역이 남는 높이를 채워 카드 하단이 항상 정렬됨(글자수 무관). */}
+      <div className="flex flex-1 flex-col gap-2 p-6">
         <Badge
           variant="secondary"
           className="w-fit rounded-full bg-neutral-100 font-medium text-neutral-700"
