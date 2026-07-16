@@ -35,8 +35,19 @@ export default function SuumPage() {
   return (
     <main>
       {/* ── Hero ── */}
-      <section className="relative flex min-h-screen items-center overflow-hidden">
-        <div className="pointer-events-none absolute -right-24 top-1/4 -z-0 size-[32rem] rounded-full bg-[#E2E5D8] blur-3xl" />
+      <section className="relative isolate flex min-h-screen items-center overflow-hidden">
+        {/* 배경: 요가 장면 */}
+        <Image
+          src="/demo/suum/hero.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="-z-10 object-cover object-center"
+        />
+        {/* 좌측 텍스트 가독성용 밝은 스크림(좌 30%까지 불투명 → 오른쪽 이미지 노출) */}
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,#F2EFE9_0%,#F2EFE9_30%,rgba(242,239,233,0.35)_62%,rgba(242,239,233,0)_100%)]" />
+        <div className="absolute inset-x-0 top-0 -z-10 h-24 bg-gradient-to-b from-[#F2EFE9]/50 to-transparent" />
         <div className="relative z-10 mx-auto w-full max-w-5xl px-6 pt-24">
           <MotionReveal>
             <p className="mb-6 text-sm tracking-[0.4em] text-[#78826A]">YOGA &amp; PILATES STUDIO</p>
