@@ -47,6 +47,16 @@ export function PortfolioFilter({ cases = portfolio }: { cases?: PortfolioCase[]
     return () => io.disconnect();
   }, []);
 
+  // 필터 클릭 시: 스크롤이 결과 상단보다 아래에 있으면 상단으로 올려줌
+  // (끝까지 내린 상태에서 필터를 눌러도 결과가 안 보이던 문제 해결)
+  const onSelect = (key: string) => {
+    setActive(key);
+    const el = sentinelRef.current;
+    if (!el) return;
+    const y = el.getBoundingClientRect().top + window.scrollY - 80; // 헤더(72px) 여유
+    if (window.scrollY > y) window.scrollTo({ top: y, behavior: "smooth" });
+  };
+
   return (
     <div className="flex flex-col gap-6">
       <div ref={sentinelRef} aria-hidden className="h-0" />
@@ -69,7 +79,7 @@ export function PortfolioFilter({ cases = portfolio }: { cases?: PortfolioCase[]
             return (
               <button
                 key={f.key}
-                onClick={() => setActive(f.key)}
+                onClick={() => onSelect(f.key)}
                 aria-pressed={on}
                 className={cn(
                   "relative shrink-0 rounded-full px-4 py-2 text-body-sm transition-colors",
