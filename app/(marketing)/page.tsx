@@ -2,6 +2,7 @@ import { Hero } from "@/features/home/hero";
 import { ValueGrid } from "@/features/home/value-grid";
 import { ServicesSummary } from "@/features/home/services-summary";
 import { FeaturedPortfolio } from "@/features/home/featured-portfolio";
+import { MakerBand } from "@/features/home/maker-band";
 import { ProcessSummary } from "@/features/home/process-summary";
 import { CtaBand } from "@/components/common/cta-band";
 import { ROUTES } from "@/lib/routes";
@@ -14,6 +15,7 @@ export default function HomePage() {
       <ValueGrid />
       <ServicesSummary />
       <FeaturedPortfolio />
+      <MakerBand />
       <ProcessSummary />
       <CtaBand
         title="프로젝트, 편하게 물어보세요."
