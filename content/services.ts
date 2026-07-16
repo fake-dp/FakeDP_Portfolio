@@ -9,7 +9,6 @@ export const services: ServiceItem[] = [
     desc: "하나의 목적에 집중한, 전환을 위한 단일 페이지.",
     includes: ["핵심 메시지 구성", "반응형", "기본 SEO", "문의·CTA 연결"],
     recommendedFor: "캠페인·신제품·이벤트를 빠르게 알려야 하는 분",
-    caseSlug: "landing",
     contactType: "landing",
   },
   {

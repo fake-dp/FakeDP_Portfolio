@@ -8,7 +8,6 @@ export type PortfolioCategory =
   | "shop"
   | "ai-saas"
   | "admin"
-  | "landing"
   | "game"
   | "fitness"
   | "fun"

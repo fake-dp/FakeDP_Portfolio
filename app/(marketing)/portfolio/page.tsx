@@ -7,7 +7,7 @@ import { buildMetadata } from "@/lib/metadata";
 export const metadata = buildMetadata({
   title: "Portfolio",
   description:
-    "병원 홈페이지·카페 홈페이지·쇼핑몰·AI 서비스·관리자·랜딩페이지 — 업종별 웹사이트 제작 사례.",
+    "카페·피트니스·병원·쇼핑몰·AI 서비스·관리자 — 업종별 웹사이트 제작 사례.",
   path: "/portfolio",
 });
 

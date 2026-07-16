@@ -269,37 +269,6 @@ export const portfolio: PortfolioCase[] = [
       "주로 데스크톱에서 쓰이지만, 좁은 화면에서도 표가 무너지지 않도록 처리했습니다.",
   },
   {
-    slug: "landing",
-    title: "런치 랜딩",
-    label: "랜딩",
-    category: "landing",
-    contactType: "landing",
-    summary: "전환에 집중한 신제품 캠페인 랜딩페이지",
-    thumbnail: "/portfolio/landing-thumb.png",
-    hero: "/portfolio/landing-hero.png",
-    intro:
-      "신제품 출시 캠페인을 위한 단일 랜딩페이지입니다. 핵심 메시지를 위에서 아래로 한 흐름으로 엮어, 방문자가 곧장 행동하도록 설계했습니다.",
-    features: [
-      "히어로·핵심 메시지",
-      "기능·혜택 요약",
-      "사회적 증거 섹션",
-      "전환 CTA·문의 연결",
-    ],
-    designPoints: [
-      {
-        title: "하나의 목적, 하나의 흐름",
-        body: "산만함을 걷어내고, 스크롤을 따라 자연스럽게 전환으로 향하게 했습니다.",
-      },
-      {
-        title: "빠른 첫 화면",
-        body: "위쪽 화면의 모션을 절제해 로딩을 빠르게, 첫인상을 또렷하게 잡았습니다.",
-      },
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
-    responsive:
-      "유입 다수가 모바일인 캠페인 특성상 모바일 화면을 먼저 다듬었습니다.",
-  },
-  {
     slug: "ajae",
     title: "아재 테스트",
     label: "재미",
