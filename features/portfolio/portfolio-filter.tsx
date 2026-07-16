@@ -108,8 +108,9 @@ export function PortfolioFilter({ cases = portfolio }: { cases?: PortfolioCase[]
       </p>
 
       {/* 그리드 (필터 전환 시 재배치 애니메이션) */}
+      {/* initial={false}: 첫 렌더는 애니메이션 없이 보이는 상태로 → SSR/모바일에서 카드가 opacity:0에 갇히는 문제 방지. 필터 전환 시엔 정상 애니메이션. */}
       <motion.div layout className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        <AnimatePresence mode="popLayout">
+        <AnimatePresence mode="popLayout" initial={false}>
           {visible.map((c) => (
             <motion.div
               key={c.slug}

@@ -8,10 +8,11 @@ export default function MarketingLayout({
   children: React.ReactNode;
 }) {
   return (
-    <>
+    <div className="flex min-h-screen flex-col">
       <Header />
-      <main className="min-h-screen">{children}</main>
+      {/* flex-1: 콘텐츠가 짧아도 푸터가 화면 바닥에 붙고, min-h-screen처럼 강제 스크롤/공백이 생기지 않음. */}
+      <main className="flex-1">{children}</main>
       <Footer />
-    </>
+    </div>
   );
 }
