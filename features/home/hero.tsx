@@ -67,8 +67,8 @@ export function Hero() {
         {/* 우: 실제 데모 목업 (모바일에선 숨김 — 아래 섹션에서 충분히 노출) */}
         <div className="relative hidden lg:block">
           <DeviceMockup
-            desktop="/demo/cafe/shot-desktop-2.jpg"
-            mobile="/demo/cafe/shot-mobile-2.jpg"
+            desktop="/portfolio/fitness-desktop-3.jpg"
+            mobile="/portfolio/fitness-mobile-3.jpg"
           />
         </div>
       </Container>
