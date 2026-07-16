@@ -530,6 +530,39 @@ export const portfolio: PortfolioCase[] = [
     responsiveShots: ["/portfolio/bolt-desktop.jpg", "/portfolio/bolt-mobile.jpg"],
     demoUrl: "/demo/bolt",
   },
+  {
+    slug: "suum",
+    title: "SUUM",
+    label: "피트니스",
+    category: "fitness",
+    contactType: "business",
+    summary: "여백과 호흡으로 채운 요가·필라테스 스튜디오",
+    thumbnail: "/portfolio/suum-desktop.jpg",
+    hero: "/portfolio/suum-desktop.jpg",
+    intro:
+      "도심 속 작은 요가·필라테스 스튜디오 ‘SUUM(숨)’의 브랜드 사이트입니다. 세이지 톤과 섬세한 명조, 넉넉한 여백으로 ‘천천히, 깊게’ 호흡하는 스튜디오의 분위기를 담았습니다. 방문자가 클래스를 둘러보고 시간표에서 원하는 수업을 예약하는 흐름까지 설계했습니다.",
+    features: [
+      "함께 호흡하는 인터랙티브 브리딩 가이드(들숨·날숨)",
+      "요일별 주간 시간표 + 클래스 예약",
+      "클래스 소개·멤버십·선생님",
+      "차분한 모션과 여백 중심의 에디토리얼 레이아웃",
+    ],
+    designPoints: [
+      {
+        title: "여백으로 만드는 고요함",
+        body: "세이지 그린과 섬세한 명조, 넉넉한 여백으로 서두르지 않는 스튜디오의 호흡을 화면에 옮겼습니다.",
+      },
+      {
+        title: "브랜드가 되는 인터랙션",
+        body: "‘함께 호흡하기’ 브리딩 가이드를 중심에 두어, 정보 전달을 넘어 브랜드 경험 자체를 전합니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "여백과 타이포의 리듬을 유지하면서, 모바일에선 시간표와 클래스가 세로로 편안하게 읽히도록 재배치했습니다.",
+    responsiveShots: ["/portfolio/suum-desktop.jpg", "/portfolio/suum-mobile.jpg"],
+    demoUrl: "/demo/suum",
+  },
 ];
 
 /** 대표 포트폴리오 3종(Home 노출용, 03-2). 실제 프로젝트(게임·카페) 우선. */
