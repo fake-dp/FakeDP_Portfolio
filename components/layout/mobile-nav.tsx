@@ -17,14 +17,19 @@ import { ROUTES } from "@/lib/routes";
 import { cn } from "@/lib/utils";
 
 // 모바일/태블릿 내비(< lg). shadcn Sheet + 하단 고정 [문의하기](03-11-1).
-export function MobileNav() {
+export function MobileNav({ light = false }: { light?: boolean }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" aria-label="메뉴 열기" className="lg:hidden">
+        <Button
+          variant="ghost"
+          size="icon"
+          aria-label="메뉴 열기"
+          className={cn("lg:hidden", light && "text-white hover:bg-white/10 hover:text-white")}
+        >
           <Menu className="size-5" />
         </Button>
       </SheetTrigger>

@@ -23,6 +23,9 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // 홈은 다크 히어로 → 최상단에선 헤더를 흰 글씨로(스크롤하면 원래대로).
+  const overHero = pathname === ROUTES.home && !scrolled;
+
   return (
     <header
       className={cn(
@@ -35,7 +38,10 @@ export function Header() {
       <Container className="flex h-full items-center justify-between">
         <Link
           href={ROUTES.home}
-          className="text-[20px] font-bold tracking-[-0.02em] text-neutral-900"
+          className={cn(
+            "text-[20px] font-bold tracking-[-0.02em] transition-colors",
+            overHero ? "text-white" : "text-neutral-900",
+          )}
         >
           Fake DP
         </Link>
@@ -51,9 +57,13 @@ export function Header() {
                 aria-current={active ? "page" : undefined}
                 className={cn(
                   "rounded-lg px-3 py-2 text-[15px] font-medium transition-colors",
-                  active
-                    ? "text-neutral-900"
-                    : "text-neutral-600 hover:text-neutral-900",
+                  overHero
+                    ? active
+                      ? "text-white"
+                      : "text-white/70 hover:text-white"
+                    : active
+                      ? "text-neutral-900"
+                      : "text-neutral-600 hover:text-neutral-900",
                 )}
               >
                 {item.label}
@@ -66,7 +76,7 @@ export function Header() {
           <Button asChild size="sm">
             <Link href={ROUTES.contact}>문의하기</Link>
           </Button>
-          <MobileNav />
+          <MobileNav light={overHero} />
         </div>
       </Container>
     </header>
