@@ -19,12 +19,12 @@ export function Hero() {
     <section className="relative isolate -mt-[72px] overflow-hidden bg-[#0B0B0D]">
       {/* 배경 이미지 */}
       <Image
-        src="/home/hero-bg.jpg"
+        src="/home/hero-bg-2.jpg"
         alt=""
         fill
         priority
         sizes="100vw"
-        className="-z-10 object-cover object-center opacity-[0.55]"
+        className="-z-10 object-cover object-center opacity-70"
       />
       {/* 좌측 텍스트 가독성용 스크림(좌→우 어둡게) */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#0B0B0D] via-[#0B0B0D]/85 to-transparent" />
