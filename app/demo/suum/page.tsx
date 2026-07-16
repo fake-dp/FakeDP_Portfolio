@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { BreathingGuide } from "./_components/breathing-guide";
 import { ClassSchedule } from "./_components/class-schedule";
@@ -24,10 +25,10 @@ const PLANS = [
 ];
 
 const TEACHERS = [
-  { name: "김수아", role: "하타 · 빈야사" },
-  { name: "이서연", role: "플로우 · 명상" },
-  { name: "박지호", role: "인 요가 · 밸런스" },
-  { name: "정하늘", role: "필라테스 · 코어" },
+  { name: "김수아", role: "하타 · 빈야사", photo: "/demo/suum/suum-1.jpg" },
+  { name: "이서연", role: "플로우 · 명상", photo: "/demo/suum/suum-2.jpg" },
+  { name: "박지호", role: "인 요가 · 밸런스", photo: "/demo/suum/suum-3.jpg" },
+  { name: "정하늘", role: "필라테스 · 코어", photo: "/demo/suum/suum-4.jpg" },
 ];
 
 export default function SuumPage() {
@@ -230,10 +231,14 @@ export default function SuumPage() {
             {TEACHERS.map((t) => (
               <MotionReveal key={t.name}>
                 <div className="flex flex-col gap-3">
-                  <div className="grid aspect-[3/4] place-items-center rounded-2xl bg-[#DDE0D3]">
-                    <span className="font-[family-name:var(--font-suum-serif)] text-4xl text-[#9AA286]">
-                      {t.name[0]}
-                    </span>
+                  <div className="relative aspect-[3/4] overflow-hidden rounded-2xl bg-[#DDE0D3]">
+                    <Image
+                      src={t.photo}
+                      alt={`${t.name} 선생님`}
+                      fill
+                      sizes="(max-width: 768px) 50vw, 25vw"
+                      className="object-cover object-top"
+                    />
                   </div>
                   <div>
                     <p className="font-[family-name:var(--font-suum-serif)] text-lg text-[#33302A]">
