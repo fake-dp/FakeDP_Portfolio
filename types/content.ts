@@ -11,7 +11,9 @@ export type PortfolioCategory =
   | "landing"
   | "game"
   | "fitness"
-  | "fun";
+  | "fun"
+  | "finance"
+  | "life";
 
 export interface PortfolioCase {
   slug: string; // 라우팅용 고유 slug (/portfolio/[slug]). category와 분리(1:N 허용).

@@ -398,6 +398,105 @@ export const portfolio: PortfolioCase[] = [
     responsiveShots: ["/portfolio/gyeol-desktop.jpg", "/portfolio/gyeol-mobile.jpg"],
     demoUrl: "https://today-gyeol.vercel.app/",
   },
+  {
+    slug: "sellmate",
+    title: "SellMate",
+    label: "AI SaaS",
+    category: "ai-saas",
+    contactType: "custom",
+    summary: "키워드만 넣으면 '이 상품 팔릴까'를 AI가 분석하는 셀러 도구",
+    thumbnail: "/portfolio/sellmate-desktop.jpg",
+    hero: "/portfolio/sellmate-desktop.jpg",
+    intro:
+      "이커머스 셀러를 위한 AI 상품 분석 도구입니다. 키워드 하나로 시장성·수익성·성장성을 점수화하고, 실행 계획과 엑셀 리포트까지 만들어 '팔지 말지'를 데이터로 판단하도록 돕습니다. 직접 기획·설계·구현한 개인 프로젝트입니다.",
+    features: [
+      "키워드 → 시장성·수익성·성장성 점수화(Opportunity Score)",
+      "네이버 실시간 데이터 기반 시장 분석",
+      "5가지 분석 · 4종 실행 가이드",
+      "30초 분석 · 엑셀 리포트 다운로드",
+    ],
+    designPoints: [
+      {
+        title: "복잡한 판단을 점수 하나로",
+        body: "여러 지표를 Opportunity Score로 압축해, 셀러가 한눈에 의사결정하도록 시각화했습니다.",
+      },
+      {
+        title: "분석에서 실행까지",
+        body: "분석으로 끝내지 않고 실행 계획·엑셀 템플릿으로 연결해 바로 써먹을 수 있게 했습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "데스크톱 대시보드를 기준으로, 핵심 점수는 모바일에서도 바로 보이도록 재배치했습니다.",
+    responsiveShots: ["/portfolio/sellmate-desktop.jpg", "/portfolio/sellmate-mobile.jpg"],
+    demoUrl: "https://sell-mate-vn7r.vercel.app/",
+  },
+  {
+    slug: "jurini",
+    title: "주리니코치",
+    label: "재테크",
+    category: "finance",
+    contactType: "custom",
+    summary: "초보 투자자에게 '뭘 살지'를 알려주는 ETF 코치",
+    thumbnail: "/portfolio/jurini-desktop.jpg",
+    hero: "/portfolio/jurini-desktop.jpg",
+    intro:
+      "어려운 차트·분석 대신 '매달 뭘 얼마나 살지'만 딱 알려주는 초보 투자자용 ETF 코치입니다. 5개 질문으로 맞춤 포트폴리오를 만들고, 월간 투자 계획·포트폴리오 점검·리밸런싱까지 쉬운 말로 안내합니다. 개인 프로젝트입니다.",
+    features: [
+      "5개 질문으로 맞춤 ETF 포트폴리오 생성",
+      "매달 뭘 얼마나 살지 월간 투자 계획",
+      "현재 비중 점검 · 쉬운 리밸런싱 안내",
+      "로그인 없이 3분이면 완성",
+    ],
+    designPoints: [
+      {
+        title: "숫자 공포를 줄이는 톤",
+        body: "차트 대신 '할 것'만 남기고, 밝은 블루로 신뢰감 있게 정리해 초보의 진입장벽을 낮췄습니다.",
+      },
+      {
+        title: "3분이면 끝나는 온보딩",
+        body: "5문항 한 흐름으로 결과까지 빠르게 이어, 이탈 없이 포트폴리오를 받게 했습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "질문에 답하며 진행하는 흐름이라, 모바일 세로에서 한 문항씩 편하게 넘어가도록 다듬었습니다.",
+    responsiveShots: ["/portfolio/jurini-desktop.jpg", "/portfolio/jurini-mobile.jpg"],
+    demoUrl: "https://jurini-coach.vercel.app",
+  },
+  {
+    slug: "momeokjing",
+    title: "모먹징",
+    label: "생활",
+    category: "life",
+    contactType: "custom",
+    summary: "위치 기반으로 '뭐 먹지'를 해결해주는 맛집 추천 앱",
+    thumbnail: "/portfolio/momeokjing-desktop.jpg",
+    hero: "/portfolio/momeokjing-desktop.jpg",
+    intro:
+      "'뭐 먹지'를 대신 정해주는 위치 기반 맛집 추천 앱입니다. 현재 위치나 주소로 가까운 곳을 찾아 추천하고, 방문 기록과 즐겨찾기로 다음 선택까지 이어지게 했습니다. 개인 프로젝트입니다.",
+    features: [
+      "현재 위치·주소 기반 주변 추천",
+      "방문 기록 저장",
+      "즐겨찾기 관리",
+      "홈·기록·즐겨찾기 하단 탭 구조",
+    ],
+    designPoints: [
+      {
+        title: "고민 시간을 줄이는 원탭 추천",
+        body: "위치만 잡으면 곧장 추천으로 이어져, 매번 반복되는 '뭐 먹지' 결정 피로를 줄였습니다.",
+      },
+      {
+        title: "앱 같은 모바일 UX",
+        body: "하단 탭 내비게이션으로 네이티브 앱에 가까운 사용감을 냈습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "모바일 앱처럼 하단 탭을 두고, 한 손 사용을 기준으로 설계했습니다.",
+    responsiveShots: ["/portfolio/momeokjing-desktop.jpg", "/portfolio/momeokjing-mobile.jpg"],
+    demoUrl: "https://momeokjing-5nug.vercel.app/",
+  },
 ];
 
 /** 대표 포트폴리오 3종(Home 노출용, 03-2). 실제 프로젝트(게임·카페) 우선. */
