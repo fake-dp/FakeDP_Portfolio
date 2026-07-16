@@ -79,7 +79,7 @@ export default function SuumPage() {
       </section>
 
       {/* ── Benefits ── */}
-      <section className="mx-auto max-w-5xl px-6 pb-24 pt-16 md:pb-32 md:pt-24">
+      <section className="mx-auto max-w-5xl px-6 pb-24 pt-24 md:pb-32 md:pt-40">
         <MotionReveal className="mb-14">
           <p className="mb-4 text-sm tracking-[0.3em] text-[#78826A]">WHY YOGA</p>
           <h2 className="font-[family-name:var(--font-suum-serif)] text-4xl text-[#33302A] md:text-5xl">
