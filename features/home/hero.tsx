@@ -24,7 +24,7 @@ export function Hero() {
         fill
         priority
         sizes="100vw"
-        className="-z-10 object-cover object-center"
+        className="-z-10 object-cover object-center opacity-[0.55]"
       />
       {/* 좌측 텍스트 가독성용 스크림(좌→우 어둡게) */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#0B0B0D] via-[#0B0B0D]/85 to-transparent" />
