@@ -1,20 +1,15 @@
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { BoltMarquee } from "./_components/bolt-marquee";
+import { BoltMenu } from "./_components/bolt-menu";
 import { DrinkBuilder } from "./_components/drink-builder";
 import { PunchCard } from "./_components/punch-card";
-
-const MENU = [
-  { emoji: "☕", name: "볼트 라떼", desc: "진한 샷 + 벨벳 우유", price: "5,000", bg: "#2B4DFF", fg: "#FFFCF2" },
-  { emoji: "🧋", name: "흑당 밀크티", desc: "쫀득 펄 듬뿍", price: "5,500", bg: "#FFE01B", fg: "#111" },
-  { emoji: "🍓", name: "딸기 크림", desc: "생딸기 + 크림 폭탄", price: "6,000", bg: "#FF5FA2", fg: "#111" },
-  { emoji: "🍰", name: "빈 케이크", desc: "묵직한 초코 파운드", price: "5,500", bg: "#111", fg: "#FFFCF2" },
-  { emoji: "🥐", name: "소금 크루아상", desc: "겉바속촉 버터결", price: "4,500", bg: "#4CAF50", fg: "#FFFCF2" },
-  { emoji: "🍪", name: "빅 청키 쿠키", desc: "손바닥만 한 사이즈", price: "4,000", bg: "#FF7A2F", fg: "#111" },
-];
+import { CartProvider } from "./_components/cart-context";
+import { CartBar } from "./_components/cart-bar";
 
 export default function BoltPage() {
   return (
-    <main>
+    <CartProvider>
+      <main>
       {/* ── Hero ── */}
       <section className="relative overflow-hidden border-b-[3px] border-[#111]">
         {/* 배경 색블록 (데스크톱만) */}
@@ -69,26 +64,9 @@ export default function BoltPage() {
             <h2 className="font-[family-name:var(--font-bolt-display)] text-5xl text-[#111] md:text-6xl">
               MENU
             </h2>
-            <p className="mt-3 font-medium text-[#111]/60">달지 않으면 섭섭한 시그니처들.</p>
+            <p className="mt-3 font-medium text-[#111]/60">달지 않으면 섭섭한 시그니처들. 담아서 픽업 주문까지.</p>
           </MotionReveal>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {MENU.map((m, i) => (
-              <MotionReveal key={m.name} delay={(i % 3) * 0.06}>
-                <div
-                  className="group flex h-full flex-col border-[3px] border-[#111] p-6 shadow-[5px_5px_0_0_#111] transition-transform hover:-translate-y-1"
-                  style={{ background: m.bg, color: m.fg }}
-                >
-                  <span className="text-5xl">{m.emoji}</span>
-                  <h3 className="mt-4 font-[family-name:var(--font-bolt-display)] text-2xl">{m.name}</h3>
-                  <p className="mt-1 text-sm opacity-80">{m.desc}</p>
-                  <div className="mt-5 flex items-center justify-between border-t-2 pt-3" style={{ borderColor: m.fg }}>
-                    <span className="text-sm font-bold opacity-70">250ml / ea</span>
-                    <span className="font-[family-name:var(--font-bolt-display)] text-xl">{m.price}</span>
-                  </div>
-                </div>
-              </MotionReveal>
-            ))}
-          </div>
+          <BoltMenu />
         </div>
       </section>
 
@@ -161,6 +139,8 @@ export default function BoltPage() {
           </div>
         </div>
       </section>
-    </main>
+      </main>
+      <CartBar />
+    </CartProvider>
   );
 }

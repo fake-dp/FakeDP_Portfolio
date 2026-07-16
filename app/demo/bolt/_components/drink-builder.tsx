@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import { useCart } from "./cart-context";
 
 type Opt = { id: string; name: string; price: number; color: string };
 
@@ -57,6 +58,7 @@ function OptButton({
 }
 
 export function DrinkBuilder() {
+  const { add } = useCart();
   const [base, setBase] = useState(BASES[0].id);
   const [milk, setMilk] = useState(MILKS[0].id);
   const [tops, setTops] = useState<string[]>([]);
@@ -68,6 +70,17 @@ export function DrinkBuilder() {
 
   const toggleTop = (id: string) =>
     setTops((t) => (t.includes(id) ? t.filter((x) => x !== id) : [...t, id]));
+
+  const drinkName = [
+    baseOpt.name,
+    milkOpt.id !== "none" ? milkOpt.name : null,
+    ...topOpts.map((t) => t.name),
+  ]
+    .filter(Boolean)
+    .join(" · ");
+
+  const addToCart = () =>
+    add({ key: `drink:${base}|${milk}|${tops.slice().sort().join(",")}`, name: drinkName, price: total });
 
   return (
     <div className="grid gap-8 md:grid-cols-[1fr_320px]">
@@ -127,7 +140,10 @@ export function DrinkBuilder() {
             {total.toLocaleString("ko-KR")}원
           </span>
         </div>
-        <button className="mt-4 w-full border-[3px] border-[#111] bg-[#2B4DFF] py-3 font-bold text-[#FFFCF2] shadow-[3px_3px_0_0_#111] transition-transform hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[1px_1px_0_0_#111]">
+        <button
+          onClick={addToCart}
+          className="mt-4 w-full border-[3px] border-[#111] bg-[#2B4DFF] py-3 font-bold text-[#FFFCF2] shadow-[3px_3px_0_0_#111] transition-transform hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[1px_1px_0_0_#111]"
+        >
           이 조합으로 담기
         </button>
       </div>
