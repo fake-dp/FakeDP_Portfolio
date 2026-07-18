@@ -4,6 +4,7 @@ import type { ContactType } from "@/lib/contact-types";
 /** 포트폴리오 필터 카테고리. 한 카테고리에 여러 케이스가 올 수 있다(fun 등). */
 export type PortfolioCategory =
   | "hospital"
+  | "beauty"
   | "cafe"
   | "shop"
   | "ai-saas"

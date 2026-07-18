@@ -104,6 +104,38 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/dental",
   },
   {
+    slug: "beauty",
+    title: "MUÉ 헤어&네일",
+    label: "뷰티",
+    category: "beauty",
+    contactType: "business",
+    summary: "디자이너를 골라 예약하는 헤어·네일 살롱 사이트",
+    thumbnail: "/demo/mue/hero.jpg",
+    hero: "/demo/mue/hero.jpg",
+    intro:
+      "헤어와 네일을 함께 다루는 살롱 ‘MUÉ’의 사이트입니다. 병원식 진료 예약과 다르게, ‘원하는 디자이너부터 고르는’ 예약 흐름과 작품 갤러리를 중심으로 살롱 특유의 감성을 담았습니다. 무드 플럼 톤과 세리프 타이포로 인스타 감성의 브랜드처럼 설계했습니다.",
+    features: [
+      "디자이너 우선 멀티스텝 예약 (디자이너 → 시술 → 날짜·시간 → 확인)",
+      "시술 메뉴 · 소요시간 · 가격 안내 (헤어/네일)",
+      "작품 갤러리 필터 (네일·헤어·컬러)",
+      "디자이너 프로필 · 방문 후기 · 오시는 길",
+    ],
+    designPoints: [
+      {
+        title: "디자이너부터 고르는 예약",
+        body: "진료항목이 아니라 사람(디자이너)을 먼저 고르는 살롱 실제 흐름을 그대로 옮겨, 단계별로 매끄럽게 예약이 완성됩니다.",
+      },
+      {
+        title: "감성이 곧 신뢰인 업종",
+        body: "무드 플럼 팔레트와 세리프 타이포, 작품 갤러리로 ‘잘하는 곳’이라는 인상을 비주얼로 먼저 전달합니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "모바일 예약 비중이 높은 만큼, 디자이너 선택·시간 슬롯·갤러리가 좁은 화면에서도 손가락으로 편하게 작동하도록 구성했습니다.",
+    demoUrl: "/demo/mue",
+  },
+  {
     slug: "cafe",
     title: "브루 스탠드",
     label: "카페",
