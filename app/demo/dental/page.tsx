@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   ShieldCheck,
   Receipt,
@@ -37,8 +38,8 @@ const CARE = [
 ];
 
 const DOCTORS = [
-  { name: "정바름 대표원장", spec: "치과 전문의 · 임플란트/구강외과" },
-  { name: "김고운 원장", spec: "치과교정과 · 투명교정" },
+  { name: "정바름 대표원장", spec: "치과 전문의 · 임플란트/구강외과", photo: "/demo/dental/dental-doc-1.jpg" },
+  { name: "김고운 원장", spec: "치과교정과 · 투명교정", photo: "/demo/dental/dental-doc-2.jpg" },
 ];
 
 const FACILITY = [
@@ -87,7 +88,16 @@ export default function DentalPage() {
         <div className="mx-auto max-w-5xl px-6 pb-20">
           <MotionReveal delay={0.1}>
             <div className="relative">
-              <LightImage className="aspect-[16/7] w-full rounded-3xl" label="병원 대표 이미지" />
+              <div className="relative aspect-[16/7] w-full overflow-hidden rounded-3xl">
+                <Image
+                  src="/demo/dental/dental-hero.jpg"
+                  alt="바른이 치과 진료 모습"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 1000px"
+                  className="object-cover"
+                />
+              </div>
               <div className="mx-auto -mt-10 grid max-w-3xl gap-3 px-2 sm:grid-cols-3">
                 {TRUST.map((x) => (
                   <div
@@ -192,7 +202,15 @@ export default function DentalPage() {
             {DOCTORS.map((d) => (
               <MotionReveal key={d.name}>
                 <div className="overflow-hidden rounded-3xl border border-[#E4EBE9] bg-white">
-                  <LightImage className="aspect-[4/3] w-full" label="의료진 사진" />
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#EAF6F4]">
+                    <Image
+                      src={d.photo}
+                      alt={`${d.name} 사진`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover object-top"
+                    />
+                  </div>
                   <div className="p-6">
                     <h3 className="text-lg font-extrabold">{d.name}</h3>
                     <p className="mt-1 text-sm font-medium text-[#0E9488]">{d.spec}</p>
