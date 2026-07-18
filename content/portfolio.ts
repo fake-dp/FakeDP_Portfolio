@@ -5,39 +5,6 @@ import type { PortfolioCase } from "@/types/content";
 // 이미지는 경로만(실제 파일 전엔 회색 placeholder, ImageWithFallback 처리).
 export const portfolio: PortfolioCase[] = [
   {
-    slug: "game",
-    title: "Weird Arcade",
-    label: "게임",
-    category: "game",
-    contactType: "custom",
-    summary: "작고 이상한 웹게임이 모이는 아케이드 게임 허브",
-    thumbnail: "/portfolio/game-desktop.jpg",
-    hero: "/portfolio/game-desktop.jpg",
-    intro:
-      "직접 만든 웹게임들을 한곳에 모은 아케이드형 게임 허브입니다. 레트로 아케이드 감성의 네온 UI로 게임 목록·개발기·리소스를 하나의 세계관으로 묶었습니다. 실제 운영 중인 프로젝트입니다.",
-    features: [
-      "게임 목록(아케이드) 큐레이션",
-      "개발기 DEVLOGS 아카이브",
-      "리소스 섹션",
-      "네온 아케이드 인터랙션",
-    ],
-    designPoints: [
-      {
-        title: "네온 아케이드 무드",
-        body: "핑크·시안 네온 글로우와 다크 배경, 모노스페이스 타이포로 언더그라운드 게임 실험실 분위기를 만들었습니다.",
-      },
-      {
-        title: "세계관이 있는 UI",
-        body: "SECTOR·BOOT, INSERT COIN 같은 아케이드 문법을 UI 곳곳에 녹여 몰입감을 더했습니다.",
-      },
-    ],
-    stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "Vercel"],
-    responsive:
-      "데스크톱의 넓은 네온 히어로가 모바일에선 세로로 시원하게 쌓입니다.",
-    responsiveShots: ["/portfolio/game-desktop.jpg", "/portfolio/game-mobile-2.jpg"],
-    demoUrl: "https://weird-arcade.vercel.app/",
-  },
-  {
     slug: "hospital",
     title: "세움 정형외과",
     label: "병원",
@@ -298,6 +265,39 @@ export const portfolio: PortfolioCase[] = [
         mobileShot: "/portfolio/saas-orria-m.jpg",
       },
     ],
+  },
+  {
+    slug: "game",
+    title: "Weird Arcade",
+    label: "게임",
+    category: "game",
+    contactType: "custom",
+    summary: "작고 이상한 웹게임이 모이는 아케이드 게임 허브",
+    thumbnail: "/portfolio/game-desktop.jpg",
+    hero: "/portfolio/game-desktop.jpg",
+    intro:
+      "직접 만든 웹게임들을 한곳에 모은 아케이드형 게임 허브입니다. 레트로 아케이드 감성의 네온 UI로 게임 목록·개발기·리소스를 하나의 세계관으로 묶었습니다. 실제 운영 중인 프로젝트입니다.",
+    features: [
+      "게임 목록(아케이드) 큐레이션",
+      "개발기 DEVLOGS 아카이브",
+      "리소스 섹션",
+      "네온 아케이드 인터랙션",
+    ],
+    designPoints: [
+      {
+        title: "네온 아케이드 무드",
+        body: "핑크·시안 네온 글로우와 다크 배경, 모노스페이스 타이포로 언더그라운드 게임 실험실 분위기를 만들었습니다.",
+      },
+      {
+        title: "세계관이 있는 UI",
+        body: "SECTOR·BOOT, INSERT COIN 같은 아케이드 문법을 UI 곳곳에 녹여 몰입감을 더했습니다.",
+      },
+    ],
+    stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "데스크톱의 넓은 네온 히어로가 모바일에선 세로로 시원하게 쌓입니다.",
+    responsiveShots: ["/portfolio/game-desktop.jpg", "/portfolio/game-mobile-2.jpg"],
+    demoUrl: "https://weird-arcade.vercel.app/",
   },
   {
     slug: "ajae",
