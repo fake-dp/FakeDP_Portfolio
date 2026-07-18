@@ -7,8 +7,8 @@ import { cn } from "@/lib/utils";
 
 const NAV = [
   { label: "시그니처", href: "#signature" },
-  { label: "고민별 솔루션", href: "#solution" },
-  { label: "의료진", href: "#doctors" },
+  { label: "피부 진단", href: "#diagnosis" },
+  { label: "대표원장", href: "#doctors" },
   { label: "오시는 길", href: "#location" },
 ];
 
