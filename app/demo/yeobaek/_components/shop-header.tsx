@@ -1,19 +1,22 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ShoppingBag, Search, Menu } from "lucide-react";
-import { useCart } from "./cart-provider";
+import { ShoppingBag, User, Heart } from "lucide-react";
+import { useShop } from "./cart-provider";
+
+const BASE = "/demo/yeobaek";
 
 const NAV = [
-  { label: "신상품", href: "#shop" },
-  { label: "테이블웨어", href: "#shop" },
-  { label: "오브제", href: "#shop" },
-  { label: "조명", href: "#detail" },
-  { label: "브랜드", href: "#story" },
+  { label: "전체상품", href: `${BASE}/shop` },
+  { label: "테이블웨어", href: `${BASE}/shop?cat=tableware` },
+  { label: "오브제", href: `${BASE}/shop?cat=object` },
+  { label: "조명", href: `${BASE}/shop?cat=light` },
+  { label: "브랜드", href: `${BASE}#story` },
 ];
 
 export function ShopHeader() {
-  const { count, setOpen } = useCart();
+  const { count, setOpen, wishlist, user } = useShop();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -32,38 +35,41 @@ export function ShopHeader() {
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-6">
-        <button className="flex items-center gap-2 text-[#232019] md:hidden">
-          <Menu className="size-5" />
-        </button>
-
-        <a
-          href="#top"
+        <Link
+          href={BASE}
           className="font-[family-name:var(--font-yeobaek-serif)] text-2xl tracking-[0.35em] text-[#232019]"
         >
           여백
-        </a>
+        </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
           {NAV.map((n) => (
-            <a
+            <Link
               key={n.label}
               href={n.href}
               className="text-sm text-[#5A5348] transition-colors hover:text-[#A6603D]"
             >
               {n.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
         <div className="flex items-center gap-4 text-[#232019]">
-          <button aria-label="검색" className="hidden md:block">
-            <Search className="size-5" />
-          </button>
-          <button
-            aria-label="장바구니"
-            onClick={() => setOpen(true)}
-            className="relative"
+          <Link href={`${BASE}/mypage`} aria-label="찜한 상품" className="relative hidden sm:block">
+            <Heart className="size-5" />
+            {wishlist.length > 0 && (
+              <span className="absolute -right-2 -top-2 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[#A6603D] px-1 text-[10px] font-medium text-[#F6F3ED]">
+                {wishlist.length}
+              </span>
+            )}
+          </Link>
+          <Link
+            href={user ? `${BASE}/mypage` : `${BASE}/login`}
+            aria-label={user ? "마이페이지" : "로그인"}
           >
+            <User className="size-5" />
+          </Link>
+          <button aria-label="장바구니" onClick={() => setOpen(true)} className="relative">
             <ShoppingBag className="size-5" />
             {count > 0 && (
               <span className="absolute -right-2 -top-2 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[#A6603D] px-1 text-[10px] font-medium text-[#F6F3ED]">

@@ -1,13 +1,14 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { X, Minus, Plus, ShoppingBag } from "lucide-react";
-import { useCart } from "./cart-provider";
+import { useShop } from "./cart-provider";
 import { FREE_SHIPPING, won } from "./products";
 
 export function CartDrawer() {
-  const { open, setOpen, lines, total, setQty, remove } = useCart();
+  const { open, setOpen, lines, total, setQty, remove } = useShop();
 
   const remain = Math.max(0, FREE_SHIPPING - total);
   const progress = Math.min(100, (total / FREE_SHIPPING) * 100);
@@ -120,12 +121,25 @@ export function CartDrawer() {
                   {won(total)}
                 </span>
               </div>
-              <button
-                disabled={lines.length === 0}
-                className="w-full bg-[#232019] py-3.5 text-sm tracking-[0.1em] text-[#F6F3ED] transition-colors hover:bg-[#3A342A] disabled:cursor-not-allowed disabled:opacity-40"
-              >
-                주문하기
-              </button>
+              <div className="flex gap-2">
+                <Link
+                  href="/demo/yeobaek/cart"
+                  onClick={() => setOpen(false)}
+                  className="flex-1 border border-[#232019] py-3.5 text-center text-sm tracking-[0.05em] text-[#232019] transition-colors hover:bg-[#EFEAE0]"
+                >
+                  장바구니 보기
+                </Link>
+                <Link
+                  href="/demo/yeobaek/cart"
+                  onClick={() => setOpen(false)}
+                  aria-disabled={lines.length === 0}
+                  className={`flex-1 bg-[#232019] py-3.5 text-center text-sm tracking-[0.05em] text-[#F6F3ED] transition-colors hover:bg-[#3A342A] ${
+                    lines.length === 0 ? "pointer-events-none opacity-40" : ""
+                  }`}
+                >
+                  주문하기
+                </Link>
+              </div>
               <p className="mt-3 text-center text-[11px] text-[#9A9284]">
                 데모 화면입니다 · 실제 결제는 이뤄지지 않습니다
               </p>
