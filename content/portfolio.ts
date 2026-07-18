@@ -104,6 +104,39 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/eclat",
   },
   {
+    slug: "dental",
+    title: "바른이 치과",
+    label: "병원",
+    category: "hospital",
+    contactType: "business",
+    summary: "‘정직·투명’을 컨셉으로 만든 친근한 동네 치과",
+    thumbnail: "/portfolio/dental-desktop.jpg",
+    hero: "/portfolio/dental-desktop.jpg",
+    intro:
+      "치과의 가장 큰 불안인 ‘과잉진료·비용’을 정면으로 다룬 치과 사이트입니다. 웜 화이트와 프레시 틸로 친근하게, ‘필요한 치료만·비용은 미리’라는 정직한 컨셉을 인터랙션으로 풀었습니다.",
+    features: [
+      "인터랙티브 치아 자가진단 (치열 부위 클릭 → 증상·진료)",
+      "투명 진료비 계산기 (시술 담으면 예상 비용 범위 공개)",
+      "정직한 4가지 약속 · 진료 안내 · 의료진",
+      "야간·주말 반영 진료 예약 · 오시는 길",
+    ],
+    designPoints: [
+      {
+        title: "불안을 해소하는 컨셉",
+        body: "‘과잉진료 없음·비용 미리 공개’를 브랜드 축으로 잡아, 흔한 치과 사이트와 달리 신뢰 문제를 정면으로 다뤘습니다.",
+      },
+      {
+        title: "같은 병원, 세 번째 얼굴",
+        body: "임상형 정형외과·다크 럭셔리 피부과와 또 다른 친근한 틸 톤으로, 진료과마다 완전히 다른 결을 보여줍니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "온 가족이 모바일로 자주 보는 만큼, 치아 지도·진료비 계산기·예약이 좁은 화면에서도 편하게 작동하도록 다듬었습니다.",
+    responsiveShots: ["/portfolio/dental-desktop.jpg", "/portfolio/dental-mobile.jpg"],
+    demoUrl: "/demo/dental",
+  },
+  {
     slug: "cafe",
     title: "브루 스탠드",
     label: "카페",
