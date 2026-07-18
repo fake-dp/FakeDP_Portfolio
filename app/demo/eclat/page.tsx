@@ -2,7 +2,9 @@ import Image from "next/image";
 import { Phone, MapPin, Clock } from "lucide-react";
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { EclatStats } from "./_components/eclat-stats";
-import { SkinFinder } from "./_components/skin-finder";
+import { SkinDiagnosis } from "./_components/skin-diagnosis";
+import { BeforeAfterSlider } from "./_components/before-after-slider";
+import { PackageBuilder } from "./_components/package-builder";
 import { EclatBooking } from "./_components/eclat-booking";
 import { EclatMap } from "./_components/eclat-map";
 
@@ -30,47 +32,42 @@ const FACILITY = [
 export default function EclatPage() {
   return (
     <main>
-      {/* ── Hero ── */}
-      <section className="relative flex min-h-screen items-center overflow-hidden">
-        <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-6 pt-24 md:grid-cols-2">
+      {/* ── Hero (full-bleed campaign) ── */}
+      <section className="relative flex min-h-screen items-end overflow-hidden">
+        <Image
+          src="/demo/eclat/eclat-hero.jpg"
+          alt="ÉCLAT 브랜드 비주얼"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[70%_30%]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#16120E] via-[#16120E]/55 to-[#16120E]/25" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#16120E]/70 to-transparent" />
+        <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-24 pt-40">
           <MotionReveal>
-            <p className="mb-6 text-sm tracking-[0.4em] text-[#C8A96B]">PREMIUM SKIN &amp; ANTI-AGING</p>
-            <h1 className="font-[family-name:var(--font-eclat-serif)] text-5xl leading-[1.25] text-[#F2EBE0] md:text-7xl md:leading-[1.2]">
+            <p className="mb-6 text-sm tracking-[0.45em] text-[#C8A96B]">PREMIUM SKIN &amp; ANTI-AGING</p>
+            <h1 className="font-[family-name:var(--font-eclat-serif)] text-6xl leading-[1.12] text-[#F2EBE0] md:text-8xl md:leading-[1.08]">
               피부가 가장
               <br />
               빛나는 순간.
             </h1>
-            <p className="mt-8 max-w-md leading-relaxed text-[#C3B8A6]">
-              색소·리프팅·안티에이징까지, 피부 상태를 정밀하게 진단하고 당신에게 꼭 맞는
-              프로그램을 설계합니다.
+            <p className="mt-8 max-w-md leading-relaxed text-[#D8CFC0]">
+              색소·리프팅·안티에이징까지. 정밀하게 진단하고, 당신에게 꼭 맞는 프로그램을 설계합니다.
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
               <a
-                href="#booking"
+                href="#diagnosis"
                 className="bg-[#C8A96B] px-8 py-3.5 text-center text-sm tracking-[0.1em] text-[#16120E] transition-colors hover:bg-[#d8bd82]"
+              >
+                내 피부 진단하기
+              </a>
+              <a
+                href="#booking"
+                className="border border-[#F2EBE0]/30 px-8 py-3.5 text-center text-sm tracking-[0.1em] text-[#F2EBE0] transition-colors hover:border-[#C8A96B]"
               >
                 상담 예약
               </a>
-              <a
-                href="#signature"
-                className="border border-[#5A4C36] px-8 py-3.5 text-center text-sm tracking-[0.1em] text-[#F2EBE0] transition-colors hover:border-[#C8A96B]"
-              >
-                시그니처 보기
-              </a>
-            </div>
-          </MotionReveal>
-
-          <MotionReveal delay={0.1}>
-            <div className="relative aspect-[4/5] w-full overflow-hidden">
-              <Image
-                src="/demo/eclat/eclat-hero.jpg"
-                alt="ÉCLAT 브랜드 비주얼"
-                fill
-                priority
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover"
-              />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#16120E]/30 to-transparent" />
             </div>
           </MotionReveal>
         </div>
@@ -110,63 +107,65 @@ export default function EclatPage() {
         </div>
       </section>
 
-      {/* ── Solution (Skin Finder) ── */}
-      <section id="solution" className="scroll-mt-20 border-y border-[#322A20] bg-[#1A1610] py-24 md:py-32">
+      {/* ── Diagnosis (experience) ── */}
+      <section id="diagnosis" className="scroll-mt-20 border-y border-[#322A20] bg-[#1A1610] py-24 md:py-32">
         <div className="mx-auto max-w-6xl px-6">
           <MotionReveal className="mb-14 text-center">
-            <p className="mb-4 text-sm tracking-[0.3em] text-[#C8A96B]">SOLUTION</p>
+            <p className="mb-4 text-sm tracking-[0.3em] text-[#C8A96B]">SKIN DIAGNOSIS</p>
             <h2 className="font-[family-name:var(--font-eclat-serif)] text-4xl text-[#F2EBE0] md:text-5xl">
-              고민별 맞춤 솔루션
+              1분 피부 진단
             </h2>
-            <p className="mt-4 text-[#A99E8D]">피부 고민을 선택하면 추천 프로그램을 안내해 드립니다.</p>
+            <p className="mt-4 text-[#A99E8D]">몇 가지 질문으로 피부 나이와 맞춤 프로그램을 확인하세요.</p>
           </MotionReveal>
           <MotionReveal>
-            <SkinFinder />
+            <SkinDiagnosis />
           </MotionReveal>
         </div>
       </section>
 
-      {/* ── Results (Before/After) ── */}
+      {/* ── Results (drag slider + cases) ── */}
       <section className="py-24 md:py-32">
         <div className="mx-auto max-w-6xl px-6">
-          <MotionReveal className="mb-14 text-center">
-            <p className="mb-4 text-sm tracking-[0.3em] text-[#C8A96B]">RESULTS</p>
-            <h2 className="font-[family-name:var(--font-eclat-serif)] text-4xl text-[#F2EBE0] md:text-5xl">
-              변화의 순간
-            </h2>
-          </MotionReveal>
-          <div className="mx-auto max-w-3xl space-y-6">
-            {RESULTS.map((r, i) => (
-              <MotionReveal key={r.label}>
-                <div className="overflow-hidden border border-[#2A231B] bg-[#1A1610]">
-                  <div className="relative aspect-[1080/297] w-full">
-                    <Image
-                      src={`/demo/eclat/eclat-result-${i + 1}.jpg`}
-                      alt={`${r.label} 전후`}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 720px"
-                      className="object-cover"
-                    />
-                    <span className="absolute left-4 top-4 bg-[#16120E]/70 px-2.5 py-1 text-[11px] tracking-[0.2em] text-[#F2EBE0]">
-                      BEFORE
-                    </span>
-                    <span className="absolute right-4 top-4 bg-[#C8A96B] px-2.5 py-1 text-[11px] tracking-[0.2em] text-[#16120E]">
-                      AFTER
-                    </span>
+          <div className="grid items-center gap-12 md:grid-cols-[minmax(0,440px)_1fr]">
+            <MotionReveal>
+              <BeforeAfterSlider src="/demo/eclat/eclat-hero.jpg" className="aspect-[4/5] w-full" />
+              <p className="mt-3 text-center text-xs tracking-[0.2em] text-[#7C7365]">
+                ← 드래그해서 확인하세요 →
+              </p>
+            </MotionReveal>
+            <MotionReveal delay={0.1}>
+              <p className="mb-4 text-sm tracking-[0.3em] text-[#C8A96B]">RESULTS</p>
+              <h2 className="font-[family-name:var(--font-eclat-serif)] text-4xl leading-snug text-[#F2EBE0] md:text-5xl">
+                변화는
+                <br />
+                드래그 한 번으로.
+              </h2>
+              <p className="mt-6 max-w-md leading-relaxed text-[#C3B8A6]">
+                칙칙하고 지친 피부에서 맑고 빛나는 피부로. ÉCLAT의 케어가 만드는 실제 변화를 직접
+                비교해 보세요.
+              </p>
+
+              {/* 실제 사례 전후 (컴팩트) */}
+              <div className="mt-8 space-y-3">
+                {RESULTS.map((r, i) => (
+                  <div key={r.label} className="overflow-hidden border border-[#2A231B] bg-[#1A1610]">
+                    <div className="relative aspect-[1080/220] w-full">
+                      <Image
+                        src={`/demo/eclat/eclat-result-${i + 1}.jpg`}
+                        alt={`${r.label} 전후`}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 560px"
+                        className="object-cover"
+                      />
+                      <span className="absolute bottom-2 left-3 text-xs tracking-wide text-[#F2EBE0] drop-shadow">
+                        {r.label} · {r.sub}
+                      </span>
+                    </div>
                   </div>
-                  <div className="flex items-center justify-between p-5">
-                    <h3 className="font-[family-name:var(--font-eclat-serif)] text-lg text-[#F2EBE0]">
-                      {r.label}
-                    </h3>
-                    <p className="text-sm text-[#A99E8D]">{r.sub}</p>
-                  </div>
-                </div>
-              </MotionReveal>
-            ))}
+                ))}
+              </div>
+            </MotionReveal>
           </div>
-          <p className="mt-6 text-center text-xs text-[#7C7365]">
-            * 결과는 개인에 따라 다를 수 있습니다. (데모용 예시)
-          </p>
         </div>
       </section>
 
@@ -242,8 +241,24 @@ export default function EclatPage() {
         </div>
       </section>
 
+      {/* ── Package Builder ── */}
+      <section className="border-t border-[#322A20] bg-[#1A1610] py-24 md:py-32">
+        <div className="mx-auto max-w-6xl px-6">
+          <MotionReveal className="mb-14 text-center">
+            <p className="mb-4 text-sm tracking-[0.3em] text-[#C8A96B]">BUILD YOUR CARE</p>
+            <h2 className="font-[family-name:var(--font-eclat-serif)] text-4xl text-[#F2EBE0] md:text-5xl">
+              나만의 케어 패키지
+            </h2>
+            <p className="mt-4 text-[#A99E8D]">원하는 시술을 담아 나만의 구성과 예상 견적을 확인하세요.</p>
+          </MotionReveal>
+          <MotionReveal>
+            <PackageBuilder />
+          </MotionReveal>
+        </div>
+      </section>
+
       {/* ── Booking ── */}
-      <section id="booking" className="scroll-mt-20 border-t border-[#322A20] bg-[#1A1610] py-24 md:py-32">
+      <section id="booking" className="scroll-mt-20 py-24 md:py-32">
         <div className="mx-auto max-w-6xl px-6">
           <MotionReveal className="mb-14 text-center">
             <p className="mb-4 text-sm tracking-[0.3em] text-[#C8A96B]">RESERVATION</p>
