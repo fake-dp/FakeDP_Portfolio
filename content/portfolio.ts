@@ -71,6 +71,39 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/ortho",
   },
   {
+    slug: "derm",
+    title: "ÉCLAT 피부과",
+    label: "병원",
+    category: "hospital",
+    contactType: "business",
+    summary: "차콜·골드 다크 럭셔리 톤의 프리미엄 피부과",
+    thumbnail: "/portfolio/eclat-desktop.jpg",
+    hero: "/portfolio/eclat-desktop.jpg",
+    intro:
+      "색소·리프팅·안티에이징을 다루는 프리미엄 미용 피부과 ‘ÉCLAT’의 사이트입니다. 차콜과 샴페인 골드, 얇은 명조로 하이엔드 뷰티 브랜드처럼 연출하고, 고민별 솔루션 추천부터 상담 예약까지 자연스럽게 이어지도록 설계했습니다.",
+    features: [
+      "고민별 맞춤 솔루션 추천 (인터랙티브)",
+      "관심 시술·날짜·시간 선택형 상담 예약",
+      "시그니처 프로그램·변화의 순간(전후)·대표원장",
+      "우측 플로팅 퀵메뉴 · 성과 카운트업",
+    ],
+    designPoints: [
+      {
+        title: "다크 럭셔리 브랜딩",
+        body: "near-black 배경에 샴페인 골드 액센트와 얇은 명조로, 의료보다 ‘프리미엄 뷰티 브랜드’에 가까운 무드를 만들었습니다.",
+      },
+      {
+        title: "같은 병원 업종, 다른 얼굴",
+        body: "밝은 임상형 정형외과와 정반대로 설계해, 같은 ‘병원’도 진료과에 따라 전혀 다르게 표현할 수 있음을 보여줍니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "다크 톤과 여백을 유지하면서, 모바일에선 시그니처·솔루션·예약이 세로로 편하게 읽히도록 재배치했습니다.",
+    responsiveShots: ["/portfolio/eclat-desktop.jpg", "/portfolio/eclat-mobile.jpg"],
+    demoUrl: "/demo/eclat",
+  },
+  {
     slug: "cafe",
     title: "브루 스탠드",
     label: "카페",

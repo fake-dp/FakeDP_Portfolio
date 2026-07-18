@@ -1,4 +1,5 @@
-import { Phone, MapPin, Clock, ArrowUpRight } from "lucide-react";
+import Image from "next/image";
+import { Phone, MapPin, Clock } from "lucide-react";
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { EclatStats } from "./_components/eclat-stats";
 import { SkinFinder } from "./_components/skin-finder";
@@ -21,9 +22,9 @@ const RESULTS = [
 ];
 
 const FACILITY = [
-  { name: "프리미엄 레이저 장비", sub: "피부 상태별 맞춤 시술" },
-  { name: "1인 프라이빗 케어룸", sub: "편안하고 은밀한 관리 공간" },
-  { name: "회복 라운지", sub: "시술 후 진정·휴식 공간" },
+  { name: "프리미엄 레이저 장비", sub: "피부 상태별 맞춤 시술", photo: "/demo/eclat/eclat-fac-1.jpg" },
+  { name: "1인 프라이빗 케어룸", sub: "편안하고 은밀한 관리 공간", photo: "/demo/eclat/eclat-fac-2.jpg" },
+  { name: "회복 라운지", sub: "시술 후 진정·휴식 공간", photo: "/demo/eclat/eclat-fac-3.jpg" },
 ];
 
 export default function EclatPage() {
@@ -60,7 +61,17 @@ export default function EclatPage() {
           </MotionReveal>
 
           <MotionReveal delay={0.1}>
-            <DarkImage className="aspect-[4/5] w-full" label="브랜드 비주얼" />
+            <div className="relative aspect-[4/5] w-full overflow-hidden">
+              <Image
+                src="/demo/eclat/eclat-hero.jpg"
+                alt="ÉCLAT 브랜드 비주얼"
+                fill
+                priority
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#16120E]/30 to-transparent" />
+            </div>
           </MotionReveal>
         </div>
       </section>
@@ -124,16 +135,30 @@ export default function EclatPage() {
               변화의 순간
             </h2>
           </MotionReveal>
-          <div className="grid gap-6 md:grid-cols-3">
-            {RESULTS.map((r) => (
+          <div className="mx-auto max-w-3xl space-y-6">
+            {RESULTS.map((r, i) => (
               <MotionReveal key={r.label}>
-                <div className="border border-[#2A231B] bg-[#1A1610]">
-                  <DarkImage className="aspect-[4/3] w-full" label="Before / After" />
-                  <div className="p-5">
+                <div className="overflow-hidden border border-[#2A231B] bg-[#1A1610]">
+                  <div className="relative aspect-[1080/297] w-full">
+                    <Image
+                      src={`/demo/eclat/eclat-result-${i + 1}.jpg`}
+                      alt={`${r.label} 전후`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 720px"
+                      className="object-cover"
+                    />
+                    <span className="absolute left-4 top-4 bg-[#16120E]/70 px-2.5 py-1 text-[11px] tracking-[0.2em] text-[#F2EBE0]">
+                      BEFORE
+                    </span>
+                    <span className="absolute right-4 top-4 bg-[#C8A96B] px-2.5 py-1 text-[11px] tracking-[0.2em] text-[#16120E]">
+                      AFTER
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between p-5">
                     <h3 className="font-[family-name:var(--font-eclat-serif)] text-lg text-[#F2EBE0]">
                       {r.label}
                     </h3>
-                    <p className="mt-1 text-sm text-[#A99E8D]">{r.sub}</p>
+                    <p className="text-sm text-[#A99E8D]">{r.sub}</p>
                   </div>
                 </div>
               </MotionReveal>
@@ -149,7 +174,15 @@ export default function EclatPage() {
       <section id="doctors" className="scroll-mt-20 border-y border-[#322A20] bg-[#1A1610] py-24 md:py-32">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-[420px_1fr]">
           <MotionReveal>
-            <DarkImage className="mx-auto aspect-[4/5] w-full max-w-[380px]" label="대표원장" />
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-[380px] overflow-hidden">
+              <Image
+                src="/demo/eclat/eclat-doc.jpg"
+                alt="서은채 대표원장"
+                fill
+                sizes="(max-width: 768px) 100vw, 420px"
+                className="object-cover"
+              />
+            </div>
           </MotionReveal>
           <MotionReveal delay={0.1}>
             <p className="mb-4 text-sm tracking-[0.3em] text-[#C8A96B]">DIRECTOR</p>
@@ -189,7 +222,15 @@ export default function EclatPage() {
             {FACILITY.map((f) => (
               <MotionReveal key={f.name}>
                 <div>
-                  <DarkImage className="aspect-[16/11] w-full" label={f.name} />
+                  <div className="relative aspect-[16/11] w-full overflow-hidden">
+                    <Image
+                      src={f.photo}
+                      alt={f.name}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover"
+                    />
+                  </div>
                   <h3 className="mt-4 font-[family-name:var(--font-eclat-serif)] text-lg text-[#F2EBE0]">
                     {f.name}
                   </h3>
@@ -245,19 +286,6 @@ export default function EclatPage() {
         </div>
       </section>
     </main>
-  );
-}
-
-function DarkImage({ className, label }: { className?: string; label: string }) {
-  return (
-    <div
-      className={`grid place-items-center overflow-hidden bg-gradient-to-br from-[#241E17] to-[#1A1610] ${className ?? ""}`}
-    >
-      <span className="flex flex-col items-center gap-2 text-[#5A4C36]">
-        <ArrowUpRight className="size-7" />
-        <span className="text-xs tracking-[0.2em]">{label}</span>
-      </span>
-    </div>
   );
 }
 
