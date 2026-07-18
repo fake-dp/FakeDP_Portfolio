@@ -98,7 +98,7 @@ export default function FitnessPage() {
       />
 
       {/* ── Stats + intro ── */}
-      <section className="border-b border-white/10 py-20 md:py-28">
+      <section className="border-b border-white/10 py-24 md:py-32">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2">
           <MotionReveal>
             <h2 className="text-4xl font-black leading-tight text-white md:text-5xl">

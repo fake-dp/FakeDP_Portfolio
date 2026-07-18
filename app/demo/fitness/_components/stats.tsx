@@ -13,10 +13,17 @@ const STATS = [
 function Counter({ to, suffix }: { to: number; suffix: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.5 });
+  const [fallback, setFallback] = useState(false);
   const [n, setN] = useState(0);
 
+  // 인앱 웹뷰(카카오톡 등)에서 IntersectionObserver가 안 걸려 카운트가 0에 멈추는 문제 방지
   useEffect(() => {
-    if (!inView) return;
+    const t = setTimeout(() => setFallback(true), 1200);
+    return () => clearTimeout(t);
+  }, []);
+
+  useEffect(() => {
+    if (!inView && !fallback) return;
     let raf = 0;
     let startTime = 0;
     const dur = 1400;
@@ -28,7 +35,7 @@ function Counter({ to, suffix }: { to: number; suffix: string }) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [inView, to]);
+  }, [inView, fallback, to]);
 
   return (
     <span ref={ref}>
