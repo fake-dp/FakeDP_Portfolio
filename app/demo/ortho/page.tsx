@@ -14,10 +14,28 @@ import {
   MapPin,
   CalendarDays,
   ArrowRight,
+  Star,
+  Quote,
+  Check,
 } from "lucide-react";
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { Booking } from "./_components/booking";
 import { OrthoMap } from "./_components/ortho-map";
+import { OrthoStats } from "./_components/ortho-stats";
+import { SymptomFinder } from "./_components/symptom-finder";
+
+const PROCESS = [
+  { icon: Scan, no: "01", title: "정밀 진단", desc: "MRI·초음파·X-ray로 통증의 원인을 정확히 확인합니다." },
+  { icon: Syringe, no: "02", title: "비수술 치료", desc: "주사·체외충격파·약물 등 보존적 치료를 우선합니다." },
+  { icon: Hand, no: "03", title: "1:1 재활", desc: "치료사가 상태에 맞춰 도수·운동 재활을 진행합니다." },
+  { icon: Check, no: "04", title: "일상 복귀", desc: "재발 방지까지 관리하며 일상으로의 회복을 돕습니다." },
+];
+
+const REVIEWS = [
+  { part: "허리 디스크", name: "김O진", text: "수술 권유받았는데 여기서 비수술로 좋아졌어요. 설명도 자세히 해주셔서 믿음이 갔습니다." },
+  { part: "무릎 통증", name: "이O수", text: "MRI부터 재활까지 하루에 진행돼서 편했어요. 대기도 짧고 시설도 깨끗합니다." },
+  { part: "오십견", name: "박O연", text: "몇 달 고생하던 어깨가 도수치료 받고 확실히 좋아졌어요. 재활 선생님 친절하세요." },
+];
 
 const CENTERS = [
   { icon: PersonStanding, name: "척추 클리닉", desc: "목·허리 디스크, 협착증, 좌골신경통" },
@@ -106,8 +124,29 @@ export default function OrthoPage() {
         </div>
       </section>
 
+      {/* ── Stats ── */}
+      <section className="border-y border-[#E3ECF6] bg-[#F4F8FD] py-12 md:py-14">
+        <div className="mx-auto max-w-5xl px-6">
+          <OrthoStats />
+        </div>
+      </section>
+
+      {/* ── Symptom Finder ── */}
+      <section className="py-20 md:py-28">
+        <div className="mx-auto max-w-6xl px-6">
+          <MotionReveal className="mb-12 text-center">
+            <p className="mb-3 font-bold tracking-[0.2em] text-[#1E63D6]">SELF CHECK</p>
+            <h2 className="text-3xl font-black md:text-4xl">증상별 빠른 진료 찾기</h2>
+            <p className="mt-4 text-[#5B6B84]">불편한 부위를 선택하면 관련 증상과 진료 클리닉을 안내해 드립니다.</p>
+          </MotionReveal>
+          <MotionReveal>
+            <SymptomFinder />
+          </MotionReveal>
+        </div>
+      </section>
+
       {/* ── Centers ── */}
-      <section id="centers" className="scroll-mt-16 py-20 md:py-28">
+      <section id="centers" className="scroll-mt-16 bg-[#F4F8FD] py-20 md:py-28">
         <div className="mx-auto max-w-6xl px-6">
           <MotionReveal className="mb-12 text-center">
             <p className="mb-3 font-bold tracking-[0.2em] text-[#1E63D6]">CLINIC</p>
@@ -126,6 +165,34 @@ export default function OrthoPage() {
                   <span className="mt-auto flex items-center gap-1 pt-2 text-sm font-bold text-[#1E63D6]">
                     자세히 <ArrowRight className="size-4" />
                   </span>
+                </div>
+              </MotionReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Process ── */}
+      <section className="py-20 md:py-28">
+        <div className="mx-auto max-w-6xl px-6">
+          <MotionReveal className="mb-12 text-center">
+            <p className="mb-3 font-bold tracking-[0.2em] text-[#1E63D6]">PROCESS</p>
+            <h2 className="text-3xl font-black md:text-4xl">비수술 치료 프로세스</h2>
+            <p className="mt-4 text-[#5B6B84]">진단부터 재활, 일상 복귀까지 한 흐름으로 관리합니다.</p>
+          </MotionReveal>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {PROCESS.map((p, i) => (
+              <MotionReveal key={p.no} delay={(i % 4) * 0.06}>
+                <div className="relative flex h-full flex-col items-center gap-3 rounded-2xl border border-[#E3ECF6] bg-white p-7 text-center">
+                  <span className="grid size-14 place-items-center rounded-2xl bg-[#E9F1FC] text-[#1E63D6]">
+                    <p.icon className="size-7" />
+                  </span>
+                  <span className="text-xs font-black tracking-widest text-[#B9CEEA]">{p.no}</span>
+                  <h3 className="text-lg font-black">{p.title}</h3>
+                  <p className="text-sm leading-relaxed text-[#5B6B84]">{p.desc}</p>
+                  {i < PROCESS.length - 1 && (
+                    <ArrowRight className="absolute -right-3 top-1/2 hidden size-6 -translate-y-1/2 text-[#CFE0F5] lg:block" />
+                  )}
                 </div>
               </MotionReveal>
             ))}
@@ -159,8 +226,53 @@ export default function OrthoPage() {
         </div>
       </section>
 
+      {/* ── Director ── */}
+      <section className="py-20 md:py-28">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-[420px_1fr]">
+          <MotionReveal>
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-[380px] overflow-hidden rounded-3xl bg-[#E6EEF9]">
+              <Image
+                src="/demo/ortho/ortho-doc-1.jpg"
+                alt="김세움 대표원장"
+                fill
+                sizes="(max-width: 768px) 100vw, 420px"
+                className="object-cover object-top"
+              />
+            </div>
+          </MotionReveal>
+          <MotionReveal delay={0.1}>
+            <p className="mb-3 font-bold tracking-[0.2em] text-[#1E63D6]">DIRECTOR</p>
+            <h2 className="text-3xl font-black leading-snug md:text-4xl">
+              &ldquo;수술은 마지막입니다.
+              <br />
+              회복을 먼저 생각합니다.&rdquo;
+            </h2>
+            <p className="mt-6 leading-relaxed text-[#5B6B84]">
+              20년간 척추·관절 환자를 진료하며 확신한 건, 대부분의 통증은 정확한 진단과 꾸준한
+              재활로 좋아진다는 것입니다. 세움 정형외과는 꼭 필요한 경우가 아니면 수술 대신 환자의
+              일상을 먼저 지키는 치료를 선택합니다.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {["정형외과 전문의", "前 대학병원 척추센터", "대한척추외과학회 정회원", "척추내시경 다수"].map(
+                (c) => (
+                  <span
+                    key={c}
+                    className="rounded-lg border border-[#DCE7F6] bg-[#F4F8FD] px-3 py-1.5 text-sm text-[#41506A]"
+                  >
+                    {c}
+                  </span>
+                ),
+              )}
+            </div>
+            <p className="mt-6 text-lg font-black">
+              대표원장 <span className="text-[#1E63D6]">김세움</span>
+            </p>
+          </MotionReveal>
+        </div>
+      </section>
+
       {/* ── Doctors ── */}
-      <section id="doctors" className="scroll-mt-16 py-20 md:py-28">
+      <section id="doctors" className="scroll-mt-16 bg-[#F4F8FD] py-20 md:py-28">
         <div className="mx-auto max-w-6xl px-6">
           <MotionReveal className="mb-12 text-center">
             <p className="mb-3 font-bold tracking-[0.2em] text-[#1E63D6]">DOCTORS</p>
@@ -193,7 +305,7 @@ export default function OrthoPage() {
       </section>
 
       {/* ── Facility ── */}
-      <section id="facility" className="scroll-mt-16 bg-[#F4F8FD] py-20 md:py-28">
+      <section id="facility" className="scroll-mt-16 py-20 md:py-28">
         <div className="mx-auto max-w-6xl px-6">
           <MotionReveal className="mb-12">
             <p className="mb-3 font-bold tracking-[0.2em] text-[#1E63D6]">FACILITY</p>
@@ -217,6 +329,38 @@ export default function OrthoPage() {
                     <p className="mt-1 text-sm text-[#5B6B84]">{f.desc}</p>
                   </div>
                 </div>
+              </MotionReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Reviews ── */}
+      <section className="bg-[#F4F8FD] py-20 md:py-28">
+        <div className="mx-auto max-w-6xl px-6">
+          <MotionReveal className="mb-12 text-center">
+            <p className="mb-3 font-bold tracking-[0.2em] text-[#1E63D6]">REVIEWS</p>
+            <h2 className="text-3xl font-black md:text-4xl">환자 후기</h2>
+            <p className="mt-4 text-[#5B6B84]">치료받은 환자분들의 실제 경험을 전합니다.</p>
+          </MotionReveal>
+          <div className="grid gap-6 md:grid-cols-3">
+            {REVIEWS.map((r, i) => (
+              <MotionReveal key={r.name} delay={(i % 3) * 0.06}>
+                <figure className="flex h-full flex-col rounded-2xl border border-[#E3ECF6] bg-white p-7">
+                  <Quote className="size-7 text-[#B9CEEA]" />
+                  <blockquote className="mt-3 flex-1 leading-relaxed text-[#16233B]">{r.text}</blockquote>
+                  <div className="mt-5 flex items-center justify-between border-t border-[#EEF3F9] pt-4">
+                    <figcaption className="text-sm">
+                      <span className="font-bold">{r.name}</span>
+                      <span className="text-[#8A97AC]"> · {r.part}</span>
+                    </figcaption>
+                    <span className="flex gap-0.5">
+                      {Array.from({ length: 5 }).map((_, s) => (
+                        <Star key={s} className="size-4 fill-[#FFC53D] text-[#FFC53D]" />
+                      ))}
+                    </span>
+                  </div>
+                </figure>
               </MotionReveal>
             ))}
           </div>

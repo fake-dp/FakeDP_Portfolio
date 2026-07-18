@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Noto_Sans_KR } from "next/font/google";
 import { Phone, Clock, MapPin } from "lucide-react";
 import { OrthoHeader } from "./_components/ortho-header";
+import { QuickMenu } from "./_components/quick-menu";
 
 // 정형외과 전용: 신뢰감 있는 중립 산세리프.
 const sans = Noto_Sans_KR({
@@ -40,6 +41,7 @@ export default function OrthoLayout({ children }: { children: React.ReactNode })
       </div>
 
       <OrthoHeader />
+      <QuickMenu />
       {children}
 
       {/* 푸터 */}
