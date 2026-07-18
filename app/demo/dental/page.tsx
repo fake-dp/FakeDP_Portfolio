@@ -98,7 +98,7 @@ export default function DentalPage() {
                   className="object-cover"
                 />
               </div>
-              <div className="mx-auto -mt-10 grid max-w-3xl gap-3 px-2 sm:grid-cols-3">
+              <div className="relative z-10 mx-auto mt-6 grid max-w-3xl gap-3 px-2 sm:-mt-10 sm:grid-cols-3">
                 {TRUST.map((x) => (
                   <div
                     key={x.t}
