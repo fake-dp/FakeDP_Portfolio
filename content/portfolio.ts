@@ -7,8 +7,8 @@ export const portfolio: PortfolioCase[] = [
   {
     slug: "game",
     title: "Weird Arcade",
-    label: "미니 앱",
-    category: "toy",
+    label: "게임",
+    category: "game",
     contactType: "custom",
     summary: "작고 이상한 웹게임이 모이는 아케이드 게임 허브",
     thumbnail: "/portfolio/game-desktop.jpg",
