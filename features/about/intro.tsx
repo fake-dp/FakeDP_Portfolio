@@ -1,13 +1,13 @@
 import Image from "next/image";
 import { Section } from "@/components/common/section";
 
-// About 인트로/전제(03-3). 자기비하 아닌 정직한 톤. 텍스트 컬럼 max-w-prose.
+// About 인트로/전제(03-3). 1인 웹 스튜디오 포지셔닝 톤. 텍스트 컬럼 max-w-prose.
 export function AboutIntro() {
   return (
-    <Section overline="ABOUT" title="아직은 Fake라고 부릅니다." titleAs="h1">
+    <Section overline="ABOUT" title="브랜드의 첫인상을 설계합니다." titleAs="h1">
       <p className="max-w-prose text-body-lg text-neutral-600">
-        완성됐다고 말하기엔 이릅니다. 그래서 스스로를 아직 Fake라고 부릅니다.
-        하지만 그 말에는 자조가 아니라, 매일 진짜가 되어간다는 약속이 담겨 있습니다.
+        웹사이트는 명함이 아니라, 잠들지 않는 첫 영업사원입니다. LAYER는 보기 좋은
+        화면에서 멈추지 않고, 방문한 사람이 문의·예약·구매까지 이르도록 흐름을 설계합니다.
       </p>
       <div className="relative mt-10 overflow-hidden rounded-card border border-border">
         <Image

@@ -35,16 +35,16 @@ export function Hero() {
       <Container className="flex min-h-screen flex-col items-start justify-center gap-6 pb-24 pt-[calc(72px+2rem)]">
         <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-caption text-white/80 backdrop-blur-sm">
           <span className="size-1.5 rounded-full bg-primary" />
-          프리랜스 웹 개발 · 기획부터 배포까지
+          프리랜스 웹 스튜디오 · 기획부터 배포까지
         </span>
         <h1 className="max-w-3xl text-balance text-[40px] font-bold leading-[1.12] tracking-[-0.03em] text-white md:text-display">
-          빠르고, 감각적인
+          감각적인 웹사이트를,
           <br />
-          웹사이트를 만듭니다.
+          제대로 만듭니다.
         </h1>
         <p className="max-w-prose text-body-lg text-white/70">
-          브랜드 홈페이지부터 AI 서비스까지. 사용자의 목적에 맞는 웹사이트를
-          기획·디자인·개발해 드립니다.
+          브랜드 홈페이지부터 커머스까지 — 보기 좋은 데서 그치지 않고,
+          문의·예약·구매로 이어지는 사이트를 설계합니다.
         </p>
         <div className="mt-1 flex flex-col gap-3 sm:flex-row">
           <Button asChild size="lg">

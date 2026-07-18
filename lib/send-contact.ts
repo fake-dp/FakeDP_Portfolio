@@ -35,7 +35,7 @@ export async function sendContact(data: ContactInput) {
     from,
     to,
     replyTo: data.contact.includes("@") ? data.contact : undefined,
-    subject: `[Fake DP 문의] ${data.name} · ${typeLabel}`,
+    subject: `[LAYER 문의] ${data.name} · ${typeLabel}`,
     text: [
       `이름/회사: ${data.name}`,
       `연락 수단: ${data.contact}`,

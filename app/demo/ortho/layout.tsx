@@ -74,7 +74,7 @@ export default function OrthoLayout({ children }: { children: React.ReactNode })
           </div>
         </div>
         <div className="border-t border-[#E3ECF6] py-4 text-center text-xs text-[#8A97AC]">
-          © 2026 세움 정형외과. Fake DP 데모.
+          © 2026 세움 정형외과. LAYER 데모.
         </div>
       </footer>
     </div>

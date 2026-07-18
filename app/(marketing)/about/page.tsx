@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/metadata";
 
 export const metadata = buildMetadata({
   title: "About",
-  description: "아직은 Fake, 하지만 매일 Real이 되어가는 개발자의 기록.",
+  description: "브랜드 홈페이지부터 커머스까지, 감각과 완성도로 웹사이트를 만드는 1인 웹 스튜디오 LAYER.",
   path: "/about",
 });
 
@@ -21,7 +21,7 @@ export default function AboutPage() {
       <AboutValuesRecap />
       <AboutTrust />
       <CtaBand
-        title="당신의 프로젝트도 이 기록에 더하고 싶습니다."
+        title="당신의 브랜드도, 제대로 만들어 드리고 싶습니다."
         primary={{ label: "문의하기", href: ROUTES.contact }}
         secondary={{ label: "포트폴리오 보기", href: ROUTES.portfolio }}
       />

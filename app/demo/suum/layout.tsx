@@ -38,7 +38,7 @@ export default function SuumLayout({ children }: { children: React.ReactNode }) 
           <p className="text-sm text-[#8A857A]">
             서울 종로구 어딘가 · 평일 07:00–22:00 · @suum.studio
           </p>
-          <p className="text-xs text-[#A8A296]">© 2026 SUUM. Fake DP 데모.</p>
+          <p className="text-xs text-[#A8A296]">© 2026 SUUM. LAYER 데모.</p>
         </div>
       </footer>
     </div>

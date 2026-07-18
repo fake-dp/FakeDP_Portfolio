@@ -28,7 +28,7 @@ export function MakerBand() {
           </h2>
           <p className="max-w-prose text-body-lg text-neutral-600">
             디자인·개발·배포를 한 사람이 맡습니다. 소통은 단순하게, 결과는 빠르게.
-            가짜에서 진짜가 되어가는 과정을 그대로 보여드립니다.
+            대행사처럼 단계마다 흩어지지 않아, 처음 그린 그림 그대로 완성됩니다.
           </p>
           <Link
             href={ROUTES.about}

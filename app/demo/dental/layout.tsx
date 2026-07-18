@@ -52,7 +52,7 @@ export default function DentalLayout({ children }: { children: React.ReactNode }
           </div>
         </div>
         <div className="border-t border-[#E4EBE9] py-4 text-center text-xs text-[#93A29F]">
-          © 2026 바른이 치과. Fake DP 데모.
+          © 2026 바른이 치과. LAYER 데모.
         </div>
       </footer>
     </div>

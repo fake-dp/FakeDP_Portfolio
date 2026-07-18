@@ -3,11 +3,11 @@
 import { ROUTES } from "@/lib/routes";
 
 export const SITE = {
-  name: "Fake DP",
-  /** 브랜드 한 줄(00-1). ※정직화 패스에서 위치·표현 재검토 예정(#1). */
-  brandLine: "가짜 개발자가 진짜 개발자가 되는 기록.",
+  name: "LAYER",
+  /** 브랜드 한 줄(00-1). */
+  brandLine: "브랜드의 첫인상을 설계하는 1인 웹 스튜디오.",
   description:
-    "브랜드 홈페이지부터 AI 서비스까지. 사용자의 목적에 맞는 웹사이트를 제작합니다.",
+    "브랜드 홈페이지부터 커머스·AI 서비스까지, 목적에 맞는 웹사이트를 기획·디자인·개발합니다.",
 } as const;
 
 /** 헤더 GNB(S-2). Home=로고, Contact=CTA로 별도. */

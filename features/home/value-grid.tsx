@@ -26,7 +26,7 @@ export function ValueGrid() {
   return (
     <Section
       tone="dark"
-      overline="WHY FAKE DP"
+      overline="WHY LAYER"
       title="작은 차이가 신뢰를 만듭니다."
     >
       <MotionStagger className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">

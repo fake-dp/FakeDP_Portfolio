@@ -16,8 +16,8 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Fake DP — 빠르고, 감각적인 웹사이트를 만듭니다.",
-    template: "%s | Fake DP",
+    default: "LAYER — 감각적인 웹사이트를 제대로 만듭니다.",
+    template: "%s | LAYER",
   },
   description:
     "홈페이지 제작부터 랜딩페이지·병원·카페 홈페이지·AI 서비스까지. 목적에 맞는 웹사이트를 빠르고 감각적으로 제작합니다.",
@@ -31,18 +31,18 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: "website",
-    siteName: "Fake DP",
+    siteName: "LAYER",
     locale: "ko_KR",
     url: SITE_URL,
-    title: "Fake DP — 빠르고, 감각적인 웹사이트를 만듭니다.",
+    title: "LAYER — 감각적인 웹사이트를 제대로 만듭니다.",
     description:
-      "브랜드 홈페이지부터 AI 서비스까지. 사용자의 목적에 맞는 웹사이트를 제작합니다.",
+      "브랜드 홈페이지부터 커머스·AI 서비스까지, 목적에 맞는 웹사이트를 기획·디자인·개발합니다.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fake DP — 빠르고, 감각적인 웹사이트를 만듭니다.",
+    title: "LAYER — 감각적인 웹사이트를 제대로 만듭니다.",
     description:
-      "브랜드 홈페이지부터 AI 서비스까지. 사용자의 목적에 맞는 웹사이트를 제작합니다.",
+      "브랜드 홈페이지부터 커머스·AI 서비스까지, 목적에 맞는 웹사이트를 기획·디자인·개발합니다.",
   },
 };
 
