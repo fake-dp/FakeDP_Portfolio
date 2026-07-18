@@ -61,7 +61,6 @@ export const services: ServiceItem[] = [
     desc: "데이터를 한눈에 관리하는 내부용 어드민 화면.",
     includes: ["목록·상세·폼 구성", "권한·상태 관리 설계", "반응형", "데이터 시각화"],
     recommendedFor: "운영 데이터를 편하게 관리할 도구가 필요한 팀",
-    caseSlug: "admin",
     contactType: "custom",
   },
 ];

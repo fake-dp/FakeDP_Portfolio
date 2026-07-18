@@ -7,12 +7,9 @@ export type PortfolioCategory =
   | "cafe"
   | "shop"
   | "ai-saas"
-  | "admin"
-  | "game"
   | "fitness"
-  | "fun"
   | "finance"
-  | "life";
+  | "toy";
 
 export interface PortfolioCase {
   slug: string; // 라우팅용 고유 slug (/portfolio/[slug]). category와 분리(1:N 허용).
