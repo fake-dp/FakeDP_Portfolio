@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   Activity,
   Bone,
@@ -35,15 +36,15 @@ const STRENGTHS = [
 ];
 
 const DOCTORS = [
-  { name: "김세움 대표원장", spec: "정형외과 전문의 · 척추", career: "前 대학병원 척추센터 · 척추내시경 다수" },
-  { name: "이관절 원장", spec: "정형외과 전문의 · 관절/스포츠", career: "관절경·스포츠의학 세부전공" },
-  { name: "박재활 원장", spec: "재활의학과 전문의 · 도수/재활", career: "도수치료·통증재활 전문" },
+  { name: "김세움 대표원장", spec: "정형외과 전문의 · 척추", career: "前 대학병원 척추센터 · 척추내시경 다수", photo: "/demo/ortho/ortho-doc-1.jpg" },
+  { name: "이관절 원장", spec: "정형외과 전문의 · 관절/스포츠", career: "관절경·스포츠의학 세부전공", photo: "/demo/ortho/ortho-doc-2.jpg" },
+  { name: "박재활 원장", spec: "재활의학과 전문의 · 도수/재활", career: "도수치료·통증재활 전문", photo: "/demo/ortho/ortho-doc-3.jpg" },
 ];
 
 const FACILITY = [
-  { name: "영상진단실", desc: "MRI · 디지털 X-ray · 초음파" },
-  { name: "재활치료실", desc: "도수치료 · 운동재활 · 물리치료" },
-  { name: "편안한 대기 공간", desc: "넓고 쾌적한 회복 중심 공간" },
+  { name: "영상진단실", desc: "MRI · 디지털 X-ray · 초음파", photo: "/demo/ortho/ortho-fac-1.jpg" },
+  { name: "재활치료실", desc: "도수치료 · 운동재활 · 물리치료", photo: "/demo/ortho/ortho-fac-2.jpg" },
+  { name: "편안한 대기 공간", desc: "넓고 쾌적한 회복 중심 공간", photo: "/demo/ortho/ortho-fac-3.jpg" },
 ];
 
 export default function OrthoPage() {
@@ -83,8 +84,16 @@ export default function OrthoPage() {
 
           <MotionReveal delay={0.1}>
             <div className="relative">
-              {/* 병원 대표 이미지 자리 */}
-              <ImagePlaceholder className="aspect-[4/3] w-full rounded-3xl" label="병원 대표 이미지" />
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl">
+                <Image
+                  src="/demo/ortho/hero.jpg"
+                  alt="세움 정형외과 진료 모습"
+                  fill
+                  priority
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
               {/* 진료시간 카드 오버레이 */}
               <div className="absolute -bottom-5 -left-2 hidden rounded-2xl border border-[#E3ECF6] bg-white p-4 shadow-[0_20px_50px_-24px_rgba(18,59,122,0.4)] sm:block">
                 <p className="flex items-center gap-2 text-sm font-bold">
@@ -162,7 +171,15 @@ export default function OrthoPage() {
             {DOCTORS.map((d) => (
               <MotionReveal key={d.name}>
                 <div className="overflow-hidden rounded-2xl border border-[#E3ECF6] bg-white">
-                  <ImagePlaceholder className="aspect-[4/3] w-full" label="의료진 사진" />
+                  <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#E6EEF9]">
+                    <Image
+                      src={d.photo}
+                      alt={`${d.name} 사진`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover object-top"
+                    />
+                  </div>
                   <div className="p-6">
                     <h3 className="text-lg font-black">{d.name}</h3>
                     <p className="mt-1 text-sm font-medium text-[#1E63D6]">{d.spec}</p>
@@ -186,7 +203,15 @@ export default function OrthoPage() {
             {FACILITY.map((f) => (
               <MotionReveal key={f.name}>
                 <div className="overflow-hidden rounded-2xl border border-[#E3ECF6] bg-white">
-                  <ImagePlaceholder className="aspect-[16/10] w-full" label={f.name} />
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#E6EEF9]">
+                    <Image
+                      src={f.photo}
+                      alt={f.name}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover"
+                    />
+                  </div>
                   <div className="p-5">
                     <h3 className="font-black">{f.name}</h3>
                     <p className="mt-1 text-sm text-[#5B6B84]">{f.desc}</p>
@@ -241,19 +266,6 @@ export default function OrthoPage() {
         </div>
       </section>
     </main>
-  );
-}
-
-function ImagePlaceholder({ className, label }: { className?: string; label: string }) {
-  return (
-    <div
-      className={`grid place-items-center bg-gradient-to-br from-[#E6EEF9] to-[#D3E0F2] ${className ?? ""}`}
-    >
-      <span className="flex flex-col items-center gap-2 text-[#9DB2D2]">
-        <Scan className="size-8" />
-        <span className="text-xs font-medium">{label}</span>
-      </span>
-    </div>
   );
 }
 
