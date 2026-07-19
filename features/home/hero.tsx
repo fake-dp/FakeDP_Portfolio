@@ -2,13 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/common/container";
 import { Button } from "@/components/ui/button";
-import { portfolio } from "@/content/portfolio";
+import { publishedPortfolio } from "@/content/portfolio";
 import { ROUTES } from "@/lib/routes";
 
 // Home Hero(03-2). 다크 무드 배경 + 좌측 텍스트 오버레이.
 export function Hero() {
-  const projectCount = portfolio.length;
-  const fieldCount = new Set(portfolio.map((c) => c.category)).size;
+  const projectCount = publishedPortfolio.length;
+  const fieldCount = new Set(publishedPortfolio.map((c) => c.category)).size;
   const stats = [
     { n: `${projectCount}+`, label: "프로젝트" },
     { n: `${fieldCount}`, label: "분야" },

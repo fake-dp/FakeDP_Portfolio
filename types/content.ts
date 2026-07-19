@@ -37,6 +37,8 @@ export interface PortfolioCase {
     seo: number;
   };
   demoUrl?: string; // 7. 없으면 "준비 중" 비활성
+  /** 준비 중(이미지 미완 등) → 목록·상세·사이트맵·통계에서 숨김. */
+  draft?: boolean;
   /** 여러 개 툴을 묶은 스위트 케이스. 있으면 Live Demo 대신 인터랙티브 스위처. */
   tools?: {
     name: string;

@@ -2,12 +2,12 @@ import Link from "next/link";
 import { CaseCard } from "@/components/common/case-card";
 import { MotionStagger } from "@/components/common/motion-stagger";
 import { Button } from "@/components/ui/button";
-import { portfolio } from "@/content/portfolio";
+import { publishedPortfolio } from "@/content/portfolio";
 import { ROUTES } from "@/lib/routes";
 import type { PortfolioCase } from "@/types/content";
 
-// Portfolio 목록 그리드(03-5). cases 미지정 시 전체.
-export function PortfolioGrid({ cases = portfolio }: { cases?: PortfolioCase[] }) {
+// Portfolio 목록 그리드(03-5). cases 미지정 시 공개 전체.
+export function PortfolioGrid({ cases = publishedPortfolio }: { cases?: PortfolioCase[] }) {
   // 데이터 0개 방어. 막다른 화면 대신 문의 유도.
   if (cases.length === 0) {
     return (

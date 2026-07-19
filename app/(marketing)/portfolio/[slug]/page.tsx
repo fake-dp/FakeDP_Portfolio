@@ -1,14 +1,14 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { portfolio, getCaseBySlug } from "@/content/portfolio";
+import { publishedPortfolio, getCaseBySlug } from "@/content/portfolio";
 import { CaseDetail } from "@/features/portfolio/detail/case-detail";
 import { buildMetadata } from "@/lib/metadata";
 
-// 6종만 SSG. 정의 외 slug → 404(05-4-4).
+// 공개 케이스만 SSG. 정의 외/draft slug → 404(05-4-4).
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return portfolio.map((c) => ({ slug: c.slug }));
+  return publishedPortfolio.map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({

@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { CaseCard } from "@/components/common/case-card";
-import { portfolio } from "@/content/portfolio";
+import { publishedPortfolio } from "@/content/portfolio";
 import { cn } from "@/lib/utils";
 import type { PortfolioCase } from "@/types/content";
 
@@ -27,7 +27,7 @@ function buildFilters(cases: PortfolioCase[]): Filter[] {
   ];
 }
 
-export function PortfolioFilter({ cases = portfolio }: { cases?: PortfolioCase[] }) {
+export function PortfolioFilter({ cases = publishedPortfolio }: { cases?: PortfolioCase[] }) {
   const [active, setActive] = useState("all");
   const [stuck, setStuck] = useState(false);
   const sentinelRef = useRef<HTMLDivElement>(null);

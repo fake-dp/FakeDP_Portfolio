@@ -134,6 +134,7 @@ export const portfolio: PortfolioCase[] = [
     responsive:
       "모바일 예약 비중이 높은 만큼, 디자이너 선택·시간 슬롯·갤러리가 좁은 화면에서도 손가락으로 편하게 작동하도록 구성했습니다.",
     demoUrl: "/demo/mue",
+    draft: true, // 실사 이미지 준비 전까지 숨김
   },
   {
     slug: "cafe",
@@ -244,6 +245,7 @@ export const portfolio: PortfolioCase[] = [
     responsive:
       "데스크톱 3열 그리드가 모바일에선 2열로 재배치되고, 장바구니 버튼을 엄지 영역에 배치했습니다.",
     demoUrl: "/demo/yeobaek",
+    draft: true, // 실사 이미지 준비 전까지 숨김
   },
   {
     slug: "ai-saas",
@@ -597,10 +599,15 @@ export const portfolio: PortfolioCase[] = [
   },
 ];
 
+/** 공개 케이스(draft 제외). 목록·통계·사이트맵·상세 라우팅의 정본. */
+export const publishedPortfolio: PortfolioCase[] = portfolio.filter(
+  (c) => !c.draft,
+);
+
 /** 대표 포트폴리오 3종(Home 노출용, 03-2). 실제 프로젝트(게임·카페) 우선. */
 const FEATURED_SLUGS = ["game", "cafe", "ai-saas"];
 export const featuredPortfolio: PortfolioCase[] = FEATURED_SLUGS.map(
-  (s) => portfolio.find((c) => c.slug === s),
+  (s) => publishedPortfolio.find((c) => c.slug === s),
 ).filter((c): c is PortfolioCase => Boolean(c));
 
 /** slug로 케이스 조회. */
@@ -608,15 +615,15 @@ export function getCaseBySlug(slug: string): PortfolioCase | undefined {
   return portfolio.find((c) => c.slug === slug);
 }
 
-/** 이전/다음 케이스(03-6 PrevNext). 배열 순서 기반, 첫/마지막은 undefined. */
+/** 이전/다음 케이스(03-6 PrevNext). 공개 케이스 기준, 첫/마지막은 undefined. */
 export function getAdjacentCases(slug: string): {
   prev?: PortfolioCase;
   next?: PortfolioCase;
 } {
-  const i = portfolio.findIndex((c) => c.slug === slug);
+  const i = publishedPortfolio.findIndex((c) => c.slug === slug);
   if (i === -1) return {};
   return {
-    prev: i > 0 ? portfolio[i - 1] : undefined,
-    next: i < portfolio.length - 1 ? portfolio[i + 1] : undefined,
+    prev: i > 0 ? publishedPortfolio[i - 1] : undefined,
+    next: i < publishedPortfolio.length - 1 ? publishedPortfolio[i + 1] : undefined,
   };
 }

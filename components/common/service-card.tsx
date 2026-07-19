@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ROUTES } from "@/lib/routes";
+import { getCaseBySlug } from "@/content/portfolio";
 import type { ServiceItem } from "@/types/content";
 
 // 서비스 id → lucide 라인 아이콘(04-9: 배경 배지 없음, 단색).
@@ -28,6 +29,9 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
 // 04-6-3 서비스 카드. 앵커 id=service.id(S-5). 관련 케이스 있으면 링크, 없으면 문의 CTA만.
 export function ServiceCard({ service }: { service: ServiceItem }) {
   const Icon = SERVICE_ICONS[service.id] ?? Rocket;
+  // 연결된 케이스가 draft(숨김)면 '관련 포트폴리오' 링크 미노출(404 방지).
+  const linkedCase = service.caseSlug ? getCaseBySlug(service.caseSlug) : undefined;
+  const showCaseLink = Boolean(linkedCase && !linkedCase.draft);
 
   return (
     <article
@@ -55,7 +59,7 @@ export function ServiceCard({ service }: { service: ServiceItem }) {
         <Button asChild size="sm">
           <Link href={ROUTES.contactWithType(service.contactType)}>이 서비스 문의하기</Link>
         </Button>
-        {service.caseSlug && (
+        {showCaseLink && service.caseSlug && (
           <Button asChild size="sm" variant="outline">
             <Link href={ROUTES.portfolioCase(service.caseSlug)}>관련 포트폴리오 보기</Link>
           </Button>
