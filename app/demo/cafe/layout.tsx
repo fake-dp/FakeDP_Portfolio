@@ -39,7 +39,7 @@ export default function CafeDemoLayout({
             서울 성동구 성수이로7길 24 · 매일 08:00 – 22:00 · @brew.stand
           </p>
           <p className="text-xs text-[#A2937B]">
-            © 2026 Brew Stand. LAYER 데모.
+            © 2026 Brew Stand. Foliopus 데모.
           </p>
         </div>
       </footer>

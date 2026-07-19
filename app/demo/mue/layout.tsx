@@ -46,7 +46,7 @@ export default function MueLayout({ children }: { children: React.ReactNode }) {
           </p>
         </div>
         <div className="border-t border-[#E4D9DC] py-4 text-center text-xs text-[#A99CA0]">
-          © 2026 MUÉ Salon. LAYER 데모.
+          © 2026 MUÉ Salon. Foliopus 데모.
         </div>
       </footer>
     </div>

@@ -3,7 +3,7 @@
 import { ROUTES } from "@/lib/routes";
 
 export const SITE = {
-  name: "LAYER",
+  name: "Foliopus",
   /** 브랜드 한 줄(00-1). */
   brandLine: "브랜드의 첫인상을 설계하는 1인 웹 스튜디오.",
   description:

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
-const SITE_NAME = "LAYER";
+const SITE_NAME = "Foliopus";
 
 interface BuildMetadataArgs {
   title: string;

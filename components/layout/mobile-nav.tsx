@@ -36,7 +36,7 @@ export function MobileNav({ light = false }: { light?: boolean }) {
       <SheetContent side="right" className="flex w-full flex-col sm:max-w-sm">
         <SheetHeader className="text-left">
           <SheetTitle className="text-[20px] font-bold tracking-[-0.02em] text-neutral-900">
-            LAYER
+            Foliopus
           </SheetTitle>
         </SheetHeader>
 
