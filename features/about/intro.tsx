@@ -6,8 +6,8 @@ export function AboutIntro() {
   return (
     <Section overline="ABOUT" title="브랜드의 첫인상을 설계합니다." titleAs="h1">
       <p className="max-w-prose text-body-lg text-neutral-600">
-        웹사이트는 명함이 아니라, 잠들지 않는 첫 영업사원입니다. LAYER는 보기 좋은
-        화면에서 멈추지 않고, 방문한 사람이 문의·예약·구매까지 이르도록 흐름을 설계합니다.
+        좋은 웹사이트는 브랜드가 건네는 첫 인사입니다. 어떤 업종이든 목표를 먼저
+        이해하고, 흔한 템플릿이 아니라 그 브랜드에만 맞는 화면을 기획부터 개발까지 직접 만듭니다.
       </p>
       <div className="relative mt-10 overflow-hidden rounded-card border border-border">
         <Image
