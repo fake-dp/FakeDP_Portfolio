@@ -245,7 +245,6 @@ export const portfolio: PortfolioCase[] = [
     responsive:
       "데스크톱 3열 그리드가 모바일에선 2열로 재배치되고, 장바구니 버튼을 엄지 영역에 배치했습니다.",
     demoUrl: "/demo/yeobaek",
-    draft: true, // 실사 이미지 준비 전까지 숨김
   },
   {
     slug: "ai-saas",
