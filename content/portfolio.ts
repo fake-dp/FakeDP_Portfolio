@@ -244,6 +244,7 @@ export const portfolio: PortfolioCase[] = [
     ],
     responsive:
       "데스크톱 3열 그리드가 모바일에선 2열로 재배치되고, 장바구니 버튼을 엄지 영역에 배치했습니다.",
+    responsiveShots: ["/demo/yeobaek/shot-desktop.jpg", "/demo/yeobaek/shot-mobile.jpg"],
     demoUrl: "/demo/yeobaek",
   },
   {

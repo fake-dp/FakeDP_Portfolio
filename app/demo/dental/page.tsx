@@ -43,9 +43,9 @@ const DOCTORS = [
 ];
 
 const FACILITY = [
-  { name: "편안한 1인 진료실", desc: "프라이버시를 지키는 독립 공간" },
-  { name: "철저한 소독·감염관리", desc: "멸균 시스템으로 안심 진료" },
-  { name: "밝은 대기 공간", desc: "아이도 편안한 라운지" },
+  { name: "편안한 1인 진료실", desc: "프라이버시를 지키는 독립 공간", photo: "/demo/dental/dental-fac-1.jpg" },
+  { name: "철저한 소독·감염관리", desc: "멸균 시스템으로 안심 진료", photo: "/demo/dental/dental-fac-2.jpg" },
+  { name: "밝은 대기 공간", desc: "아이도 편안한 라운지", photo: "/demo/dental/dental-fac-3.jpg" },
 ];
 
 export default function DentalPage() {
@@ -233,7 +233,15 @@ export default function DentalPage() {
             {FACILITY.map((f) => (
               <MotionReveal key={f.name}>
                 <div className="overflow-hidden rounded-3xl border border-[#E4EBE9] bg-white">
-                  <LightImage className="aspect-[16/10] w-full" label={f.name} />
+                  <div className="relative aspect-[16/10] w-full">
+                    <Image
+                      src={f.photo}
+                      alt={f.name}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-cover"
+                    />
+                  </div>
                   <div className="p-5">
                     <h3 className="font-extrabold">{f.name}</h3>
                     <p className="mt-1 text-sm text-[#5D6B69]">{f.desc}</p>
@@ -287,19 +295,6 @@ export default function DentalPage() {
         </div>
       </section>
     </main>
-  );
-}
-
-function LightImage({ className, label }: { className?: string; label: string }) {
-  return (
-    <div className={`grid place-items-center bg-gradient-to-br from-[#EAF6F4] to-[#DCF0EC] ${className ?? ""}`}>
-      <span className="flex flex-col items-center gap-2 text-[#8FBFB8]">
-        <svg viewBox="0 0 24 24" className="size-8" fill="currentColor" aria-hidden>
-          <path d="M12 3c-3 0-4 1.5-6 1.5S3 4 3 8c0 4 1.5 6 2.5 9 .6 1.8 1.2 3 2 3s1-1.5 1.5-3 .7-3 1-3 .5 1.5 1 3S13.7 20 14.5 20s1.4-1.2 2-3c1-3 2.5-5 2.5-9 0-4-1-4.5-3-4.5S15 3 12 3Z" />
-        </svg>
-        <span className="text-xs font-medium">{label}</span>
-      </span>
-    </div>
   );
 }
 
