@@ -134,7 +134,6 @@ export const portfolio: PortfolioCase[] = [
     responsive:
       "모바일 예약 비중이 높은 만큼, 디자이너 선택·시간 슬롯·갤러리가 좁은 화면에서도 손가락으로 편하게 작동하도록 구성했습니다.",
     demoUrl: "/demo/mue",
-    draft: true, // 실사 이미지 준비 전까지 숨김
   },
   {
     slug: "cafe",

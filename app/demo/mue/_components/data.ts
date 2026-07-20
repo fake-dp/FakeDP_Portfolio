@@ -85,14 +85,14 @@ export const GALLERY_CATS: { key: "all" | "nail" | "hair" | "color"; label: stri
 ];
 
 export const WORKS: Work[] = [
-  { id: "w1", cat: "nail", label: "글레이즈 젤", image: "/demo/mue/work-1.jpg" },
-  { id: "w2", cat: "hair", label: "레이어드 컷", image: "/demo/mue/work-2.jpg" },
-  { id: "w3", cat: "color", label: "애쉬 브라운", image: "/demo/mue/work-3.jpg" },
-  { id: "w4", cat: "nail", label: "프렌치 아트", image: "/demo/mue/work-4.jpg" },
-  { id: "w5", cat: "hair", label: "허쉬 펌", image: "/demo/mue/work-5.jpg" },
-  { id: "w6", cat: "color", label: "뮤트 베이지", image: "/demo/mue/work-6.jpg" },
-  { id: "w7", cat: "nail", label: "시즌 플라워", image: "/demo/mue/work-7.jpg" },
-  { id: "w8", cat: "hair", label: "내추럴 셋업", image: "/demo/mue/work-8.jpg" },
+  { id: "w1", cat: "nail", label: "글레이즈 젤", image: "/demo/mue/work-1-2.jpg" },
+  { id: "w2", cat: "hair", label: "레이어드 컷", image: "/demo/mue/work-2-2.jpg" },
+  { id: "w3", cat: "color", label: "애쉬 브라운", image: "/demo/mue/work-3-2.jpg" },
+  { id: "w4", cat: "nail", label: "프렌치 아트", image: "/demo/mue/work-4-2.jpg" },
+  { id: "w5", cat: "hair", label: "허쉬 펌", image: "/demo/mue/work-5-2.jpg" },
+  { id: "w6", cat: "color", label: "뮤트 베이지", image: "/demo/mue/work-6-2.jpg" },
+  { id: "w7", cat: "nail", label: "시즌 플라워", image: "/demo/mue/work-7-2.jpg" },
+  { id: "w8", cat: "hair", label: "내추럴 셋업", image: "/demo/mue/work-8-2.jpg" },
 ];
 
 export const won = (n: number) => `${n.toLocaleString("ko-KR")}원`;
