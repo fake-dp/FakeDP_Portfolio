@@ -14,7 +14,7 @@ export default function AvecHome() {
     <main>
       {/* ── Campaign hero (full-bleed) ── */}
       <section className="relative h-[82vh] min-h-[520px] w-full overflow-hidden bg-[#ECE8E0]">
-        <Image src="/demo/avec/hero.jpg" alt="AVEC 캠페인" fill priority sizes="100vw" className="object-cover object-[60%_30%]" />
+        <Image src="/demo/avec/hero-v2.jpg" alt="AVEC 캠페인" fill priority sizes="100vw" className="object-cover object-[60%_30%]" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" />
         <div className="absolute inset-x-0 bottom-0 mx-auto max-w-6xl px-6 pb-16">
           <MotionReveal>
@@ -48,7 +48,7 @@ export default function AvecHome() {
         <div className="mx-auto grid max-w-6xl items-center gap-8 px-6 md:grid-cols-2">
           <MotionReveal>
             <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#E4DFD4]">
-              <Image src="/demo/avec/lookbook-1.jpg" alt="AVEC 룩북" fill sizes="(max-width:768px) 100vw, 50vw" className="object-cover" />
+              <Image src="/demo/avec/lookbook-1-v2.jpg" alt="AVEC 룩북" fill sizes="(max-width:768px) 100vw, 50vw" className="object-cover" />
             </div>
           </MotionReveal>
           <MotionReveal delay={0.1}>

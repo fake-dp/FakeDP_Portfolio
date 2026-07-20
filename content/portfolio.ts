@@ -320,8 +320,8 @@ export const portfolio: PortfolioCase[] = [
     category: "shop",
     contactType: "custom",
     summary: "사이즈·컬러·룩북까지 갖춘 에디토리얼 패션 커머스",
-    thumbnail: "/demo/avec/shot-desktop.jpg",
-    hero: "/demo/avec/shot-desktop.jpg",
+    thumbnail: "/demo/avec/shot-desktop-2.jpg",
+    hero: "/demo/avec/shot-desktop-2.jpg",
     intro:
       "미니멀 패션 브랜드 ‘AVEC’의 온라인 스토어입니다. 같은 커머스라도 리빙(여백)과 전혀 다르게, 에디토리얼 모노톤과 풀블리드 캠페인·룩북으로 브랜드 무드를 앞세웠습니다. 사이즈·컬러 옵션, 사이즈 가이드, 코디 추천, 슬라이드 장바구니까지 패션 쇼핑에 필요한 흐름을 실제로 동작하게 구현했습니다.",
     features: [
@@ -343,7 +343,7 @@ export const portfolio: PortfolioCase[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Context API", "Vercel"],
     responsive:
       "데스크톱 4열 그리드가 모바일에선 2열로 재배치되고, 사이즈·컬러 선택과 장바구니가 엄지 영역에서 편하게 작동합니다.",
-    responsiveShots: ["/demo/avec/shot-desktop.jpg", "/demo/avec/shot-mobile.jpg"],
+    responsiveShots: ["/demo/avec/shot-desktop-2.jpg", "/demo/avec/shot-mobile-2.jpg"],
     demoUrl: "/demo/avec",
   },
   {
