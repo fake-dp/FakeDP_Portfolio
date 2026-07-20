@@ -37,7 +37,7 @@ export default function FitnessLayout({
           <p className="text-sm text-white/50">
             서울 성동구 왕십리로 88 · 05:00 – 24:00 · @forge.gym
           </p>
-          <p className="text-xs text-white/30">© 2026 FORGE. Foliopus 데모.</p>
+          <p className="text-xs text-white/30">© 2026 FORGE. JH Foliopus 데모.</p>
         </div>
       </footer>
     </div>

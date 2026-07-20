@@ -43,7 +43,7 @@ export function Header() {
             overHero ? "text-white" : "text-neutral-900",
           )}
         >
-          Foliopus
+          JH Foliopus
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">

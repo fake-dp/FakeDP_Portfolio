@@ -70,7 +70,7 @@ export default function YeobaekLayout({
             </div>
           </div>
           <div className="border-t border-[#E4DDD0] py-4 text-center text-xs text-[#9A9284]">
-            © 2026 YEOBAEK. Foliopus 데모 · 실제 판매처가 아닙니다.
+            © 2026 YEOBAEK. JH Foliopus 데모 · 실제 판매처가 아닙니다.
           </div>
         </footer>
       </CartProvider>

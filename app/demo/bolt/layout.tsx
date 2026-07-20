@@ -37,7 +37,7 @@ export default function BoltLayout({ children }: { children: React.ReactNode }) 
             BOLT & BEAN
           </span>
           <p className="text-sm">서울 마포구 어딘가 · 매일 11:00–23:00 · @bolt.bean</p>
-          <p className="text-xs text-[#FFFCF2]/70">© 2026 BOLT & BEAN. Foliopus 데모.</p>
+          <p className="text-xs text-[#FFFCF2]/70">© 2026 BOLT & BEAN. JH Foliopus 데모.</p>
         </div>
       </footer>
     </div>

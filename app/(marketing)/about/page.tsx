@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/metadata";
 
 export const metadata = buildMetadata({
   title: "About",
-  description: "브랜드 홈페이지부터 커머스까지, 감각과 완성도로 웹사이트를 만드는 1인 웹 스튜디오 Foliopus.",
+  description: "브랜드 홈페이지부터 커머스까지, 감각과 완성도로 웹사이트를 만드는 1인 웹 스튜디오 JH Foliopus.",
   path: "/about",
 });
 

@@ -46,7 +46,7 @@ export default function EclatLayout({ children }: { children: React.ReactNode })
           </p>
         </div>
         <div className="border-t border-[#322A20] py-4 text-center text-xs text-[#7C7365]">
-          © 2026 ÉCLAT Clinic. Foliopus 데모.
+          © 2026 ÉCLAT Clinic. JH Foliopus 데모.
         </div>
       </footer>
     </div>
