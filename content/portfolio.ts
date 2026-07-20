@@ -5,6 +5,79 @@ import type { PortfolioCase } from "@/types/content";
 // 이미지는 경로만(실제 파일 전엔 회색 placeholder, ImageWithFallback 처리).
 export const portfolio: PortfolioCase[] = [
   {
+    slug: "shop",
+    title: "여백 · 리빙 오브제 스토어",
+    label: "쇼핑몰",
+    category: "shop",
+    contactType: "custom",
+    summary: "상세·장바구니·마이페이지까지 갖춘 멀티페이지 커머스",
+    thumbnail: "/demo/yeobaek/shot-desktop-2.jpg",
+    hero: "/demo/yeobaek/shot-desktop-2.jpg",
+    intro:
+      "소규모 리빙 브랜드를 위한 판매 중심 쇼핑몰입니다. 홍보용 랜딩을 넘어, 상품 목록·상세·장바구니·주문·로그인·마이페이지까지 실제로 동작하는 멀티페이지 커머스로 구현했습니다. 장바구니·찜은 localStorage에 저장돼 새로고침해도 유지되고, 쿠폰·주문 완료·주문내역까지 구매 흐름 전체를 체험할 수 있습니다.",
+    features: [
+      "상품 목록 · 카테고리 필터 · 정렬 + 상품 상세 페이지",
+      "옵션(색상/수량) · 슬라이드 장바구니 · 쿠폰 · 주문/결제 플로우",
+      "로그인 · 마이페이지(주문내역·찜·쿠폰·회원정보)",
+      "장바구니·찜 localStorage 저장 (새로고침 유지)",
+    ],
+    designPoints: [
+      {
+        title: "제품에 집중시키는 화면",
+        body: "따뜻한 페이퍼 톤과 명조 타이포로, 제품이 살아나도록 카드와 상세를 절제되게 구성했습니다.",
+      },
+      {
+        title: "실제로 돌아가는 커머스",
+        body: "퀵 담기 → 옵션 → 장바구니 → 로그인 → 결제 → 주문내역까지, 홍보 페이지가 아니라 서비스처럼 동작하도록 설계했습니다.",
+      },
+    ],
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Context API",
+      "Vercel",
+    ],
+    responsive:
+      "데스크톱 3열 그리드가 모바일에선 2열로 재배치되고, 장바구니 버튼을 엄지 영역에 배치했습니다.",
+    responsiveShots: ["/demo/yeobaek/shot-desktop-2.jpg", "/demo/yeobaek/shot-mobile-3.jpg"],
+    demoUrl: "/demo/yeobaek",
+  },
+  {
+    slug: "fashion",
+    title: "AVEC · 패션 스토어",
+    label: "쇼핑몰",
+    category: "shop",
+    contactType: "custom",
+    summary: "사이즈·컬러·룩북까지 갖춘 에디토리얼 패션 커머스",
+    thumbnail: "/demo/avec/shot-desktop-3.jpg",
+    hero: "/demo/avec/shot-desktop-3.jpg",
+    intro:
+      "미니멀 패션 브랜드 ‘AVEC’의 온라인 스토어입니다. 같은 커머스라도 리빙(여백)과 전혀 다르게, 에디토리얼 모노톤과 풀블리드 캠페인·룩북으로 브랜드 무드를 앞세웠습니다. 사이즈·컬러 옵션, 사이즈 가이드, 코디 추천, 슬라이드 장바구니까지 패션 쇼핑에 필요한 흐름을 실제로 동작하게 구현했습니다.",
+    features: [
+      "풀블리드 캠페인 히어로 · 룩북 섹션",
+      "사이즈(S/M/L)·컬러 스와치 선택 + 사이즈 가이드",
+      "상품 상세 · 코디(STYLE IT WITH) 추천",
+      "슬라이드 장바구니 + 무료배송 진행바 (localStorage)",
+    ],
+    designPoints: [
+      {
+        title: "브랜드 무드를 파는 커머스",
+        body: "에디토리얼 모노톤과 큰 캠페인 이미지로, 상품보다 ‘브랜드 분위기’를 먼저 각인시킵니다.",
+      },
+      {
+        title: "같은 커머스도 전혀 다르게",
+        body: "따뜻한 리빙 편집샵(여백)과 정반대인 크리스프 패션 톤으로, 커머스 스펙트럼의 폭을 보여줍니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Context API", "Vercel"],
+    responsive:
+      "데스크톱 4열 그리드가 모바일에선 2열로 재배치되고, 사이즈·컬러 선택과 장바구니가 엄지 영역에서 편하게 작동합니다.",
+    responsiveShots: ["/demo/avec/shot-desktop-3.jpg", "/demo/avec/shot-mobile-4.jpg"],
+    demoUrl: "/demo/avec",
+  },
+  {
     slug: "hospital",
     title: "세움 정형외과",
     label: "병원",
@@ -203,6 +276,72 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/classon",
   },
   {
+    slug: "fitness",
+    title: "FORGE",
+    label: "피트니스",
+    category: "fitness",
+    contactType: "business",
+    summary: "클래스 예약과 멤버십을 갖춘 피트니스 브랜드 사이트",
+    thumbnail: "/portfolio/fitness-desktop-3.jpg",
+    hero: "/portfolio/fitness-desktop-3.jpg",
+    intro:
+      "크로스핏·펑셔널·PT를 아우르는 피트니스 브랜드 사이트입니다. 강렬한 다크 톤 위에 클래스 시간표 예약과 멤버십 요금을 인터랙티브하게 담아, 방문자가 바로 예약까지 이어지도록 설계했습니다.",
+    features: [
+      "주간 클래스 시간표 + 예약",
+      "월간/연간 멤버십 요금 토글",
+      "코치진·프로그램 소개",
+      "무료 체험 예약 동선",
+    ],
+    designPoints: [
+      {
+        title: "강렬한 에너지 톤",
+        body: "near-black 배경에 라임 액센트와 콘덴스드 타이포로 스포티한 몰입감을 만들었습니다.",
+      },
+      {
+        title: "예약까지 매끄럽게",
+        body: "요일 선택 → 클래스 → 예약을 한 흐름으로 묶어 전환 마찰을 줄였습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "데스크톱의 넓은 시간표가 모바일에선 세로로 자연스럽게 재배치됩니다.",
+    responsiveShots: ["/portfolio/fitness-desktop-3.jpg", "/portfolio/fitness-mobile-3.jpg"],
+    demoUrl: "/demo/fitness",
+  },
+  {
+    slug: "suum",
+    title: "SUUM",
+    label: "피트니스",
+    category: "fitness",
+    contactType: "business",
+    summary: "여백과 호흡으로 채운 요가·필라테스 스튜디오",
+    thumbnail: "/portfolio/suum-desktop.jpg",
+    hero: "/portfolio/suum-desktop.jpg",
+    intro:
+      "도심 속 작은 요가·필라테스 스튜디오 ‘SUUM(숨)’의 브랜드 사이트입니다. 세이지 톤과 섬세한 명조, 넉넉한 여백으로 ‘천천히, 깊게’ 호흡하는 스튜디오의 분위기를 담았습니다. 방문자가 클래스를 둘러보고 시간표에서 원하는 수업을 예약하는 흐름까지 설계했습니다.",
+    features: [
+      "함께 호흡하는 인터랙티브 브리딩 가이드(들숨·날숨)",
+      "요일별 주간 시간표 + 클래스 예약",
+      "클래스 소개·멤버십·선생님",
+      "차분한 모션과 여백 중심의 에디토리얼 레이아웃",
+    ],
+    designPoints: [
+      {
+        title: "여백으로 만드는 고요함",
+        body: "세이지 그린과 섬세한 명조, 넉넉한 여백으로 서두르지 않는 스튜디오의 호흡을 화면에 옮겼습니다.",
+      },
+      {
+        title: "브랜드가 되는 인터랙션",
+        body: "‘함께 호흡하기’ 브리딩 가이드를 중심에 두어, 정보 전달을 넘어 브랜드 경험 자체를 전합니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "여백과 타이포의 리듬을 유지하면서, 모바일에선 시간표와 클래스가 세로로 편안하게 읽히도록 재배치했습니다.",
+    responsiveShots: ["/portfolio/suum-desktop.jpg", "/portfolio/suum-mobile.jpg"],
+    demoUrl: "/demo/suum",
+  },
+  {
     slug: "cafe",
     title: "브루 스탠드",
     label: "카페",
@@ -241,110 +380,37 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/cafe",
   },
   {
-    slug: "fitness",
-    title: "FORGE",
-    label: "피트니스",
-    category: "fitness",
+    slug: "bolt",
+    title: "BOLT & BEAN",
+    label: "카페",
+    category: "cafe",
     contactType: "business",
-    summary: "클래스 예약과 멤버십을 갖춘 피트니스 브랜드 사이트",
-    thumbnail: "/portfolio/fitness-desktop-3.jpg",
-    hero: "/portfolio/fitness-desktop-3.jpg",
+    summary: "원색과 하드 섀도우로 밀어붙인 네오브루탈 팝 디저트 카페",
+    thumbnail: "/portfolio/bolt-desktop.jpg",
+    hero: "/portfolio/bolt-desktop.jpg",
     intro:
-      "크로스핏·펑셔널·PT를 아우르는 피트니스 브랜드 사이트입니다. 강렬한 다크 톤 위에 클래스 시간표 예약과 멤버십 요금을 인터랙티브하게 담아, 방문자가 바로 예약까지 이어지도록 설계했습니다.",
+      "밤 늦게까지 여는 동네 디저트 카페 ‘BOLT & BEAN’의 브랜드 사이트입니다. 원색 색블록·두꺼운 검정 보더·하드 섀도우·청키 타이포로 시끄럽고 달콤한 매장의 에너지를 화면에 그대로 옮겼습니다. 음료를 취향대로 조합하고, 장바구니에 담아 바로 픽업 주문까지 이어지는 흐름을 담았습니다.",
     features: [
-      "주간 클래스 시간표 + 예약",
-      "월간/연간 멤버십 요금 토글",
-      "코치진·프로그램 소개",
-      "무료 체험 예약 동선",
+      "메뉴·커스텀 음료를 장바구니에 담아 픽업 주문",
+      "드링크 빌더 — 베이스·우유·토핑 선택 시 컵·가격 실시간 반영",
+      "펀치 카드 로열티 — 눌러서 도장 적립(앱 없이)",
+      "색블록 메뉴판 · 청키 마퀴 티커",
     ],
     designPoints: [
       {
-        title: "강렬한 에너지 톤",
-        body: "near-black 배경에 라임 액센트와 콘덴스드 타이포로 스포티한 몰입감을 만들었습니다.",
+        title: "원색 + 하드 섀도우의 팝 무드",
+        body: "원색 색블록과 두꺼운 검정 보더, 눌리는 하드 섀도우로 매장의 시끄러운 에너지를 UI 언어로 번역했습니다.",
       },
       {
-        title: "예약까지 매끄럽게",
-        body: "요일 선택 → 클래스 → 예약을 한 흐름으로 묶어 전환 마찰을 줄였습니다.",
+        title: "노는 맛이 있는 인터랙션",
+        body: "드링크 빌더·펀치 카드처럼 ‘만지고 싶은’ 요소로 체류 시간과 재미를 끌어올렸습니다.",
       },
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
     responsive:
-      "데스크톱의 넓은 시간표가 모바일에선 세로로 자연스럽게 재배치됩니다.",
-    responsiveShots: ["/portfolio/fitness-desktop-3.jpg", "/portfolio/fitness-mobile-3.jpg"],
-    demoUrl: "/demo/fitness",
-  },
-  {
-    slug: "shop",
-    title: "여백 · 리빙 오브제 스토어",
-    label: "쇼핑몰",
-    category: "shop",
-    contactType: "custom",
-    summary: "상세·장바구니·마이페이지까지 갖춘 멀티페이지 커머스",
-    thumbnail: "/demo/yeobaek/shot-desktop-2.jpg",
-    hero: "/demo/yeobaek/shot-desktop-2.jpg",
-    intro:
-      "소규모 리빙 브랜드를 위한 판매 중심 쇼핑몰입니다. 홍보용 랜딩을 넘어, 상품 목록·상세·장바구니·주문·로그인·마이페이지까지 실제로 동작하는 멀티페이지 커머스로 구현했습니다. 장바구니·찜은 localStorage에 저장돼 새로고침해도 유지되고, 쿠폰·주문 완료·주문내역까지 구매 흐름 전체를 체험할 수 있습니다.",
-    features: [
-      "상품 목록 · 카테고리 필터 · 정렬 + 상품 상세 페이지",
-      "옵션(색상/수량) · 슬라이드 장바구니 · 쿠폰 · 주문/결제 플로우",
-      "로그인 · 마이페이지(주문내역·찜·쿠폰·회원정보)",
-      "장바구니·찜 localStorage 저장 (새로고침 유지)",
-    ],
-    designPoints: [
-      {
-        title: "제품에 집중시키는 화면",
-        body: "따뜻한 페이퍼 톤과 명조 타이포로, 제품이 살아나도록 카드와 상세를 절제되게 구성했습니다.",
-      },
-      {
-        title: "실제로 돌아가는 커머스",
-        body: "퀵 담기 → 옵션 → 장바구니 → 로그인 → 결제 → 주문내역까지, 홍보 페이지가 아니라 서비스처럼 동작하도록 설계했습니다.",
-      },
-    ],
-    stack: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Framer Motion",
-      "Context API",
-      "Vercel",
-    ],
-    responsive:
-      "데스크톱 3열 그리드가 모바일에선 2열로 재배치되고, 장바구니 버튼을 엄지 영역에 배치했습니다.",
-    responsiveShots: ["/demo/yeobaek/shot-desktop-2.jpg", "/demo/yeobaek/shot-mobile-3.jpg"],
-    demoUrl: "/demo/yeobaek",
-  },
-  {
-    slug: "fashion",
-    title: "AVEC · 패션 스토어",
-    label: "쇼핑몰",
-    category: "shop",
-    contactType: "custom",
-    summary: "사이즈·컬러·룩북까지 갖춘 에디토리얼 패션 커머스",
-    thumbnail: "/demo/avec/shot-desktop-3.jpg",
-    hero: "/demo/avec/shot-desktop-3.jpg",
-    intro:
-      "미니멀 패션 브랜드 ‘AVEC’의 온라인 스토어입니다. 같은 커머스라도 리빙(여백)과 전혀 다르게, 에디토리얼 모노톤과 풀블리드 캠페인·룩북으로 브랜드 무드를 앞세웠습니다. 사이즈·컬러 옵션, 사이즈 가이드, 코디 추천, 슬라이드 장바구니까지 패션 쇼핑에 필요한 흐름을 실제로 동작하게 구현했습니다.",
-    features: [
-      "풀블리드 캠페인 히어로 · 룩북 섹션",
-      "사이즈(S/M/L)·컬러 스와치 선택 + 사이즈 가이드",
-      "상품 상세 · 코디(STYLE IT WITH) 추천",
-      "슬라이드 장바구니 + 무료배송 진행바 (localStorage)",
-    ],
-    designPoints: [
-      {
-        title: "브랜드 무드를 파는 커머스",
-        body: "에디토리얼 모노톤과 큰 캠페인 이미지로, 상품보다 ‘브랜드 분위기’를 먼저 각인시킵니다.",
-      },
-      {
-        title: "같은 커머스도 전혀 다르게",
-        body: "따뜻한 리빙 편집샵(여백)과 정반대인 크리스프 패션 톤으로, 커머스 스펙트럼의 폭을 보여줍니다.",
-      },
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Context API", "Vercel"],
-    responsive:
-      "데스크톱 4열 그리드가 모바일에선 2열로 재배치되고, 사이즈·컬러 선택과 장바구니가 엄지 영역에서 편하게 작동합니다.",
-    responsiveShots: ["/demo/avec/shot-desktop-3.jpg", "/demo/avec/shot-mobile-4.jpg"],
-    demoUrl: "/demo/avec",
+      "색블록과 하드 섀도우를 유지하면서, 모바일에선 카드가 세로로 시원하게 쌓이도록 재배치했습니다.",
+    responsiveShots: ["/portfolio/bolt-desktop.jpg", "/portfolio/bolt-mobile.jpg"],
+    demoUrl: "/demo/bolt",
   },
   {
     slug: "ai-saas",
@@ -400,6 +466,39 @@ export const portfolio: PortfolioCase[] = [
     ],
   },
   {
+    slug: "sellmate",
+    title: "SellMate",
+    label: "AI SaaS",
+    category: "ai-saas",
+    contactType: "custom",
+    summary: "키워드만 넣으면 '이 상품 팔릴까'를 AI가 분석하는 셀러 도구",
+    thumbnail: "/portfolio/sellmate-desktop.jpg",
+    hero: "/portfolio/sellmate-desktop.jpg",
+    intro:
+      "이커머스 셀러를 위한 AI 상품 분석 도구입니다. 키워드 하나로 시장성·수익성·성장성을 점수화하고, 실행 계획과 엑셀 리포트까지 만들어 '팔지 말지'를 데이터로 판단하도록 돕습니다. 직접 기획·설계·구현한 개인 프로젝트입니다.",
+    features: [
+      "키워드 → 시장성·수익성·성장성 점수화(Opportunity Score)",
+      "네이버 실시간 데이터 기반 시장 분석",
+      "5가지 분석 · 4종 실행 가이드",
+      "30초 분석 · 엑셀 리포트 다운로드",
+    ],
+    designPoints: [
+      {
+        title: "복잡한 판단을 점수 하나로",
+        body: "여러 지표를 Opportunity Score로 압축해, 셀러가 한눈에 의사결정하도록 시각화했습니다.",
+      },
+      {
+        title: "분석에서 실행까지",
+        body: "분석으로 끝내지 않고 실행 계획·엑셀 템플릿으로 연결해 바로 써먹을 수 있게 했습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "데스크톱 대시보드를 기준으로, 핵심 점수는 모바일에서도 바로 보이도록 재배치했습니다.",
+    responsiveShots: ["/portfolio/sellmate-desktop.jpg", "/portfolio/sellmate-mobile.jpg"],
+    demoUrl: "https://sell-mate-vn7r.vercel.app/",
+  },
+  {
     slug: "game",
     title: "Weird Arcade",
     label: "게임",
@@ -431,6 +530,39 @@ export const portfolio: PortfolioCase[] = [
       "데스크톱의 넓은 네온 히어로가 모바일에선 세로로 시원하게 쌓입니다.",
     responsiveShots: ["/portfolio/game-desktop.jpg", "/portfolio/game-mobile-2.jpg"],
     demoUrl: "https://weird-arcade.vercel.app/",
+  },
+  {
+    slug: "jurini",
+    title: "주리니코치",
+    label: "재테크",
+    category: "finance",
+    contactType: "custom",
+    summary: "초보 투자자에게 '뭘 살지'를 알려주는 ETF 코치",
+    thumbnail: "/portfolio/jurini-desktop.jpg",
+    hero: "/portfolio/jurini-desktop.jpg",
+    intro:
+      "어려운 차트·분석 대신 '매달 뭘 얼마나 살지'만 딱 알려주는 초보 투자자용 ETF 코치입니다. 5개 질문으로 맞춤 포트폴리오를 만들고, 월간 투자 계획·포트폴리오 점검·리밸런싱까지 쉬운 말로 안내합니다. 개인 프로젝트입니다.",
+    features: [
+      "5개 질문으로 맞춤 ETF 포트폴리오 생성",
+      "매달 뭘 얼마나 살지 월간 투자 계획",
+      "현재 비중 점검 · 쉬운 리밸런싱 안내",
+      "로그인 없이 3분이면 완성",
+    ],
+    designPoints: [
+      {
+        title: "숫자 공포를 줄이는 톤",
+        body: "차트 대신 '할 것'만 남기고, 밝은 블루로 신뢰감 있게 정리해 초보의 진입장벽을 낮췄습니다.",
+      },
+      {
+        title: "3분이면 끝나는 온보딩",
+        body: "5문항 한 흐름으로 결과까지 빠르게 이어, 이탈 없이 포트폴리오를 받게 했습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    responsive:
+      "질문에 답하며 진행하는 흐름이라, 모바일 세로에서 한 문항씩 편하게 넘어가도록 다듬었습니다.",
+    responsiveShots: ["/portfolio/jurini-desktop.jpg", "/portfolio/jurini-mobile.jpg"],
+    demoUrl: "https://jurini-coach.vercel.app",
   },
   {
     slug: "ajae",
@@ -532,72 +664,6 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "https://today-gyeol.vercel.app/",
   },
   {
-    slug: "sellmate",
-    title: "SellMate",
-    label: "AI SaaS",
-    category: "ai-saas",
-    contactType: "custom",
-    summary: "키워드만 넣으면 '이 상품 팔릴까'를 AI가 분석하는 셀러 도구",
-    thumbnail: "/portfolio/sellmate-desktop.jpg",
-    hero: "/portfolio/sellmate-desktop.jpg",
-    intro:
-      "이커머스 셀러를 위한 AI 상품 분석 도구입니다. 키워드 하나로 시장성·수익성·성장성을 점수화하고, 실행 계획과 엑셀 리포트까지 만들어 '팔지 말지'를 데이터로 판단하도록 돕습니다. 직접 기획·설계·구현한 개인 프로젝트입니다.",
-    features: [
-      "키워드 → 시장성·수익성·성장성 점수화(Opportunity Score)",
-      "네이버 실시간 데이터 기반 시장 분석",
-      "5가지 분석 · 4종 실행 가이드",
-      "30초 분석 · 엑셀 리포트 다운로드",
-    ],
-    designPoints: [
-      {
-        title: "복잡한 판단을 점수 하나로",
-        body: "여러 지표를 Opportunity Score로 압축해, 셀러가 한눈에 의사결정하도록 시각화했습니다.",
-      },
-      {
-        title: "분석에서 실행까지",
-        body: "분석으로 끝내지 않고 실행 계획·엑셀 템플릿으로 연결해 바로 써먹을 수 있게 했습니다.",
-      },
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    responsive:
-      "데스크톱 대시보드를 기준으로, 핵심 점수는 모바일에서도 바로 보이도록 재배치했습니다.",
-    responsiveShots: ["/portfolio/sellmate-desktop.jpg", "/portfolio/sellmate-mobile.jpg"],
-    demoUrl: "https://sell-mate-vn7r.vercel.app/",
-  },
-  {
-    slug: "jurini",
-    title: "주리니코치",
-    label: "재테크",
-    category: "finance",
-    contactType: "custom",
-    summary: "초보 투자자에게 '뭘 살지'를 알려주는 ETF 코치",
-    thumbnail: "/portfolio/jurini-desktop.jpg",
-    hero: "/portfolio/jurini-desktop.jpg",
-    intro:
-      "어려운 차트·분석 대신 '매달 뭘 얼마나 살지'만 딱 알려주는 초보 투자자용 ETF 코치입니다. 5개 질문으로 맞춤 포트폴리오를 만들고, 월간 투자 계획·포트폴리오 점검·리밸런싱까지 쉬운 말로 안내합니다. 개인 프로젝트입니다.",
-    features: [
-      "5개 질문으로 맞춤 ETF 포트폴리오 생성",
-      "매달 뭘 얼마나 살지 월간 투자 계획",
-      "현재 비중 점검 · 쉬운 리밸런싱 안내",
-      "로그인 없이 3분이면 완성",
-    ],
-    designPoints: [
-      {
-        title: "숫자 공포를 줄이는 톤",
-        body: "차트 대신 '할 것'만 남기고, 밝은 블루로 신뢰감 있게 정리해 초보의 진입장벽을 낮췄습니다.",
-      },
-      {
-        title: "3분이면 끝나는 온보딩",
-        body: "5문항 한 흐름으로 결과까지 빠르게 이어, 이탈 없이 포트폴리오를 받게 했습니다.",
-      },
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    responsive:
-      "질문에 답하며 진행하는 흐름이라, 모바일 세로에서 한 문항씩 편하게 넘어가도록 다듬었습니다.",
-    responsiveShots: ["/portfolio/jurini-desktop.jpg", "/portfolio/jurini-mobile.jpg"],
-    demoUrl: "https://jurini-coach.vercel.app",
-  },
-  {
     slug: "momeokjing",
     title: "모먹징",
     label: "미니 앱",
@@ -629,72 +695,6 @@ export const portfolio: PortfolioCase[] = [
       "모바일 앱처럼 하단 탭을 두고, 한 손 사용을 기준으로 설계했습니다.",
     responsiveShots: ["/portfolio/momeokjing-desktop.jpg", "/portfolio/momeokjing-mobile.jpg"],
     demoUrl: "https://momeokjing-5nug.vercel.app/",
-  },
-  {
-    slug: "bolt",
-    title: "BOLT & BEAN",
-    label: "카페",
-    category: "cafe",
-    contactType: "business",
-    summary: "원색과 하드 섀도우로 밀어붙인 네오브루탈 팝 디저트 카페",
-    thumbnail: "/portfolio/bolt-desktop.jpg",
-    hero: "/portfolio/bolt-desktop.jpg",
-    intro:
-      "밤 늦게까지 여는 동네 디저트 카페 ‘BOLT & BEAN’의 브랜드 사이트입니다. 원색 색블록·두꺼운 검정 보더·하드 섀도우·청키 타이포로 시끄럽고 달콤한 매장의 에너지를 화면에 그대로 옮겼습니다. 음료를 취향대로 조합하고, 장바구니에 담아 바로 픽업 주문까지 이어지는 흐름을 담았습니다.",
-    features: [
-      "메뉴·커스텀 음료를 장바구니에 담아 픽업 주문",
-      "드링크 빌더 — 베이스·우유·토핑 선택 시 컵·가격 실시간 반영",
-      "펀치 카드 로열티 — 눌러서 도장 적립(앱 없이)",
-      "색블록 메뉴판 · 청키 마퀴 티커",
-    ],
-    designPoints: [
-      {
-        title: "원색 + 하드 섀도우의 팝 무드",
-        body: "원색 색블록과 두꺼운 검정 보더, 눌리는 하드 섀도우로 매장의 시끄러운 에너지를 UI 언어로 번역했습니다.",
-      },
-      {
-        title: "노는 맛이 있는 인터랙션",
-        body: "드링크 빌더·펀치 카드처럼 ‘만지고 싶은’ 요소로 체류 시간과 재미를 끌어올렸습니다.",
-      },
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
-    responsive:
-      "색블록과 하드 섀도우를 유지하면서, 모바일에선 카드가 세로로 시원하게 쌓이도록 재배치했습니다.",
-    responsiveShots: ["/portfolio/bolt-desktop.jpg", "/portfolio/bolt-mobile.jpg"],
-    demoUrl: "/demo/bolt",
-  },
-  {
-    slug: "suum",
-    title: "SUUM",
-    label: "피트니스",
-    category: "fitness",
-    contactType: "business",
-    summary: "여백과 호흡으로 채운 요가·필라테스 스튜디오",
-    thumbnail: "/portfolio/suum-desktop.jpg",
-    hero: "/portfolio/suum-desktop.jpg",
-    intro:
-      "도심 속 작은 요가·필라테스 스튜디오 ‘SUUM(숨)’의 브랜드 사이트입니다. 세이지 톤과 섬세한 명조, 넉넉한 여백으로 ‘천천히, 깊게’ 호흡하는 스튜디오의 분위기를 담았습니다. 방문자가 클래스를 둘러보고 시간표에서 원하는 수업을 예약하는 흐름까지 설계했습니다.",
-    features: [
-      "함께 호흡하는 인터랙티브 브리딩 가이드(들숨·날숨)",
-      "요일별 주간 시간표 + 클래스 예약",
-      "클래스 소개·멤버십·선생님",
-      "차분한 모션과 여백 중심의 에디토리얼 레이아웃",
-    ],
-    designPoints: [
-      {
-        title: "여백으로 만드는 고요함",
-        body: "세이지 그린과 섬세한 명조, 넉넉한 여백으로 서두르지 않는 스튜디오의 호흡을 화면에 옮겼습니다.",
-      },
-      {
-        title: "브랜드가 되는 인터랙션",
-        body: "‘함께 호흡하기’ 브리딩 가이드를 중심에 두어, 정보 전달을 넘어 브랜드 경험 자체를 전합니다.",
-      },
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
-    responsive:
-      "여백과 타이포의 리듬을 유지하면서, 모바일에선 시간표와 클래스가 세로로 편안하게 읽히도록 재배치했습니다.",
-    responsiveShots: ["/portfolio/suum-desktop.jpg", "/portfolio/suum-mobile.jpg"],
-    demoUrl: "/demo/suum",
   },
 ];
 
