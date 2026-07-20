@@ -343,7 +343,7 @@ export const portfolio: PortfolioCase[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Context API", "Vercel"],
     responsive:
       "데스크톱 4열 그리드가 모바일에선 2열로 재배치되고, 사이즈·컬러 선택과 장바구니가 엄지 영역에서 편하게 작동합니다.",
-    responsiveShots: ["/demo/avec/shot-desktop-3.jpg", "/demo/avec/shot-mobile-3.jpg"],
+    responsiveShots: ["/demo/avec/shot-desktop-3.jpg", "/demo/avec/shot-mobile-4.jpg"],
     demoUrl: "/demo/avec",
   },
   {
