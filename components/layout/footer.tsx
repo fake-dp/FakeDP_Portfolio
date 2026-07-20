@@ -10,11 +10,6 @@ export function Footer() {
   const channels = [
     { label: "오픈카톡", href: CHANNELS.openKakao, external: true },
     { label: "Threads", href: CHANNELS.threads, external: true },
-    {
-      label: "Email",
-      href: CHANNELS.email ? `mailto:${CHANNELS.email}` : "",
-      external: false,
-    },
   ].filter((c) => c.href);
 
   return (
