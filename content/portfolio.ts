@@ -314,6 +314,39 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/yeobaek",
   },
   {
+    slug: "fashion",
+    title: "AVEC · 패션 스토어",
+    label: "쇼핑몰",
+    category: "shop",
+    contactType: "custom",
+    summary: "사이즈·컬러·룩북까지 갖춘 에디토리얼 패션 커머스",
+    thumbnail: "/demo/avec/shot-desktop.jpg",
+    hero: "/demo/avec/shot-desktop.jpg",
+    intro:
+      "미니멀 패션 브랜드 ‘AVEC’의 온라인 스토어입니다. 같은 커머스라도 리빙(여백)과 전혀 다르게, 에디토리얼 모노톤과 풀블리드 캠페인·룩북으로 브랜드 무드를 앞세웠습니다. 사이즈·컬러 옵션, 사이즈 가이드, 코디 추천, 슬라이드 장바구니까지 패션 쇼핑에 필요한 흐름을 실제로 동작하게 구현했습니다.",
+    features: [
+      "풀블리드 캠페인 히어로 · 룩북 섹션",
+      "사이즈(S/M/L)·컬러 스와치 선택 + 사이즈 가이드",
+      "상품 상세 · 코디(STYLE IT WITH) 추천",
+      "슬라이드 장바구니 + 무료배송 진행바 (localStorage)",
+    ],
+    designPoints: [
+      {
+        title: "브랜드 무드를 파는 커머스",
+        body: "에디토리얼 모노톤과 큰 캠페인 이미지로, 상품보다 ‘브랜드 분위기’를 먼저 각인시킵니다.",
+      },
+      {
+        title: "같은 커머스도 전혀 다르게",
+        body: "따뜻한 리빙 편집샵(여백)과 정반대인 크리스프 패션 톤으로, 커머스 스펙트럼의 폭을 보여줍니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Context API", "Vercel"],
+    responsive:
+      "데스크톱 4열 그리드가 모바일에선 2열로 재배치되고, 사이즈·컬러 선택과 장바구니가 엄지 영역에서 편하게 작동합니다.",
+    responsiveShots: ["/demo/avec/shot-desktop.jpg", "/demo/avec/shot-mobile.jpg"],
+    demoUrl: "/demo/avec",
+  },
+  {
     slug: "ai-saas",
     title: "AI 업무 자동화 스위트",
     label: "AI SaaS",
