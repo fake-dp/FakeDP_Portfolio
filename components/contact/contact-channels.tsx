@@ -1,4 +1,4 @@
-import { MessageCircle, AtSign, Code2, Mail } from "lucide-react";
+import { MessageCircle, AtSign, Mail } from "lucide-react";
 import { CopyButton } from "@/components/common/copy-button";
 import { CHANNELS } from "@/content/site";
 import { cn } from "@/lib/utils";
@@ -8,7 +8,6 @@ export function ContactChannels() {
   const links = [
     { key: "openKakao", label: "오픈카톡", hint: "가장 빠른 문의", href: CHANNELS.openKakao, icon: MessageCircle, primary: true },
     { key: "threads", label: "Threads", hint: "매일의 기록", href: CHANNELS.threads, icon: AtSign },
-    { key: "github", label: "GitHub", hint: "코드", href: CHANNELS.github, icon: Code2 },
   ];
 
   return (

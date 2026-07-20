@@ -36,6 +36,5 @@ export const FOOTER_NAV = [
 export const CHANNELS = {
   openKakao: process.env.NEXT_PUBLIC_OPENKAKAO_URL ?? "",
   threads: process.env.NEXT_PUBLIC_THREADS_URL ?? "",
-  github: process.env.NEXT_PUBLIC_GITHUB_URL ?? "",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
 } as const;
