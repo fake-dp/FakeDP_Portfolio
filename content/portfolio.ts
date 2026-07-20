@@ -214,8 +214,8 @@ export const portfolio: PortfolioCase[] = [
     category: "shop",
     contactType: "custom",
     summary: "상세·장바구니·마이페이지까지 갖춘 멀티페이지 커머스",
-    thumbnail: "/demo/yeobaek/lifestyle.jpg",
-    hero: "/demo/yeobaek/hero.jpg",
+    thumbnail: "/demo/yeobaek/shot-desktop.jpg",
+    hero: "/demo/yeobaek/shot-desktop.jpg",
     intro:
       "소규모 리빙 브랜드를 위한 판매 중심 쇼핑몰입니다. 홍보용 랜딩을 넘어, 상품 목록·상세·장바구니·주문·로그인·마이페이지까지 실제로 동작하는 멀티페이지 커머스로 구현했습니다. 장바구니·찜은 localStorage에 저장돼 새로고침해도 유지되고, 쿠폰·주문 완료·주문내역까지 구매 흐름 전체를 체험할 수 있습니다.",
     features: [
