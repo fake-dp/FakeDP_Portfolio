@@ -137,6 +137,39 @@ export const portfolio: PortfolioCase[] = [
     demoUrl: "/demo/mue",
   },
   {
+    slug: "education",
+    title: "링고 어학원",
+    label: "교육",
+    category: "education",
+    contactType: "business",
+    summary: "레벨 테스트·커리큘럼까지, 전환되는 영어 학원 사이트",
+    thumbnail: "/demo/lingo/shot-desktop.jpg",
+    hero: "/demo/lingo/shot-desktop.jpg",
+    intro:
+      "소수정예 영어 회화 학원 ‘링고’의 사이트입니다. 밝고 에너지틱한 코럴 톤으로 신뢰와 활기를 주고, ‘무료 레벨 테스트’와 ‘레벨별 커리큘럼’을 인터랙티브하게 담아 방문자가 자연스럽게 상담 신청까지 이어지도록 설계했습니다.",
+    features: [
+      "1분 무료 레벨 테스트 (진단 → 추천 레벨)",
+      "레벨별 커리큘럼 인터랙티브 탭",
+      "강사진 · 수강 후기 · 성과 지표",
+      "관심 과정·시간대 선택형 상담 신청",
+    ],
+    designPoints: [
+      {
+        title: "학습이 즐거워 보이게",
+        body: "코럴+네이비의 밝은 팔레트와 라운드 타이포로, 부담 없이 시작하고 싶은 인상을 줍니다.",
+      },
+      {
+        title: "테스트로 끌어들이는 동선",
+        body: "레벨 테스트 → 추천 레벨 → 상담 신청까지 하나의 흐름으로 묶어 문의 전환을 높였습니다.",
+      },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
+    responsive:
+      "모바일에서 레벨 테스트·커리큘럼 탭·상담 폼이 좁은 화면에서도 손가락으로 편하게 작동하도록 구성했습니다.",
+    responsiveShots: ["/demo/lingo/shot-desktop.jpg", "/demo/lingo/shot-mobile.jpg"],
+    demoUrl: "/demo/lingo",
+  },
+  {
     slug: "cafe",
     title: "브루 스탠드",
     label: "카페",

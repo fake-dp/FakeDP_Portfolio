@@ -5,6 +5,7 @@ import type { ContactType } from "@/lib/contact-types";
 export type PortfolioCategory =
   | "hospital"
   | "beauty"
+  | "education"
   | "cafe"
   | "shop"
   | "ai-saas"
