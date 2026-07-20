@@ -52,10 +52,10 @@ export interface Teacher {
 }
 
 export const TEACHERS: Teacher[] = [
-  { id: "t1", name: "Emma", role: "원어민 강사", specialty: "스피킹 · 발음 교정", photo: "/demo/lingo/teacher-1.jpg" },
-  { id: "t2", name: "David", role: "원어민 강사", specialty: "비즈니스 · 토론", photo: "/demo/lingo/teacher-2.jpg" },
-  { id: "t3", name: "김서연", role: "학습 코치", specialty: "문법 · 레벨 관리", photo: "/demo/lingo/teacher-3.jpg" },
-  { id: "t4", name: "이준호", role: "학습 코치", specialty: "왕초보 · 발화 습관", photo: "/demo/lingo/teacher-4.jpg" },
+  { id: "t1", name: "Emma", role: "원어민 강사", specialty: "스피킹 · 발음 교정", photo: "/demo/lingo/teacher-1-v2.jpg" },
+  { id: "t2", name: "David", role: "원어민 강사", specialty: "비즈니스 · 토론", photo: "/demo/lingo/teacher-2-v2.jpg" },
+  { id: "t3", name: "김서연", role: "학습 코치", specialty: "문법 · 레벨 관리", photo: "/demo/lingo/teacher-3-v2.jpg" },
+  { id: "t4", name: "이준호", role: "학습 코치", specialty: "왕초보 · 발화 습관", photo: "/demo/lingo/teacher-4-v2.jpg" },
 ];
 
 export const VALUES: { icon: string; title: string; desc: string }[] = [

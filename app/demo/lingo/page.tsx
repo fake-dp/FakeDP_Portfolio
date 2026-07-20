@@ -51,7 +51,7 @@ export default function LingoPage() {
         <MotionReveal delay={0.1}>
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl bg-[#EFE8DB]">
             <Image
-              src="/demo/lingo/hero.jpg"
+              src="/demo/lingo/hero-v2.jpg"
               alt="링고 영어 수업"
               fill
               priority
