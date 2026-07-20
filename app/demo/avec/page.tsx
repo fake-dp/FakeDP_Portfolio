@@ -1,10 +1,17 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Truck, RefreshCw, BadgeCheck } from "lucide-react";
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { ProductCard } from "./_components/product-card";
 import { PRODUCTS } from "./_components/products";
 
 const BASE = "/demo/avec";
+const CATS = [["아우터", "outer"], ["상의", "top"], ["하의", "bottom"], ["원피스", "dress"]] as const;
+const BENEFITS = [
+  { icon: Truck, title: "무료배송", sub: "10만원 이상 구매 시" },
+  { icon: RefreshCw, title: "14일 교환·반품", sub: "받아보고 결정하세요" },
+  { icon: BadgeCheck, title: "적립 혜택", sub: "구매 금액 3% 적립" },
+];
 
 export default function AvecHome() {
   const news = PRODUCTS.filter((p) => p.badge === "NEW").concat(PRODUCTS.filter((p) => p.badge !== "NEW")).slice(0, 4);
@@ -27,6 +34,17 @@ export default function AvecHome() {
               SHOP NOW
             </Link>
           </MotionReveal>
+        </div>
+      </section>
+
+      {/* ── Category band ── */}
+      <section className="border-b border-[#E7E3DB]">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 md:grid-cols-4">
+          {CATS.map(([label, key]) => (
+            <Link key={key} href={`${BASE}/shop?cat=${key}`} className="group border-b border-r border-[#E7E3DB] py-7 text-center transition-colors hover:bg-[#F2EEE5] md:border-b-0 [&:nth-child(2n)]:border-r-0 md:[&:nth-child(2n)]:border-r md:last:border-r-0">
+              <span className="text-sm tracking-[0.15em] text-[#4A463E] transition-colors group-hover:text-[#1A1A17]">{label}</span>
+            </Link>
+          ))}
         </div>
       </section>
 
@@ -69,6 +87,30 @@ export default function AvecHome() {
           <div className="grid grid-cols-2 gap-x-5 gap-y-10 lg:grid-cols-4">
             {best.map((p) => <MotionReveal key={p.id}><ProductCard p={p} /></MotionReveal>)}
           </div>
+        </div>
+      </section>
+
+      {/* ── Benefits ── */}
+      <section className="border-y border-[#E7E3DB] bg-[#F2EEE5]">
+        <div className="mx-auto grid max-w-5xl gap-6 px-6 py-10 sm:grid-cols-3">
+          {BENEFITS.map((b) => (
+            <div key={b.title} className="flex items-center gap-3.5">
+              <b.icon className="size-6 shrink-0 text-[#1A1A17]" strokeWidth={1.4} />
+              <div><p className="text-sm text-[#1A1A17]">{b.title}</p><p className="text-xs text-[#8A857C]">{b.sub}</p></div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ── Membership CTA ── */}
+      <section className="px-6 py-20 md:py-28">
+        <div className="mx-auto max-w-2xl text-center">
+          <MotionReveal>
+            <p className="text-xs tracking-[0.3em] text-[#A7A192]">AVEC MEMBERSHIP</p>
+            <h2 className="mt-4 font-[family-name:var(--font-avec-display)] text-3xl leading-snug text-[#1A1A17] md:text-4xl">가입하고<br />첫 구매 10% 할인</h2>
+            <p className="mt-5 text-sm leading-relaxed text-[#6B6558]">신상 소식과 멤버 전용 혜택을 가장 먼저 받아보세요.</p>
+            <Link href={`${BASE}/signup`} className="mt-8 inline-block bg-[#1A1A17] px-9 py-3.5 text-xs font-medium tracking-[0.15em] text-white transition-colors hover:bg-[#333]">JOIN AVEC</Link>
+          </MotionReveal>
         </div>
       </section>
     </main>

@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { Check, Ruler, ChevronDown, ChevronRight } from "lucide-react";
+import { Check, Ruler, ChevronDown, ChevronRight, Heart } from "lucide-react";
 import { useCart } from "./cart-provider";
 import { ProductCard } from "./product-card";
 import { CAT_LABEL, SIZE_GUIDE, won, type Product } from "./products";
@@ -14,7 +14,8 @@ const BASE = "/demo/avec";
 
 export function ProductView({ product, relatedItems }: { product: Product; relatedItems: Product[] }) {
   const router = useRouter();
-  const { add, setOpen } = useCart();
+  const { add, setOpen, wishlist, toggleWish } = useCart();
+  const wished = wishlist.includes(product.id);
   const [color, setColor] = useState(product.colors[0].name);
   const [size, setSize] = useState<string | null>(product.sizes.length === 1 ? product.sizes[0] : null);
   const [guide, setGuide] = useState(false);
@@ -112,6 +113,9 @@ export function ProductView({ product, relatedItems }: { product: Product; relat
 
           {/* actions */}
           <div className="mt-8 flex gap-2.5">
+            <button aria-label="위시리스트" onClick={() => toggleWish(product.id)} className="grid w-14 shrink-0 place-items-center border border-[#E0DBD0] transition-colors hover:border-[#1A1A17]">
+              <Heart className={`size-5 ${wished ? "fill-[#1A1A17] text-[#1A1A17]" : "text-[#4A463E]"}`} />
+            </button>
             <button onClick={() => doAdd(false)} className="flex-1 border border-[#1A1A17] py-3.5 text-xs font-medium tracking-[0.1em] text-[#1A1A17] transition-colors hover:bg-[#F0ECE3]">백에 담기</button>
             <button onClick={() => doAdd(true)} className="flex-1 bg-[#1A1A17] py-3.5 text-xs font-medium tracking-[0.1em] text-white transition-colors hover:bg-[#333]">바로 구매</button>
           </div>
