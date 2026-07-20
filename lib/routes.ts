@@ -11,6 +11,7 @@ export const ROUTES = {
   faq: "/faq",
   contact: "/contact",
   contactWithType: (type: string) => `/contact?type=${type}`,
+  privacy: "/privacy",
 } as const;
 
 /** 전역 헤더 GNB 항목(S-2). Home/Contact는 로고·CTA로 별도 처리. */

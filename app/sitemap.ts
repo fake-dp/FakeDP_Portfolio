@@ -3,7 +3,7 @@ import { publishedPortfolio } from "@/content/portfolio";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
-// 9 라우트 + 6 케이스(05-14-3).
+// 정적 라우트 + 포트폴리오 케이스(05-14-3).
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     "/",
@@ -14,12 +14,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/pricing",
     "/faq",
     "/contact",
+    "/privacy",
   ];
 
   const staticPages: MetadataRoute.Sitemap = routes.map((path) => ({
     url: new URL(path, SITE_URL).toString(),
     changeFrequency: "monthly",
-    priority: path === "/" ? 1 : 0.7,
+    priority: path === "/" ? 1 : path === "/privacy" ? 0.3 : 0.7,
   }));
 
   const casePages: MetadataRoute.Sitemap = publishedPortfolio.map((c) => ({

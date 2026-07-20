@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Container } from "@/components/common/container";
 import { SITE, FOOTER_NAV, CHANNELS } from "@/content/site";
+import { ROUTES } from "@/lib/routes";
 
 // 전역 푸터(server, 03-11-2). 브랜드 한 줄 + 사이트 링크(8) + 채널 + 저작권 + 개인정보 최소 고지.
 export function Footer() {
@@ -66,9 +67,15 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 border-t border-border py-6 text-caption text-neutral-500 md:flex-row md:items-center md:justify-between">
           <span>© {year} {SITE.name}. All rights reserved.</span>
-          <span>
-            문의 시 입력하신 정보는 상담 목적으로만 사용되며 별도로 저장·공유되지 않습니다.
-          </span>
+          <div className="flex items-center gap-4">
+            <span>문의 시 입력하신 정보는 상담 목적으로만 사용됩니다.</span>
+            <Link
+              href={ROUTES.privacy}
+              className="underline underline-offset-4 transition-colors hover:text-neutral-900"
+            >
+              개인정보처리방침
+            </Link>
+          </div>
         </div>
       </Container>
     </footer>
