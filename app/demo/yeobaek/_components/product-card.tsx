@@ -16,7 +16,7 @@ export function ProductCard({ p }: { p: Product }) {
   return (
     <motion.article
       layout
-      initial={{ opacity: 0, y: 12 }}
+      initial={false}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.97 }}
       transition={{ duration: 0.25 }}
