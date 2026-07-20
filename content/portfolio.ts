@@ -703,8 +703,8 @@ export const publishedPortfolio: PortfolioCase[] = portfolio.filter(
   (c) => !c.draft,
 );
 
-/** 대표 포트폴리오 3종(Home 노출용, 03-2). 실제 프로젝트(게임·카페) 우선. */
-const FEATURED_SLUGS = ["game", "cafe", "ai-saas"];
+/** 대표 포트폴리오 3종(Home 노출용, 03-2). 플래그십(커머스·플랫폼) + 실제 게임. */
+const FEATURED_SLUGS = ["fashion", "class-platform", "game"];
 export const featuredPortfolio: PortfolioCase[] = FEATURED_SLUGS.map(
   (s) => publishedPortfolio.find((c) => c.slug === s),
 ).filter((c): c is PortfolioCase => Boolean(c));
