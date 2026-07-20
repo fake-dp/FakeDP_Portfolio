@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AlertCircle } from "lucide-react";
 import { contactSchema, type ContactInput } from "@/lib/contact-schema";
+import { submitContact } from "@/lib/submit-contact";
 import { CONTACT_TYPE_OPTIONS, type ContactType } from "@/lib/contact-types";
 import { CONTACT_TIMEOUT_MS } from "@/lib/constants";
 import { CHANNELS } from "@/content/site";
@@ -47,14 +48,9 @@ export function ContactForm({ defaultType }: { defaultType?: ContactType }) {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), CONTACT_TIMEOUT_MS);
     try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
-        signal: controller.signal,
-      });
+      // Web3Forms(무료)는 브라우저에서만 전송 가능 → 클라이언트에서 직접 호출.
+      await submitContact(values, controller.signal);
       clearTimeout(timeout);
-      if (!res.ok) throw new Error("send_failed");
       setStatus("success");
     } catch {
       clearTimeout(timeout);
