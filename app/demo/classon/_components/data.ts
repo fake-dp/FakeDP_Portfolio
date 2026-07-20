@@ -183,8 +183,38 @@ export const COURSES: Course[] = [
   },
 ];
 
+// 카테고리 아이콘(lucide 이름) — 컴포넌트에서 매핑
+export const CAT_ICON: Record<Cat, string> = {
+  dev: "Code2", design: "Palette", data: "BarChart3", biz: "Zap", video: "Clapperboard",
+};
+
+export const HOME_STATS = [
+  { n: "320+", label: "개설 강의" },
+  { n: "48만", label: "누적 수강생" },
+  { n: "4.9", label: "평균 만족도" },
+  { n: "96%", label: "완주 추천율" },
+];
+
+export const PLATFORM_REVIEWS = [
+  { name: "이지훈", course: "왕초보 웹개발", body: "비전공자인데 강의만 따라 했더니 첫 사이트를 배포했어요. 설명이 정말 친절해요." },
+  { name: "박소미", course: "피그마 UI 디자인", body: "실무에서 바로 쓰는 컴포넌트 설계까지 배워서 포트폴리오가 확 좋아졌어요." },
+  { name: "정우진", course: "파이썬 데이터 분석", body: "실제 데이터로 실습하니 이해가 빨라요. 리포트 자동화는 회사에서 바로 써먹었습니다." },
+];
+
 export function getCourse(id: string) {
   return COURSES.find((c) => c.id === id);
+}
+export function searchCourses(q: string, cat: Cat | "all") {
+  const kw = q.trim().toLowerCase();
+  return COURSES.filter((c) => {
+    const catOk = cat === "all" || c.category === cat;
+    const kwOk =
+      !kw ||
+      c.title.toLowerCase().includes(kw) ||
+      c.instructor.toLowerCase().includes(kw) ||
+      CAT_LABEL[c.category].includes(kw);
+    return catOk && kwOk;
+  });
 }
 export const won = (n: number) => `₩${n.toLocaleString("ko-KR")}`;
 export function courseMeta(c: Course) {

@@ -176,8 +176,8 @@ export const portfolio: PortfolioCase[] = [
     category: "education",
     contactType: "custom",
     summary: "강의 카탈로그·상세·수강까지 갖춘 에듀테크 플랫폼",
-    thumbnail: "/demo/classon/shot-desktop-2.jpg",
-    hero: "/demo/classon/shot-desktop-2.jpg",
+    thumbnail: "/demo/classon/shot-desktop-3.jpg",
+    hero: "/demo/classon/shot-desktop-3.jpg",
     intro:
       "인프런·클래스101 같은 온라인 강의 플랫폼입니다. 학원 홍보 사이트가 아니라, 강의 카탈로그·필터부터 강의 상세(커리큘럼 아코디언·미리보기·수강평)·수강신청·내 강의실까지 실제로 동작하는 멀티페이지 에듀테크 서비스로 구현했습니다. 수강 상태는 localStorage에 저장돼 새로고침해도 유지됩니다.",
     features: [
@@ -199,7 +199,7 @@ export const portfolio: PortfolioCase[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Context API", "Vercel"],
     responsive:
       "데스크톱 3열 카탈로그가 모바일에선 1열로, 상세의 사이드 수강카드는 하단으로 자연스럽게 재배치됩니다.",
-    responsiveShots: ["/demo/classon/shot-desktop-2.jpg", "/demo/classon/shot-mobile-2.jpg"],
+    responsiveShots: ["/demo/classon/shot-desktop-3.jpg", "/demo/classon/shot-mobile-3.jpg"],
     demoUrl: "/demo/classon",
   },
   {
