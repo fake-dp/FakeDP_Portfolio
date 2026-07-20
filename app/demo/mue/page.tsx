@@ -3,6 +3,7 @@ import { MapPin, Clock, Phone, Star, Scissors, Sparkles } from "lucide-react";
 import { MotionReveal } from "@/components/common/motion-reveal";
 import { SalonBooking } from "./_components/salon-booking";
 import { WorkGallery } from "./_components/work-gallery";
+import { MueMap } from "./_components/mue-map";
 import { DESIGNERS, SERVICES, dur, won } from "./_components/data";
 
 const REVIEWS = [
@@ -185,14 +186,7 @@ export default function MuePage() {
             </dl>
           </MotionReveal>
           <MotionReveal delay={0.1}>
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E4D9DC] bg-[#E7DBDF]">
-              <div className="absolute inset-0 grid place-items-center text-[#B4A5AA]">
-                <MapPin className="size-8" strokeWidth={1.2} />
-              </div>
-              <span className="absolute bottom-3 left-3 rounded-full bg-white/80 px-3 py-1 text-xs text-[#6E6266]">
-                성수동 · MUÉ Salon
-              </span>
-            </div>
+            <MueMap className="aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#E4D9DC]" />
           </MotionReveal>
         </div>
       </section>

@@ -110,8 +110,8 @@ export const portfolio: PortfolioCase[] = [
     category: "beauty",
     contactType: "business",
     summary: "디자이너를 골라 예약하는 헤어·네일 살롱 사이트",
-    thumbnail: "/demo/mue/hero.jpg",
-    hero: "/demo/mue/hero.jpg",
+    thumbnail: "/demo/mue/shot-desktop.jpg",
+    hero: "/demo/mue/shot-desktop.jpg",
     intro:
       "헤어와 네일을 함께 다루는 살롱 ‘MUÉ’의 사이트입니다. 병원식 진료 예약과 다르게, ‘원하는 디자이너부터 고르는’ 예약 흐름과 작품 갤러리를 중심으로 살롱 특유의 감성을 담았습니다. 무드 플럼 톤과 세리프 타이포로 인스타 감성의 브랜드처럼 설계했습니다.",
     features: [
@@ -133,6 +133,7 @@ export const portfolio: PortfolioCase[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
     responsive:
       "모바일 예약 비중이 높은 만큼, 디자이너 선택·시간 슬롯·갤러리가 좁은 화면에서도 손가락으로 편하게 작동하도록 구성했습니다.",
+    responsiveShots: ["/demo/mue/shot-desktop.jpg", "/demo/mue/shot-mobile.jpg"],
     demoUrl: "/demo/mue",
   },
   {
