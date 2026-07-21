@@ -1,7 +1,7 @@
 import type { PricingTier } from "@/types/content";
 
-// 3티어(S-6). 가격은 placeholder(추후 수정, #4 정직화 패스). Business 추천.
-// 차이 축: 페이지 수 → 기능 범위 → 맞춤 정도.
+// 3티어(S-6). Landing/Business는 시작가(~부터) 표시, Custom은 상담 견적. Business 추천.
+// 차이 축: 페이지 수 → 기능 범위 → 맞춤 정도. 실제 금액은 상담 후 확정.
 export const pricing: PricingTier[] = [
   {
     type: "landing",
@@ -13,7 +13,7 @@ export const pricing: PricingTier[] = [
       "기본 SEO",
       "문의·CTA 연결",
     ],
-    priceLabel: "가격 문의",
+    priceLabel: "30만원~",
     ctaLabel: "이 플랜으로 문의하기",
   },
   {
@@ -27,7 +27,7 @@ export const pricing: PricingTier[] = [
       "콘텐츠 구조 설계",
       "기본 인터랙션",
     ],
-    priceLabel: "가격 문의",
+    priceLabel: "60만원~",
     ctaLabel: "이 플랜으로 문의하기",
     featured: true,
   },
