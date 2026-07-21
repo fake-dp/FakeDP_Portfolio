@@ -73,7 +73,7 @@ export function ContactForm({ defaultType }: { defaultType?: ContactType }) {
           <div className="flex items-center gap-2 text-error-fg">
             <AlertCircle className="size-4" strokeWidth={2} />
             <span className="text-body-sm font-medium">
-              전송에 실패했어요. 잠시 후 다시 시도하시거나 오픈카톡·이메일로 연락 주세요.
+              전송에 실패했어요. 잠시 후 다시 시도하시거나 오픈카톡으로 연락 주세요.
             </span>
           </div>
           <div className="flex flex-wrap items-center gap-2">

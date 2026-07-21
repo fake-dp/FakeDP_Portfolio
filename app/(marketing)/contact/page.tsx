@@ -5,7 +5,7 @@ import { buildMetadata } from "@/lib/metadata";
 
 export const metadata = buildMetadata({
   title: "Contact",
-  description: "프로젝트 문의 — 폼 또는 오픈카톡·이메일로 편하게 연락 주세요.",
+  description: "프로젝트 문의 — 폼 또는 오픈카톡으로 편하게 연락 주세요.",
   path: "/contact",
 });
 

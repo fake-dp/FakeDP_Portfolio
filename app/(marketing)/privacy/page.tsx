@@ -78,7 +78,7 @@ const SECTIONS: { heading: string; body: React.ReactNode }[] = [
         </p>
         <ul className="mt-3 list-disc space-y-1.5 pl-5">
           <li>Vercel Inc. — 웹사이트 호스팅 및 접속 통계 분석</li>
-          <li>Resend (Plus Five Five, Inc.) — 문의 내용의 이메일 전송</li>
+          <li>Web3Forms — 문의 폼 내용의 이메일 전송</li>
         </ul>
       </>
     ),
