@@ -18,7 +18,7 @@ export function CaseHeader({ c }: { c: PortfolioCase }) {
         >
           {c.label}
         </Badge>
-        <h1 className="text-[32px] font-bold tracking-[-0.025em] text-neutral-900 md:text-h1">
+        <h1 className="text-[32px] font-bold tracking-[-0.02em] text-neutral-900 md:text-h1">
           {c.title}
         </h1>
         <p className="max-w-prose text-body-lg text-neutral-600">{c.summary}</p>

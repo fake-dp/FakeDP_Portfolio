@@ -8,7 +8,7 @@ export default function NotFound() {
   return (
     <Container className="flex min-h-[70vh] flex-col items-center justify-center gap-6 py-24 text-center">
       <p className="text-overline uppercase text-neutral-500">404</p>
-      <h1 className="text-[32px] font-bold tracking-[-0.025em] text-neutral-900 md:text-h1">
+      <h1 className="text-[32px] font-bold tracking-[-0.02em] text-neutral-900 md:text-h1">
         페이지를 찾을 수 없습니다.
       </h1>
       <p className="max-w-prose text-body-lg text-neutral-600">

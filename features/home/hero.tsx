@@ -37,7 +37,7 @@ export function Hero() {
           <span className="size-1.5 rounded-full bg-primary" />
           프리랜스 웹 스튜디오 · 기획부터 배포까지
         </span>
-        <h1 className="max-w-3xl text-balance text-[40px] font-bold leading-[1.12] tracking-[-0.03em] text-white md:text-display">
+        <h1 className="max-w-3xl text-balance text-[40px] font-bold leading-[1.2] tracking-[-0.02em] text-white md:text-display">
           감각적인 웹사이트를,
           <br />
           제대로 만듭니다.

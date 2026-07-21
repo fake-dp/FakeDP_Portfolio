@@ -21,7 +21,7 @@ export function MakerBand() {
         </div>
         <div className="flex flex-col items-start gap-5">
           <p className="text-overline uppercase text-neutral-500">MAKER</p>
-          <h2 className="text-h2 tracking-[-0.02em] text-neutral-900">
+          <h2 className="text-h2 tracking-[-0.015em] text-neutral-900">
             기획부터 배포까지,
             <br />
             한 사람이 끝까지.

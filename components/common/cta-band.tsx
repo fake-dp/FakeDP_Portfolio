@@ -20,7 +20,7 @@ export function CtaBand({ eyebrow, title, primary, secondary }: CtaBandProps) {
             {eyebrow && (
               <p className="text-overline uppercase text-neutral-500">{eyebrow}</p>
             )}
-            <h2 className="text-balance text-[28px] font-semibold tracking-[-0.02em] text-white md:text-h2">
+            <h2 className="text-balance text-[28px] font-semibold tracking-[-0.015em] text-white md:text-h2">
               {title}
             </h2>
           </div>

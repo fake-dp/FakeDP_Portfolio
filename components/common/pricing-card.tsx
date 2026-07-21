@@ -23,7 +23,7 @@ export function PricingCard({ tier }: { tier: PricingTier }) {
             </span>
           )}
         </div>
-        <p className="text-[32px] font-bold tracking-[-0.02em] text-neutral-900">
+        <p className="text-[32px] font-bold tracking-[-0.015em] text-neutral-900">
           {tier.priceLabel}
         </p>
         <p className="text-body-sm text-neutral-600">{tier.target}</p>

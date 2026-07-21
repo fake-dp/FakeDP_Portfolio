@@ -58,7 +58,7 @@ export function Section({
           {title && (
             <TitleTag
               className={cn(
-                "text-balance text-[28px] font-semibold tracking-[-0.02em] md:text-h2",
+                "text-balance text-[28px] font-semibold tracking-[-0.015em] md:text-h2",
                 dark ? "text-white" : "text-neutral-900",
               )}
             >
