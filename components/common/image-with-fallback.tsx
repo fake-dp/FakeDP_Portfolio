@@ -31,7 +31,7 @@ export function ImageWithFallback({
     <div className={cn("relative overflow-hidden bg-neutral-100", className)}>
       {showFallback ? (
         <div className="flex h-full w-full items-center justify-center">
-          <span className="text-caption text-neutral-400">
+          <span className="text-caption text-neutral-500">
             {label ? `${label} · 미리보기 준비 중` : "미리보기 준비 중"}
           </span>
         </div>

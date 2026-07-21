@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 export function CaseLiveDemo({ demoUrl }: { demoUrl?: string }) {
   return (
     <section className="flex flex-col gap-4">
-      <p className="text-overline uppercase text-neutral-400">Live Demo</p>
+      <h2 className="text-overline uppercase text-neutral-500">Live Demo</h2>
       {demoUrl ? (
         <Button asChild variant="outline" className="w-fit">
           <a href={demoUrl} target="_blank" rel="noopener noreferrer">

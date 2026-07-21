@@ -15,7 +15,7 @@ export function ProcessSummary() {
       <ol className="grid grid-cols-2 gap-6 md:grid-cols-3 lg:grid-cols-6">
         {process.map((step) => (
           <li key={step.no} className="flex flex-col gap-2">
-            <span className="text-h3 tabular-nums text-neutral-300">
+            <span className="text-h3 tabular-nums text-neutral-500">
               {String(step.no).padStart(2, "0")}
             </span>
             <span className="text-h4 text-neutral-900">{step.name}</span>

@@ -6,7 +6,7 @@ import type { PortfolioCase } from "@/types/content";
 export function CaseTools({ tools }: { tools: NonNullable<PortfolioCase["tools"]> }) {
   return (
     <section className="flex flex-col gap-4">
-      <p className="text-overline uppercase text-neutral-400">라이브 데모</p>
+      <h2 className="text-overline uppercase text-neutral-500">라이브 데모</h2>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
         {tools.map((t) => (
           <a

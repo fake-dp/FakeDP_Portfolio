@@ -96,7 +96,7 @@ export function PortfolioFilter({ cases = publishedPortfolio }: { cases?: Portfo
                 )}
                 <span className="relative z-10 inline-flex items-center gap-1.5">
                   {f.label}
-                  <span className={cn("text-caption", on ? "text-white/55" : "text-neutral-400")}>
+                  <span className={cn("text-caption", on ? "text-white/55" : "text-neutral-500")}>
                     {f.count}
                   </span>
                 </span>

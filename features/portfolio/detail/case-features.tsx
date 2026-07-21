@@ -5,7 +5,7 @@ export function CaseFeatures({ features }: { features: string[] }) {
   const items = [...features, "반응형 · 데스크톱·태블릿·모바일 대응"];
   return (
     <section className="flex flex-col gap-4">
-      <p className="text-overline uppercase text-neutral-400">주요 기능</p>
+      <h2 className="text-overline uppercase text-neutral-500">주요 기능</h2>
       <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         {items.map((f) => (
           <li key={f} className="flex items-start gap-2 text-body text-neutral-700">

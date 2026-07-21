@@ -35,7 +35,7 @@ export function CaseCard({ case: c }: CaseCardProps) {
         >
           {c.label}
         </Badge>
-        <h3 className="text-h3 text-neutral-900">{c.title}</h3>
+        <h2 className="text-h3 text-neutral-900">{c.title}</h2>
         <p className="text-body-sm text-neutral-600">{c.summary}</p>
       </div>
     </Link>

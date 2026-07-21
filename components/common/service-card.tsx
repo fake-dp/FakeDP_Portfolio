@@ -40,7 +40,7 @@ export function ServiceCard({ service }: { service: ServiceItem }) {
     >
       <Icon className="size-6 text-neutral-900" strokeWidth={1.5} />
       <div className="flex flex-col gap-2">
-        <h3 className="text-h3 text-neutral-900">{service.name}</h3>
+        <h2 className="text-h3 text-neutral-900">{service.name}</h2>
         <p className="text-body text-neutral-600">{service.desc}</p>
       </div>
 

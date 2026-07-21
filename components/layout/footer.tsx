@@ -27,7 +27,7 @@ export function Footer() {
           {/* 링크 그룹 */}
           <div className="flex flex-col gap-10 sm:flex-row sm:gap-16">
             <nav aria-label="사이트 링크" className="flex flex-col gap-3">
-              <p className="text-overline uppercase text-neutral-400">Sitemap</p>
+              <p className="text-overline uppercase text-neutral-500">Sitemap</p>
               {FOOTER_NAV.map((item) => (
                 <Link
                   key={item.href}
@@ -41,7 +41,7 @@ export function Footer() {
 
             {channels.length > 0 && (
               <nav aria-label="채널" className="flex flex-col gap-3">
-                <p className="text-overline uppercase text-neutral-400">Channels</p>
+                <p className="text-overline uppercase text-neutral-500">Channels</p>
                 {channels.map((c) => (
                   <a
                     key={c.label}

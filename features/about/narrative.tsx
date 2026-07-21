@@ -31,7 +31,7 @@ export function AboutNarrative() {
       <div className="flex max-w-prose flex-col gap-10">
         {blocks.map((b) => (
           <div key={b.heading} className="flex flex-col gap-2">
-            <span className="text-overline uppercase text-neutral-400">{b.heading}</span>
+            <span className="text-overline uppercase text-neutral-500">{b.heading}</span>
             <p className="text-body-lg text-neutral-700">{b.body}</p>
           </div>
         ))}

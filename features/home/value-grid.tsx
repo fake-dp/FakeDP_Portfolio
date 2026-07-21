@@ -39,7 +39,7 @@ export function ValueGrid() {
             >
               <Icon className="size-6 text-white" strokeWidth={1.5} />
               <h3 className="text-h4 text-white">{v.name}</h3>
-              <p className="text-body-sm text-neutral-400">{v.desc}</p>
+              <p className="text-body-sm text-neutral-300">{v.desc}</p>
             </div>
           );
         })}

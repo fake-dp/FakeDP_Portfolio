@@ -13,7 +13,7 @@ export function CaseLighthouse({
 
   return (
     <section className="flex flex-col gap-4">
-      <p className="text-overline uppercase text-neutral-400">Lighthouse</p>
+      <h2 className="text-overline uppercase text-neutral-500">Lighthouse</h2>
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
         <LighthouseGauge label="Performance" score={lighthouse.performance} />
         <LighthouseGauge label="Accessibility" score={lighthouse.accessibility} />

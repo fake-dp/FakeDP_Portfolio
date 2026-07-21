@@ -8,7 +8,7 @@ export function CaseDesign({
 }) {
   return (
     <section className="flex flex-col gap-4">
-      <p className="text-overline uppercase text-neutral-400">디자인 포인트</p>
+      <h2 className="text-overline uppercase text-neutral-500">디자인 포인트</h2>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         {designPoints.map((d) => (
           <div

@@ -18,7 +18,7 @@ export function CtaBand({ eyebrow, title, primary, secondary }: CtaBandProps) {
         <div className="flex flex-col items-center gap-6 py-20 text-center md:py-28">
           <div className="flex flex-col gap-3">
             {eyebrow && (
-              <p className="text-overline uppercase text-neutral-400">{eyebrow}</p>
+              <p className="text-overline uppercase text-neutral-500">{eyebrow}</p>
             )}
             <h2 className="text-balance text-[28px] font-semibold tracking-[-0.02em] text-white md:text-h2">
               {title}

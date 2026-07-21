@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 export function CaseStack({ stack }: { stack: string[] }) {
   return (
     <section className="flex flex-col gap-4">
-      <p className="text-overline uppercase text-neutral-400">기술스택</p>
+      <h2 className="text-overline uppercase text-neutral-500">기술스택</h2>
       <div className="flex flex-wrap gap-2">
         {stack.map((s) => (
           <Badge
