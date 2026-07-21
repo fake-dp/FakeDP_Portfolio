@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import { Toaster } from "@/components/ui/sonner";
+import { SiteJsonLd } from "@/components/common/json-ld";
 import "./globals.css";
 
 // Pretendard Variable self-host(04-4-1). FOUT/성능 최적화.
@@ -59,6 +60,7 @@ export default function RootLayout({
   return (
     <html lang="ko" className={pretendard.variable}>
       <body className="font-sans antialiased">
+        <SiteJsonLd />
         {children}
         <Toaster />
         <Analytics />
