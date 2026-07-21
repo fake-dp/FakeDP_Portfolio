@@ -7,7 +7,9 @@ import type { ContactInput } from "@/lib/contact-schema";
 // 우선순위:
 //   1) NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY 있으면 → Web3Forms 직접 전송(운영)
 //   2) 없으면 → /api/contact 폴백(개발 로그 / Resend 대안)
-const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+// 공개용 access key라 하드코딩(배포본 env 미등록이어도 폼 전송 동작). env 있으면 우선.
+const WEB3FORMS_KEY =
+  process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || "91c727ca-7ad6-477a-9d97-b10b8665f9a3";
 
 /**
  * Web3Forms 전송용 FormData 구성.

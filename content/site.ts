@@ -32,9 +32,12 @@ export const FOOTER_NAV = [
   { label: "Contact", href: ROUTES.contact },
 ] as const;
 
-/** 외부 채널(env S-7). 값 없으면 빈 문자열 → 컴포넌트에서 노출 여부 판단. */
+/**
+ * 외부 채널. 공개용 URL이라 하드코딩(배포본 env 미등록이어도 항상 연결됨).
+ * env가 있으면 env 우선(다른 값으로 덮어쓰기 가능). 이메일은 화면 비노출 유지(빈 값).
+ */
 export const CHANNELS = {
-  openKakao: process.env.NEXT_PUBLIC_OPENKAKAO_URL ?? "",
-  threads: process.env.NEXT_PUBLIC_THREADS_URL ?? "",
+  openKakao: process.env.NEXT_PUBLIC_OPENKAKAO_URL || "https://open.kakao.com/o/sx1PJZgf",
+  threads: process.env.NEXT_PUBLIC_THREADS_URL || "https://www.threads.com/@fakedp3470",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
 } as const;
