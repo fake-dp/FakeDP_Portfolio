@@ -163,8 +163,7 @@ JH Foliopus는 이 문제를 **직접 열어볼 수 있는 데모**로 해결합
 ├── content/             # 사이트 문구와 데이터 (포트폴리오, 요금제, FAQ, 채널)
 ├── lib/                 # 라우트, 메타데이터, 문의 스키마/전송 로직
 ├── types/               # 콘텐츠 타입 정의
-├── public/              # 데모/포트폴리오 이미지, 목업 스크린샷
-└── docs/                # 기획서, 화면 정의서, 디자인 시스템, 개발 명세, 작업 로그
+└── public/              # 데모/포트폴리오 이미지, 목업 스크린샷
 ```
 
 콘텐츠는 `content/` 한 곳에서 관리합니다. 포트폴리오 케이스를 추가하거나 문구를 바꿀 때 컴포넌트를 수정할 필요가 없습니다.
@@ -210,22 +209,6 @@ cp .env.local.example .env.local
 | `pnpm build` | 프로덕션 빌드 |
 | `pnpm start` | 빌드 결과 실행 |
 | `pnpm lint` | ESLint 검사 |
-
-<br/>
-
-## 문서
-
-기획부터 개발까지의 과정을 `docs/`에 정리했습니다.
-
-| 문서 | 내용 |
-| --- | --- |
-| [00-project-brief](docs/00-project-brief.md) | 프로젝트 배경, 타깃, 문제 정의 |
-| [01-planning](docs/01-planning.md) | 기획 |
-| [02-user-flow](docs/02-user-flow.md) | 사용자 흐름 |
-| [03-screen-spec](docs/03-screen-spec.md) | 화면 정의서 |
-| [04-design-system](docs/04-design-system.md) | 디자인 시스템 |
-| [05-development-spec](docs/05-development-spec.md) | 개발 명세 |
-| [10-work-log](docs/10-work-log.md) | 작업 로그 |
 
 <br/>
 
