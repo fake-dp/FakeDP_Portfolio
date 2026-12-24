@@ -5,7 +5,7 @@
 **브랜드의 첫인상을 설계하는 1인 웹 스튜디오**
 
 브랜드 홈페이지부터 커머스, AI 서비스까지 목적에 맞는 웹사이트를 기획하고 디자인하고 개발합니다.<br/>
-이 저장소는 스튜디오 공식 사이트이자, 업종별 데모 12종과 실서비스 9종을 담은 포트폴리오입니다.
+이 저장소는 스튜디오 공식 사이트이자, 업종별 데모 12종과 외부 프로젝트 10종을 담은 포트폴리오입니다.
 
 <br/>
 
@@ -104,11 +104,15 @@ JH Foliopus는 이 문제를 **직접 열어볼 수 있는 데모**로 해결합
   </tr>
 </table>
 
-### 실서비스 및 웹앱 (별도 배포)
+### 외부 프로젝트
+
+각각 별도 저장소에서 개발하고 배포한 서비스입니다. 이 저장소에는 코드가 없고, 포트폴리오 사이트에서 라이브 링크와 스크린샷으로 소개합니다.
 
 | 프로젝트 | 분류 | 설명 | 링크 |
 | --- | --- | --- | --- |
-| AI 업무 자동화 스위트 | AI SaaS | 리뷰 분석, 제안서 생성 등 업무 도구 3종 | 사이트 내 데모 |
+| ReviewMoa | AI SaaS | 리뷰를 불만·칭찬·개선 액션으로 정리 | [Live](https://reviewmoa-ten.vercel.app/) |
+| Proposal Builder | AI SaaS | 요구사항 입력으로 제안서·견적서 자동 작성 | [Live](https://proposal-builder-ecru-psi.vercel.app/) |
+| Orria | AI SaaS | 매장 운영 데이터를 AI 경영 리포트로 정리 | [Live](https://orria-sooty.vercel.app/) |
 | SellMate | AI SaaS | 판매 판단을 점수 하나로 요약하는 셀러 도구 | [Live](https://sell-mate-vn7r.vercel.app/) |
 | Weird Arcade | 게임 | 세계관이 있는 네온 아케이드 미니게임 | [Live](https://weird-arcade.vercel.app/) |
 | 주리니코치 | 금융 | 3분 온보딩의 투자 입문 코치 | [Live](https://jurini-coach.vercel.app) |
@@ -181,34 +185,7 @@ pnpm install
 pnpm dev
 ```
 
-[http://localhost:3000](http://localhost:3000)에서 확인할 수 있습니다.
-
-### 환경 변수
-
-`.env.local.example`을 복사해 `.env.local`을 만듭니다. 모두 선택 사항이며, 비워두면 기본값으로 동작합니다.
-
-```bash
-cp .env.local.example .env.local
-```
-
-| 변수 | 설명 |
-| --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | 배포 도메인 (메타데이터, sitemap 기준 URL) |
-| `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` | 문의 폼 전송 키 |
-| `NEXT_PUBLIC_OPENKAKAO_URL` | 오픈카톡 링크 |
-| `NEXT_PUBLIC_THREADS_URL` | Threads 링크 |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | 화면에 노출할 이메일 (기본값: 비노출) |
-| `RESEND_API_KEY` | 서버 폴백 경로(`/api/contact`)용 Resend 키 |
-| `CONTACT_FROM_EMAIL` / `CONTACT_TO_EMAIL` | 서버 폴백 경로의 발신/수신 주소 |
-
-### 스크립트
-
-| 명령 | 설명 |
-| --- | --- |
-| `pnpm dev` | 개발 서버 실행 |
-| `pnpm build` | 프로덕션 빌드 |
-| `pnpm start` | 빌드 결과 실행 |
-| `pnpm lint` | ESLint 검사 |
+[http://localhost:3000](http://localhost:3000)에서 확인할 수 있습니다. 별도 설정 없이 바로 실행됩니다.
 
 <br/>
 
